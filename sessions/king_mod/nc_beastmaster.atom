@@ -1,0 +1,460 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_beastmaster.bma
+  cullcat=0
+}
+
+arena_params {
+  features_label=nc_refresh_nc_beastmaster_features
+  features_hints=nc_refresh_nc_beastmaster_feature_0_head/nc_refresh_nc_beastmaster_feature_0_hint
+  race=neutral
+  cost=15000
+  level=5
+  leadership=3000
+  attack=80
+  defense=75
+  defenseup=3
+  initiative=5
+  speed=3
+  hitpoint=1600
+  movetype=0
+  krit=5
+  hitback=1
+  hitbackprotect=0
+  attacks=moveattack,run,nature_call
+  features=humanoid
+
+resistances {
+ physical=0
+ poison=0
+ magic=25
+ fire=0
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    ad_factor=1
+
+damage {
+ physical=100,130
+}
+  }
+
+run {
+  moves=1
+    class=scripted
+    hinthead=nc_refresh_nc_beastmaster_run_head
+    hint=nc_refresh_nc_beastmaster_run_hint
+    endmove=0
+    script_attack=special_run
+    script_calccells=
+    picture_small=BA1_Run_small.png
+    picture=BA1_Run_
+    custom_params {
+      ap=2
+    }
+  }
+
+nature_call {
+  hint=nc_refresh_nc_beastmaster_nature_call_hint
+  hinthead=nc_refresh_nc_beastmaster_nature_call_head
+  moves=3
+ class=scripted
+ attack_cursor=magicstick
+ no_hint=1
+ ad_factor=0
+ script_attack=nc_roster_summon
+ script_calccells=calccells_all_empty_around
+ picture=BA1_CastBear_
+ picture_small=BA1_CastBear_small.png
+
+custom_params {
+  max_level=4
+  budget_percent=30
+  units=bear,bear2,bear_white,wolf,graywolf,unicorn,unicorn2,snake,snake_green,snake_royal,griffin,griffin2,dragonfly_fire,dragonfly_lake,hyena
+}
+}
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+
+animations {
+  idle=nc_beastmaster_idle.bsa/fr:30:30
+  attack=nc_beastmaster_attack.bsa/fr:30:30
+  death=nc_beastmaster_death.bsa/fr:30:30
+  move=nc_beastmaster_move.bsa/fr:35:70
+  move_uni=nc_beastmaster_move_uni.bsa/fr:35:70
+  start=nc_beastmaster_start.bsa/fr:35:70
+  stop=nc_beastmaster_stop.bsa/fr:35:70
+  clock=nc_beastmaster_clock.bsa/fr:40:80
+  contra=nc_beastmaster_contra.bsa/fr:40:80
+  clock2=nc_beastmaster_clock2.bsa/fr:40:80
+  contra2=nc_beastmaster_contra2.bsa/fr:40:80
+  lturn=nc_beastmaster_lturn.bsa/fr:35:70
+  rturn=nc_beastmaster_rturn.bsa/fr:35:70
+  slew=nc_beastmaster_slew.bsa/fr:30:30
+  idlemain=nc_beastmaster_idle.bsa/fr:30:30
+  rare=nc_beastmaster_idle.bsa/fr:30:30
+  damage=nc_beastmaster_idle.bsa/fr:30:30
+  respawn=nc_beastmaster_idle.bsa/fr:30:30
+  cursor=nc_beastmaster_idle.bsa/fr:30:30
+  teleout=nc_beastmaster_idle.bsa/fr:30:30
+  telein=nc_beastmaster_idle.bsa/fr:30:30
+  happy=nc_beastmaster_idle.bsa/fr:30:30
+  victory=nc_beastmaster_idle.bsa/fr:30:30
+  cast=nc_beastmaster_attack.bsa/fr:30:30
+  perk_cast=nc_beastmaster_spell.bsa/fr:30:30
+
+  @attack {
+    21.0?x=
+    0.0=cam
+
+ 21.0?y=
+}
+
+  @cast {
+    21.0?x=
+    0.0=cam
+
+ 21.0?y=
+}
+
+  @perk_cast {
+    21.0?x=
+    0.0=cam
+
+ 21.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 21.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 21.0?y=
+}
+
+  cure=nc_beastmaster_spell.bsa/fr:30:30
+  special=nc_beastmaster_spell.bsa/fr:30:30
+  castmagic=nc_beastmaster_spell.bsa/fr:30:30
+  transform=nc_beastmaster_spell.bsa/fr:30:30
+  mark=nc_beastmaster_spell.bsa/fr:30:30
+  power=nc_beastmaster_spell.bsa/fr:30:30
+  rush=nc_beastmaster_spell.bsa/fr:30:30
+  @respawn {
+    21.0?x=
+    21.0?y=
+  }
+  @cursor {
+    21.0?x=
+    21.0?y=
+  }
+  @teleout {
+    21.0?x=
+    21.0?y=
+  }
+  @telein {
+    21.0?x=
+    21.0?y=
+  }
+  @cure {
+    21.0?x=
+    21.0?y=
+  }
+  @special {
+    21.0?x=
+    21.0?y=
+  }
+  @castmagic {
+    21.0?x=
+    21.0?y=
+  }
+  @transform {
+    21.0?x=
+    21.0?y=
+  }
+  @mark {
+    21.0?x=
+    21.0?y=
+  }
+  @power {
+    21.0?x=
+    21.0?y=
+  }
+  @rush {
+    21.0?x=
+    21.0?y=
+  }
+
+ throw_attack=nc_beastmaster_spell.bsa/fr:30:30
+ @throw_attack {
+  1.0?x=
+  1.0?y=
+ }
+
+ longattack=nc_beastmaster_spell.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_beastmaster_spell.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_beastmaster_spell.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  scale=1
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  1 {
+    sound {
+      animation=attack
+      frame=0.01
+      file=druid_attack
+      fadetime=60
+    }
+    sound {
+      animation=move
+      frame=0.01
+      file=druid_move
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01
+      file=druid_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01
+      file=druid_stop
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01
+      file=druid_clocont
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01
+      file=druid_clocont
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01
+      file=druid_clocont
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01
+      file=druid_clocont
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01
+      file=druid_turn
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01
+      file=druid_turn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01
+      file=druid_damage
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01
+      file=druid_slew
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01
+      file=druid_death
+      fadetime=60
+    }
+    sound {
+      animation=cast
+      frame=0.01
+      file=druid_cast
+      fadetime=60
+    }
+  }
+  1 {
+    particle {
+      trans=0/-0.30000001/-0.2/0/-0/0/0.80000001
+      animation=cast
+      frame=1/33
+      file=cast_druid_leaves.ptb
+    }
+    particle {
+      trans=0/-0.30000001/-0.2/0/-0/0/0.80000001
+      animation=cast
+      frame=8/22
+      file=cast_druid_leaves_green.ptb
+    }
+    particle {
+      trans=0/1.95000005/-0.5/0/-0/0/0.5
+      animation=cast
+      frame=22/42
+      file=cast_druid_arx.ptb
+    }
+    particle {
+      trans=-0.2/1.79999995/-0.5/0/-0/0/1
+      animation=cast
+      frame=22/41
+      file=cast_druid_flame.ptb
+    }
+    particle {
+      trans=-0.3704834/1.5/-0.5/0/-0/-2.48226881/0.5
+      animation=cast
+      frame=11/22
+      file=cast_druid_curve.ptb
+    }
+    particle {
+      trans=-0.12359619/0.99000001/-0.5/0/-0/-1.62899232/0.49999994
+      animation=cast
+      frame=12/23
+      file=cast_druid_curve.ptb
+    }
+    particle {
+      trans=0.3704834/1.35803223/-0.5/0/-0/-0.93083906/0.5
+      animation=cast
+      frame=13/24
+      file=cast_druid_curve.ptb
+    }
+    particle {
+      trans=0.40000001/1.5/-0.5/0/-0/0.38780951/0.5
+      animation=cast
+      frame=15/26
+      file=cast_druid_curve.ptb
+    }
+    particle {
+      trans=0/2.09869385/-0.5/0/-0/1.78411579/0.5
+      animation=cast
+      frame=16/27
+      file=cast_druid_curve.ptb
+    }
+    particle {
+      trans=-0.3704834/1.60491943/-0.5/0/-0/2.79251623/0.5
+      animation=cast
+      frame=17/28
+      file=cast_druid_curve.ptb
+    }
+    omni {
+      trans=0/2/-0.5/0/-0/0/1
+      animation=cast
+      frame=22/84
+      restart=true
+      lightland=true
+      key=0.5/FF000000/3/1
+      key=0.5/FFB3FE25/3/1
+      key=0.30000001/FFE4FFB3/3/1
+      key=0.30000001/FF669C01/3/1
+      key=0.5/FF000000/3/1
+      key=1/FF000000/3/1
+    }
+  }
+  0 {
+    slot=5
+    particle {
+      trans=0/1.60491943/0.1/0/-0/0/0.5
+      animation=attack
+      frame=11/44
+      file=cast_druid_accum.ptb
+    }
+  }
+  1 {
+    particle {
+      trans=0/0/-1/0/-0/0/1
+      animation=attack
+      frame=33/44
+      file=cast_druid_wave.ptb
+    }
+    particle {
+      trans=0/1/-0.5/0/-0/0/1
+      animation=attack
+      frame=5/11
+      file=cast_druid_curve.ptb
+    }
+    particle {
+      trans=0/1.79999995/-0.5/1.08596253/0.31024763/0/0.99999994
+      animation=attack
+      frame=11/14
+      file=cast_druid_curve.ptb
+    }
+    particle {
+      trans=0/1/-0.2/-3.1415925/-0/0/0.69999999
+      animation=attack
+      frame=29/44
+      file=cast_druid_whoosh.ptb
+    }
+    particle {
+      trans=0/0.2/-1/0/0.15512381/0/0.69999999
+      animation=attack
+      frame=33/44
+      file=cast_druid_sparkbang.ptb
+    }
+  }
+}
+
+prefetch {
+  nc_beastmaster_attack.bsa=file
+  nc_beastmaster_clock.bsa=file
+  nc_beastmaster_clock2.bsa=file
+  nc_beastmaster_contra.bsa=file
+  nc_beastmaster_contra2.bsa=file
+  nc_beastmaster_death.bsa=file
+  nc_beastmaster_idle.bsa=file
+  nc_beastmaster_lturn.bsa=file
+  nc_beastmaster_move.bsa=file
+  nc_beastmaster_move_uni.bsa=file
+  nc_beastmaster_rturn.bsa=file
+  nc_beastmaster_slew.bsa=file
+  nc_beastmaster_spell.bsa=file
+  nc_beastmaster_start.bsa=file
+  nc_beastmaster_stop.bsa=file
+}

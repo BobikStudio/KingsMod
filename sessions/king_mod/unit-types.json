@@ -1,0 +1,892 @@
+{
+  "units": {
+    "alchemist": {
+      "name": "Алхимик",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "archdemon": {
+      "name": "Архидемон",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "archer": {
+      "name": "Скелет Лучник",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "archmage": {
+      "name": "Архимаг",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "assassin": {
+      "name": "Ассасин",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "barbarian": {
+      "name": "Варвар",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "barbarian2": {
+      "name": "Берсеркер",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "bat": {
+      "name": "Вампир (Мышь)",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "bat2": {
+      "name": "Древний Вампир (Мышь)",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "bear": {
+      "name": "Медведь",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "bear2": {
+      "name": "Древний Медведь",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "bear_white": {
+      "name": "Белый Медведь",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "beholder": {
+      "name": "Звероглаз",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "beholder2": {
+      "name": "Злобоглаз",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "blackdragon": {
+      "name": "Черный Дракон",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "blackknight": {
+      "name": "Черный Рыцарь",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "bonedragon": {
+      "name": "Костяной Дракон",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "bowman": {
+      "name": "Лучник",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "brontor": {
+      "name": "Бронтор",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "cannoner": {
+      "name": "Пушкарь",
+      "attack": "siege",
+      "armor": "heavy"
+    },
+    "catapult": {
+      "name": "Гоблин с Катапультой",
+      "attack": "siege",
+      "armor": "heavy"
+    },
+    "cerberus": {
+      "name": "Цербер",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "chosha": {
+      "name": "Чоша",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "cyclop": {
+      "name": "Циклоп",
+      "attack": "siege",
+      "armor": "heavy"
+    },
+    "demon": {
+      "name": "Демон",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "demon2": {
+      "name": "Палач",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "demoness": {
+      "name": "Демонесса",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "demonologist": {
+      "name": "Демонолог",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "devilfish": {
+      "name": "Морской Дьявол",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "digged_brontor": {
+      "name": "Бронтор",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "dragonfly_fire": {
+      "name": "Огненный Дракончик",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "dragonfly_lake": {
+      "name": "Озерный Дракончик",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "droideka": {
+      "name": "Дроид Механик",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "droideka_guard": {
+      "name": "Дроид Страж",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "druid": {
+      "name": "Друид",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "dryad": {
+      "name": "Дриада",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "dwarf": {
+      "name": "Гном",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "elf": {
+      "name": "Эльф",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "elf2": {
+      "name": "Следопыт",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "ent": {
+      "name": "Энт",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "ent2": {
+      "name": "Древний Энт",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "evilbook1": {
+      "name": "Книга Зла",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "evilbook2": {
+      "name": "Книга Зла",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "evilbook3": {
+      "name": "Книга Зла",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "footman": {
+      "name": "Мечник",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "footman2": {
+      "name": "Гвардеец",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "ghost": {
+      "name": "Привидение",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "ghost2": {
+      "name": "Проклятое Привидение",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "giant": {
+      "name": "Гигант",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "goblin": {
+      "name": "Гоблин",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "goblin2": {
+      "name": "Неистовый Гоблин",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "goblin_shaman": {
+      "name": "Гоблин Шаман",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "gobot": {
+      "name": "Гобот",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "gobot2": {
+      "name": "Взрослый Гобот",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "gorguana": {
+      "name": "Горгул",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "gorguana2": {
+      "name": "Горгуана",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "graywolf": {
+      "name": "Волк",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "greendragon": {
+      "name": "Изумрудный Дракон",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "griffin": {
+      "name": "Грифон",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "griffin2": {
+      "name": "Королевский Грифон",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "griffin_spirit": {
+      "name": "Небесный Страж",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "highterrant": {
+      "name": "Хайтерант",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "horseman": {
+      "name": "Кавалерист",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "hyena": {
+      "name": "Гиена",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "imp": {
+      "name": "Имп",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "imp2": {
+      "name": "Имп Насмешник",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "infernodragon": {
+      "name": "Пылающий Дракон",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "infernodragon_old": {
+      "name": "Инфернальный Дракон",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "infernodragon_young": {
+      "name": "Огненный Дракон",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "ingeneer": {
+      "name": "Инженер",
+      "attack": "siege",
+      "armor": "heavy"
+    },
+    "kingthorn": {
+      "name": "Королевская Терния",
+      "attack": "pierce",
+      "armor": "unarmored"
+    },
+    "knight": {
+      "name": "Рыцарь",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "miner": {
+      "name": "Шахтер",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "miner2": {
+      "name": "Бригадир",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "movingsphere": {
+      "name": "movingsphere",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "necromant": {
+      "name": "Некромант",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "ogre": {
+      "name": "Огр",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "ogre_chieftain": {
+      "name": "Орк Вождь",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "orb": {
+      "name": "Ледяной Шар",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "orb_big": {
+      "name": "Ледяной Орб",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "orb_small": {
+      "name": "Холодный Орб",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "orc": {
+      "name": "Орк",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "orc2": {
+      "name": "Орк Ветеран",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "orc_hunter": {
+      "name": "Орк Охотник",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "paladin": {
+      "name": "Паладин",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "peasant": {
+      "name": "Крестьянин",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "phoenix": {
+      "name": "Взрослый Феникс",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "phoenix_old": {
+      "name": "Древний Феникс",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "phoenix_young": {
+      "name": "Молодой Феникс",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "pirat": {
+      "name": "Пират",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "pirat2": {
+      "name": "Морской Волк",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "pirat_ghost": {
+      "name": "Пират Призрак",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "priest": {
+      "name": "Священник",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "priest2": {
+      "name": "Инквизитор",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "ram": {
+      "name": "Баран",
+      "attack": "siege",
+      "armor": "heavy"
+    },
+    "reddragon": {
+      "name": "Красный Дракон",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "robber": {
+      "name": "Разбойник",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "robber2": {
+      "name": "Мародер",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "runemage": {
+      "name": "Рунный Чародей",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "satyr": {
+      "name": "Фавн",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "shaman": {
+      "name": "Шаман",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "shaman_blood": {
+      "name": "Шаман Крови",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "skeleton": {
+      "name": "Скелет",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "snake": {
+      "name": "Змея",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "snake_green": {
+      "name": "Болотная Змея",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "snake_royal": {
+      "name": "Королевская Змея",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "spider": {
+      "name": "Пещерный Паук",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "spider_fire": {
+      "name": "Огненный Паук",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "spider_undead": {
+      "name": "Мертвый Паук",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "spider_venom": {
+      "name": "Ядовитый Паук",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "sprite": {
+      "name": "Лесная Фея",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "sprite_lake": {
+      "name": "Озерная Фея",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "thorn": {
+      "name": "Терния Охотник",
+      "attack": "pierce",
+      "armor": "unarmored"
+    },
+    "thorn_warrior": {
+      "name": "Терния Воин",
+      "attack": "normal",
+      "armor": "unarmored"
+    },
+    "tirex": {
+      "name": "Тирекс",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "troll": {
+      "name": "Тролль",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "unicorn": {
+      "name": "Единорог",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "unicorn2": {
+      "name": "Черный Единорог",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "vampire": {
+      "name": "Вампир",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "vampire2": {
+      "name": "Древний Вампир",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "werewolf": {
+      "name": "Оборотень Эльф",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "witch_hunter": {
+      "name": "Охотник на Ведьм",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "wolf": {
+      "name": "Оборотень Волк",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "zombie": {
+      "name": "Зомби",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "zombie2": {
+      "name": "Гниющий Зомби",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "wc3_archer": {
+      "name": "Лучница",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "nc_abomination": {
+      "name": "Поганище",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "nc_ancienthydra": {
+      "name": "Древняя гидра",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "nc_banditlord": {
+      "name": "Конный бандит",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "nc_banditspearthrower": {
+      "name": "Бандит-копьеметатель",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "nc_bansheeghost": {
+      "name": "Банши",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "nc_beastmaster": {
+      "name": "Повелитель зверей",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "nc_chaosorcrange": {
+      "name": "Хаос-орк охотник",
+      "attack": "pierce",
+      "armor": "medium"
+    },
+    "nc_chaospeon": {
+      "name": "Хаос-пеон",
+      "attack": "normal",
+      "armor": "light"
+    },
+    "nc_chaoswarlock": {
+      "name": "Хаос-чернокнижник",
+      "attack": "magic",
+      "armor": "heavy"
+    },
+    "nc_chaoswarlord": {
+      "name": "Хаос-воевода",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "nc_chaplain": {
+      "name": "Капеллан",
+      "attack": "magic",
+      "armor": "medium"
+    },
+    "nc_demonessblue": {
+      "name": "Ядовитая искусительница",
+      "attack": "normal",
+      "armor": "light"
+    },
+    "nc_detheroc": {
+      "name": "Повелитель вампиров",
+      "attack": "normal",
+      "armor": "light"
+    },
+    "nc_dragonspawnsorcerer": {
+      "name": "Драконий заклинатель",
+      "attack": "magic",
+      "armor": "medium"
+    },
+    "nc_druidoftheclaw": {
+      "name": "Друид лапы",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "nc_faeriedragon": {
+      "name": "Чудесный дракончик",
+      "attack": "magic",
+      "armor": "light"
+    },
+    "nc_fleshgolem": {
+      "name": "Мясной голем",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "nc_giantskeletonwarrior": {
+      "name": "Скелет-разрушитель",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "nc_granitegolem": {
+      "name": "Гранитный голем",
+      "attack": "magic",
+      "armor": "fortified"
+    },
+    "nc_gryphonrider": {
+      "name": "Наездник на грифоне",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "nc_gyrocopter": {
+      "name": "Гирокоптер",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "nc_headhunter": {
+      "name": "Охотник за головами",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "nc_heretic": {
+      "name": "Еретик",
+      "attack": "magic",
+      "armor": "light"
+    },
+    "nc_herobloodelf": {
+      "name": "Кровавый маг",
+      "attack": "magic",
+      "armor": "light"
+    },
+    "nc_herodemonhunter": {
+      "name": "Охотник на демонов",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "nc_herofemaledeathknight": {
+      "name": "Всадница смерти",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "nc_herokeeperofthegrove": {
+      "name": "Хранитель рощи",
+      "attack": "magic",
+      "armor": "medium"
+    },
+    "nc_herolich": {
+      "name": "Лич",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "nc_heromountainking": {
+      "name": "Горный король",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "nc_herowarden": {
+      "name": "Стражница",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "nc_huntress": {
+      "name": "Хантресса",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "nc_infernal": {
+      "name": "Инфернал",
+      "attack": "normal",
+      "armor": "fortified"
+    },
+    "nc_kotobeast": {
+      "name": "Всадник на кодо",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "nc_ladyvashj": {
+      "name": "Леди Вайш",
+      "attack": "hero",
+      "armor": "hero"
+    },
+    "nc_militia": {
+      "name": "Ополченец",
+      "attack": "normal",
+      "armor": "medium"
+    },
+    "nc_mortarteam": {
+      "name": "Мортирный расчёт",
+      "attack": "siege",
+      "armor": "light"
+    },
+    "nc_mossgolem": {
+      "name": "Мшистый голем",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "nc_mountaingiant": {
+      "name": "Горный гигант",
+      "attack": "normal",
+      "armor": "fortified"
+    },
+    "nc_nagasiren": {
+      "name": "Нага-призывательница",
+      "attack": "magic",
+      "armor": "light"
+    },
+    "nc_nerubian": {
+      "name": "Неруб",
+      "attack": "pierce",
+      "armor": "medium"
+    },
+    "nc_neutralballista": {
+      "name": "Баллиста",
+      "attack": "siege",
+      "armor": "fortified"
+    },
+    "nc_rifleman": {
+      "name": "Стрелок гномов",
+      "attack": "pierce",
+      "armor": "light"
+    },
+    "nc_seagiant": {
+      "name": "Морской гигант",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "nc_spiritwalker": {
+      "name": "Служитель предков",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "nc_warlock": {
+      "name": "Чернокнижник",
+      "attack": "magic",
+      "armor": "unarmored"
+    },
+    "nc_wolfrider": {
+      "name": "Всадник на волке",
+      "attack": "normal",
+      "armor": "light"
+    },
+    "nc_druidoftheclaw_bear": {
+      "name": "Друид лапы (медведь)",
+      "attack": "normal",
+      "armor": "heavy"
+    },
+    "nc_herodemonhunter_demon": {
+      "name": "Демонический облик",
+      "attack": "normal",
+      "armor": "medium"
+    }
+  },
+  "icons": {
+    "attack": {
+      "normal": "Assets/Project/Sprites/CombatTypes/attack_normal.png",
+      "pierce": "Assets/Project/Sprites/CombatTypes/attack_pierce.png",
+      "siege": "Assets/Project/Sprites/CombatTypes/attack_siege.png",
+      "magic": "Assets/Project/Sprites/CombatTypes/attack_magic.png",
+      "hero": "Assets/Project/Sprites/CombatTypes/attack_hero.png",
+      "spells": "Assets/Project/Sprites/CombatTypes/attack_spells.png"
+    },
+    "armor": {
+      "unarmored": "Assets/Project/Sprites/CombatTypes/armor_unarmored.png",
+      "light": "Assets/Project/Sprites/CombatTypes/armor_light.png",
+      "medium": "Assets/Project/Sprites/CombatTypes/armor_medium.png",
+      "heavy": "Assets/Project/Sprites/CombatTypes/armor_heavy.png",
+      "fortified": "Assets/Project/Sprites/CombatTypes/armor_fortified.png",
+      "hero": "Assets/Project/Sprites/CombatTypes/armor_hero.png"
+    }
+  }
+}

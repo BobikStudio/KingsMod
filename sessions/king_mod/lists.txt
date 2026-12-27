@@ -1,0 +1,3 @@
+
+
+cp=alchemist,archdemon,archer,archmage,barbarian,bear,blackknight,bonedragon,bowman,cannoner,catapult,cerberus,cyclop,demon,dragonfly,dragonfly_red,druid,dryad,dwarf,elf,ent,footman,ghost,giant,goblin,graywolf,greendragon,griffin,horseman,hyena,imp,kingthorn,knight,miner,necromant,ogre,orc,peasant,pirat,priest,robber,shaman,skeleton,snake,snake_green,spider,spider_venom,sprite,thorn,unicorn,vampire,werewolf,wolf,zombie,nc_abomination,nc_ancienthydra,nc_beastmaster,nc_demonessblue,nc_detheroc,nc_heretic,nc_herobloodelf,nc_herolich,nc_heromountainking,nc_herowarden,nc_infernal,nc_neutralballista,nc_rifleman,nc_warlock,nc_wolfrider

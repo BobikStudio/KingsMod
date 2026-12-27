@@ -1,0 +1,209 @@
+spell_titan_sword {
+  
+  category=s
+  profit=4
+  price=27000
+  image=book_spell_dispell.png
+  button_image=book_scroll_titan_sword.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_titan_sword
+  
+}
+
+spell_titan_armor {
+  
+  category=s
+  profit=4
+  price=24000
+  image=book_spell_dispell.png
+  button_image=book_scroll_titan_armor.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_titan_armor
+  
+}
+
+spell_parent_experience {
+  
+  category=s
+  profit=4
+  price=20000
+  image=book_spell_dispell.png
+  button_image=book_scroll_parent_experien.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_parent_experience
+  
+}
+
+spell_mind_depth {
+  
+  category=s
+  profit=4
+  price=24000
+  image=book_spell_dispell.png
+  button_image=book_scroll_mind_depth.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_mind_depth
+  
+}
+
+spell_magic_stream {
+  
+  category=s
+  profit=4
+  price=28000
+  image=book_spell_dispell.png
+  button_image=book_scroll_magic_stream.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_magic_stream
+  
+}
+
+spell_mad_rage {
+  
+  category=s
+  profit=4
+  price=25000
+  image=book_spell_dispell.png
+  button_image=book_scroll_mad_rage.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_mad_rage
+  
+}
+
+spell_fortune_smile {
+  
+  category=s
+  profit=4
+  price=24000
+  image=book_spell_dispell.png
+  button_image=book_scroll_fortune_smile.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_fortune_smile
+  
+}
+
+
+spell_flame_gaze {
+  
+  category=s
+  profit=5
+  price=35000
+  image=book_spell_dispell.png
+  button_image=book_scroll_flame_gaze.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_flame_gaze
+  
+}
+
+spell_giant_birth {
+  
+  category=s
+  profit=5
+  price=36000
+  image=book_spell_dispell.png
+  button_image=book_scroll_giant_birth.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_giant_birth
+  
+}
+
+spell_wind_song {
+  
+  category=s
+  profit=4
+  price=12000
+  image=book_spell_dispell.png
+  button_image=book_scroll_wind_song.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_wind_song
+  
+}
+
+spell_dead_outbreak {
+  
+  category=s
+  profit=4
+  price=18000
+  image=book_spell_dispell.png
+  button_image=book_scroll_skeleton_outbre.png
+  label=SN_dispell
+  hint_config=object_spell
+  school=4
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  action=advspell_dead_outbreak
+  
+}

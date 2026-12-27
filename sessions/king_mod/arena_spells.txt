@@ -1,0 +1,160 @@
+// Масляное Облако  для арены
+spell_arena_oil_fog {
+  category=s
+  hide=1
+  icon=s_overtime_shroud.png
+  label=SN_arena_oil_fog
+  hint_config=object_spell
+  school=2
+  hint=spell_arena_oil_fog_hint
+  hint_header=spell_arena_oil_fog_header
+  attack=scripted
+  scripted {
+    script_attack=spell_arena_oil_fog_attack
+    script_calccells=calccells_all_one
+    attack_cursor=magicstick
+    nfeatures=boss
+    log_label=add_blog_pelena
+    custom_params {}
+  }
+  params {
+    duration=3
+    penalty=50
+    resistlow=30
+  }
+  levels {}
+}
+
+// убийца демонов и нежити для арены
+spell_arena_unholy_slayer {
+  category=s
+  hide=1
+  label=SN_arena_unholy_slayer
+  icon=s_overtime_holy_rage.png
+  hint_config=object_spell
+  school=1
+  hint=spell_arena_unholy_slayer_hint
+  hint_header=spell_arena_unholy_slayer_header
+  attack=scripted
+  scripted {
+    script_attack=spell_arena_unholy_slayer_attack
+    script_calccells=calccells_all_one
+    attack_cursor=magicstick
+    nfeatures=pawn,boss
+  }
+  params {
+    duration=1
+    bonus_damage=20
+    script=post_spell_arena_unholy_slayer
+    type=bonus
+  }
+  levels {}
+}
+// поджег для арены
+spell_arena_fire {
+  category=s
+  hide=1
+  label=SN_arena_fire
+  icon=s_overtime_arena_fire.png
+  hint_config=object_spell
+  school=3
+  hint=spell_arena_fire_hint
+  hint_header=spell_arena_fire_header
+  attack=scripted
+  scripted {
+    script_attack=spell_arena_fire_attack
+    script_calccells=calccells_all_one
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet
+  }
+  params {
+    damage=70               // урон в формате min-max
+    typedmg=fire    // тип урона
+    lvl_dmg=100             // прирост урона с уровнем в %
+    duration=3              // длительность
+    burn=100                    // вероятность поджога 
+  }
+  levels {}
+}
+// Телепорт на арене
+spell_arena_teleport {
+  category=s
+  hide=1
+  label=SN_teleport
+  attack=scripted
+  school=2
+  hint=spell_teleport_hint
+  hint_header=spell_teleport_header
+  scripted {
+    no_hint=1
+    script_attack=spell_arena_teleport_attack
+    script_calccells=calccells_all_one
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+    log_label=null
+  }
+  params {
+    duration=0
+    all=4
+    dist=100
+  }
+  levels {}
+}
+// метаморф для арены
+spell_arena_metamorf {
+  category=s
+  hide=1
+  label=SN_metamorf
+  hint_config=object_spell
+  school=1
+  hint=spell_arena_metamorf_hint
+  hint_header=spell_arena_metamorf_header
+  attack=scripted
+  scripted {
+    script_attack=spell_arena_metamorf_attack
+    script_calccells=calccells_all_one
+    attack_cursor=magicstick
+    nfeatures=pawn,boss
+  }
+  params {}
+  levels {}
+}
+// Некромантия на арене после смерти нашего бойца
+spell_arena_necro {
+  category=s
+  label=SN_spell_arena_necro
+  hide=1
+  hint_config=object_spell
+  school=3
+  hint=spell_arena_necro_hint
+  hint_header=spell_arena_necro_header
+  attack=scripted
+  scripted {
+    hint_gen_script=necromancy_hint
+    log_label=null
+    nfeatures=nonecro,golem,plant,demon,magic_immunitet,holy
+    script_attack=spell_arena_necro_attack
+    script_calccells=calccells_all_one
+    attack_cursor=magicstick
+  }
+}
+// Рост бойцов врага на арене после любого убийства
+spell_arena_necroup {
+  category=s
+  label=SN_spell_arena_necroup
+  hide=1
+  hint_config=object_spell
+  school=3
+  hint=spell_arena_necro_hint
+  hint_header=spell_arena_necro_header
+  attack=scripted
+  scripted {
+    hint_gen_script=necromancy_hint
+    log_label=null
+    nfeatures=nonecro,golem,plant,demon,magic_immunitet,holy
+    script_attack=spell_arena_necroup_attack
+    script_calccells=calccells_all_one
+    attack_cursor=magicstick
+  }
+}

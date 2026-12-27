@@ -1,0 +1,448 @@
+main {
+  class=chesspiece
+  model=satyr.bma
+  cullcat=0
+}
+arena_params {
+  features_label=cpi_satyr_feat
+  features_hints=magic_ball_head/magic_ball_hint,no_melee_header/no_melee_hint,darkness_fear_head/darkness_fear_hint,forest_spirit_head/forest_spirit_hint
+  race=elf
+  cost=80
+  level=2
+  leadership=60
+  attack=16
+  defense=15
+  defenseup=8
+  initiative=5
+  speed=4
+  hitpoint=23
+  features=humanoid,shot
+  movetype=0
+  krit=15
+  hitback=1
+  hitbackprotect=0
+  posthitmaster=satyr_posthit
+  attacks=moveattack,throw1,sleep,dream_strike,satyr_heal
+  resistances {
+    physical=0
+    poison=0
+    magic=10
+    fire=-10
+  }
+  moveattack {
+    ad_factor=1
+    group=1,1
+    nonextifenemy=1
+    damage {
+      physical=2,4
+    }
+  }
+  throw1 {
+    group=1,2
+    showdmg=1
+    base_attack=1
+    class=throw
+    dontusenearenemy=1
+    distance=4
+    mindist=2
+    penalty=0.5
+    animation=cast/throw/thtarget
+    throw=thornseed_throw
+    framekey=x
+    damage {
+      physical=1,4
+    }
+  }
+  sleep {
+    class=scripted
+    hinthead=satyr_tire_sleep_head
+    hint=satyr_tire_sleep_hint
+    showdmg=0
+    reload=4
+    no_hint=1
+    script_attack=satyr_tire_sleep
+    nfeatures=boss,undead,mind_immunitet,plant,pawn,golem,mech
+    script_calccells=satyr_tire_calccells
+    picture=BA1_satyr_sleep_
+    picture_small=BA1_satyr_sleep_small.png
+    attack_cursor=magicstick
+    custom_params {
+      level=4
+      k=200-200
+      duration=2
+    }
+  }
+  dream_strike {
+    class=scripted
+    hinthead=satyr_dream_strike_head
+    hint=satyr_dream_strike_hint
+    reload=2
+    script_attack=satyr_dream_strike_attack
+    script_calccells=satyr_dream_strike_calccells
+    picture=BA1_dream_strike_
+    picture_small=BA1_dream_strike_small.png
+    attack_cursor=magicstick
+    damage {
+      magic=5,12
+    }
+    custom_params {
+      dam=5-12
+      dmgtype=magic
+    }
+  }
+  satyr_heal {
+    class=scripted
+    hinthead=satyr_heal_head
+    hint=satyr_heal_hint
+    hint_gen_script=repair_hint
+    moves=2
+    features=plant
+    script_attack=satyr_heal
+    script_calccells=calccells_all_plant_need_cure_around
+    picture=BA1_satyr_song_
+    picture_small=BA1_satyr_song_small.png
+    attack_cursor=magicstick
+    custom_params {
+      heal=12
+    }
+  }
+  arena_bonuses {
+    1 {
+      logbits=dungeon
+      daytime=8
+      initiative=-2
+    }
+  }
+
+  each_turn_script=kbtome_turn_satyr
+}
+scripts {
+  scenario=default_scenario
+  idle=default_idle
+  subturn_modificators=satyr_modificator
+}
+animations {
+  idle=/t:1:4:idlemain:1:1:rarelist
+  rarelist=/fwd:1:rare
+  idlemain=imp_idle.bsa/fr:25:50
+  rare=imp_rare.bsa/fr:25:50
+  attack=imp_cast.bsa/fr:25:50
+  cast=imp_cast.bsa/fr:25:50
+  fear=imp_rare.bsa/fr:25:50
+  sleep=imp_cast.bsa/fr:25:50
+  speed=imp_rare.bsa/fr:25:50
+  move=imp_move.bsa/fr:25:50
+  start=imp_start.bsa/fr:25:50
+  stop=imp_stop.bsa/fr:25:50
+  clock=imp_clock.bsa/fr:25:50
+  contra=imp_contra.bsa/fr:25:50
+  clock2=imp_2clock.bsa/fr:25:50
+  contra2=imp_2contra.bsa/fr:25:50
+  lturn=imp_lturn.bsa/fr:25:50
+  rturn=imp_rturn.bsa/fr:25:50
+  damage=imp_damage.bsa/fr:25:50
+  slew=imp_slew.bsa/fr:25:50
+  rush=imp_rush.bsa/fr:25:50
+  death=imp_death.bsa/fr:25:50
+  respawn=imp_respawn.bsa/fr:25:50
+  cursor=imp_rare.bsa/fr:25:50
+  teleout=imp_idle.bsa/fr:25:50
+  telein=imp_idle.bsa/fr:25:50/r:0:35
+  happy=/fwd:1:rare
+  victory=/t:1:2:rare:1:2:idlemain
+  @teleout {
+    10.0=alpha/1/25
+  }
+  @telein {
+    10.0=alpha/0/25
+  }
+  @attack {
+    11.5?x=
+    0.0=cam
+  }
+  @cast {
+    16.0?x=
+    0.0=cam
+  }
+  @sleep {
+    17.0?x=
+    0.0=cam
+  }
+  @fear {
+    25.0?x=
+    0.0=cam
+  }
+  @speed {
+    30.0?x=
+    0.0=cam
+  }
+  @rush {
+    16.0?x=
+    0.0=cam
+  }
+  @damage {
+    1.5?x=
+    0.0=cam
+  }
+  @death {
+    2.0?x=
+    0.0=cam
+  }
+}
+editor {
+  align=chessboard
+  scale=1
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  1 {
+    dummy {
+      tag=throw
+      trans=-0.25/1.04999995/-1.35803223/0/-0/0/1
+    }
+    particle {
+      animation=fear
+      frame=5/20
+      file=cast_necromant_cluster.ptb
+    }
+    particle {
+      trans=0/0.3704834/0/-3.1415925/-1.57079637/0/0.99999756
+      animation=fear
+      frame=8/25
+      file=cast_necromant_horiz.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/0.60000002
+      animation=fear
+      frame=20/35
+      file=cast_necromant_sculls.ptb
+    }
+    particle {
+      trans=0/-1/0/0/-0/0/1
+      animation=speed
+      frame=10/30
+      file=cast_necromant_cluster.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/0.5
+      animation=speed
+      frame=20/35
+      file=post_music_notes.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/1
+      animation=speed
+      frame=15/35
+      file=post_song_stars.ptb
+    }
+  }
+  1 {
+    sound {
+      animation=move
+      frame=0.01/2.00999999
+      file=imp_move
+      fadetime=60
+    }
+    sound {
+      animation=rare
+      frame=0.01/2.00999999
+      file=imp_rare
+      fadetime=60
+    }
+    sound {
+      animation=attack
+      frame=0.01/2.00999999
+      file=imp_attack
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01
+      file=imp_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01
+      file=imp_stop
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01
+      file=imp_clock
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01
+      file=imp_contra
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01
+      file=imp_clock2
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01
+      file=imp_contra2
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01
+      file=imp_turn
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01
+      file=imp_turn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01
+      file=imp_damage
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01
+      file=imp_slew
+      fadetime=60
+    }
+    sound {
+      animation=rush
+      frame=0.01/2.00999999
+      file=imp_rush
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01
+      file=imp_death
+      fadetime=60
+    }
+    sound {
+      animation=cursor
+      frame=0.01/2.00999999
+      file=imp_rare
+      fadetime=60
+    }
+    sound {
+      animation=cast
+      frame=0.01/2.00999999
+      file=imp_cast
+      fadetime=60
+    }
+  }
+  0 {
+    particle {
+      trans=0/-0/0/0.75
+      file=attack_druid_bullet_core.ptb
+    }
+    slot=0
+  }
+  0 {
+    particle {
+      trans=0/-0/0/0.75
+      file=attack_druid_bullet_core.ptb
+    }
+    particle {
+      trans=0/-0/0/0.30000001
+      animation=attack
+      frame=5/30
+      file=death_stars.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=sleep
+      frame=10/20
+      file=lina_icicle_tail.ptb
+    }
+    slot=1
+  }
+  0 {
+    particle {
+      trans=0.06/0/0/0/-0/0/0.69999999
+      file=move_imp_eye.ptb
+    }
+    particle {
+      trans=-0.06/0/0/0/-0/0/0.69999999
+      file=move_imp_eye.ptb
+    }
+    slot=2
+  }
+  0 {
+    particle {
+      trans=-0.12359619/0/0/0/-0/0/0.60000002
+      animation=move
+      frame=2
+      file=dynam_acidflow.ptb
+    }
+    slot=3
+  }
+  0 {
+    particle {
+      trans=0/-0/0/0.60000002
+      animation=move
+      frame=0/3
+      file=dynam_acidflow.ptb
+    }
+    particle {
+      trans=0/-0/0/0.60000002
+      animation=move
+      frame=4
+      file=dynam_acidflow.ptb
+    }
+    slot=4
+  }
+  1 {
+    particle {
+      animation=attack
+      frame=16/18
+      file=cast_druid_accum.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=sleep
+      frame=16/23
+      file=cast_druid_arx.ptb
+    }
+    coord=-0.25/1.04999995/-1.35803223/0/-0/0/1
+  }
+}
+prefetch {
+  imp_idle.bsa=file
+  imp_rare.bsa=file
+  imp_attack.bsa=file
+  imp_move.bsa=file
+  imp_start.bsa=file
+  imp_stop.bsa=file
+  imp_clock.bsa=file
+  imp_contra.bsa=file
+  imp_2clock.bsa=file
+  imp_2contra.bsa=file
+  imp_lturn.bsa=file
+  imp_rturn.bsa=file
+  imp_damage.bsa=file
+  imp_death.bsa=file
+  imp_respawn.bsa=file
+  imp_special.bsa=file
+  imp_rush.bsa=file
+}

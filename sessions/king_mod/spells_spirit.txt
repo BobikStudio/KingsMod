@@ -1,0 +1,376 @@
+///////////////////////////////////////
+/// ПОРЯДОК  
+///////////////////////////////////////
+
+// Косяк пираний
+spell_fishes {
+  category=s
+  rare=1
+  profit=3
+  price=21000
+  hide=0
+  image=book_spell_piranyha_bites.png
+  button_image=book_scroll_piranyha_bites.png
+  label=SN_spell_fishes
+  attack=scripted
+  school=3
+  hint=spell_fishes_hint
+  hint_header=spell_fishes_header
+  
+  scripted {
+    always_hint=1
+    ai_ignore=1
+    script_attack=slime_fishes
+    script_highlight=slime_fishes_highlight
+    script_calccells=slime_fishes_calc_cells
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    //nfeatures=magic_immunitet
+  }
+  params {
+    typedmg=physical
+    damage=80-120
+    lvl_dmg=100
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=15,10
+    2=20,15
+    3=25,20
+  }
+}
+
+//камнепад
+spell_rockfall {
+  category=s
+  profit=2
+  price=17000
+  hide=0
+  rare=1
+  image=book_spell_rockfall.png
+  button_image=book_scroll_rockfall.png
+  label=SN_spell_rockfall
+  attack=scripted
+  school=3
+  hint=spell_rockfall_hint
+  hint_header=spell_rockfall_header
+  
+  scripted {
+    always_hint=1
+    ai_ignore=1
+    script_attack=therock_rockfall
+    script_calccells=therock_rockfall_select
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    //nfeatures=magic_immunitet
+  }
+  params {
+    typedmg=physical
+    damage=50-80
+    lvl_dmg=100
+    count=3,7,19
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=30,10
+    2=35,15
+    3=45,20
+  }
+}
+
+spell_quake {
+  category=s
+  profit=4
+  price=38000
+  hide=0
+  rare=1
+  image=book_spell_earth_quake.png
+  button_image=book_scroll_earth_quake.png
+  label=SN_spell_quake
+  attack=scripted
+  school=1
+  hint=spell_quake_hint
+  hint_header=spell_quake_header
+  
+  scripted {
+    always_hint=0
+    ai_ignore=1
+    script_attack=therock_quake
+    script_calccells=
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    //nfeatures=magic_immunitet
+  }
+  params {
+    typedmg=physical
+    damage=50-150
+    lvl_dmg=150
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=25,10
+    2=35,20
+    3=50,30
+  }
+}
+
+spell_armor {
+  category=s
+  profit=3
+  price=17000
+  rare=1
+  hide=0
+  image=book_spell_spectral_armor.png
+  button_image=book_scroll_spectral_armor.png
+  label=SN_spell_armor
+  attack=scripted
+  school=2
+  hint=spell_armor_hint
+  hint_header=spell_armor_header
+  onremove=spell_slime_glot_onremove
+  
+  scripted {
+    always_hint=0
+    ai_ignore=1
+    script_attack=slime_glot
+    script_calccells=calccells_all_ally
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=pawn,orb,magic_immunitet,autodebuff
+  }
+  params {
+    duration=3,4,5
+    type=bonus
+    typedmg=physical
+    health=300,700,1500
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=15,10
+    2=18,10
+    3=23,10
+  }
+}
+
+spell_splash {
+  category=s
+  profit=1
+  price=2000
+  hide=0
+  rare=1
+  image=book_spell_poison_splash.png
+  button_image=book_scroll_poison_splash.png
+  label=SN_spell_splash
+  attack=scripted
+  school=2
+  hint=spell_splash_hint
+  hint_header=spell_splash_header
+  
+  scripted {
+    always_hint=1
+    ai_ignore=1
+    script_attack=slime_spittle
+    script_calccells=calccells_all_enemy
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+  }
+  params {
+    duration=3,4,5
+    type=penalty
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    typedmg=poison
+    poison=10-30 // 6-10 9 - 15
+    damage=20-60
+    lvl_dmg=120
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,5
+    2=10,7
+    3=10,10
+  }
+}
+
+spell_orb {
+  category=s
+  profit=4
+  rare=1
+  price=35000
+  hide=0
+  image=book_spell_orb.png
+  button_image=book_scroll_orb.png
+  label=SN_spell_orb
+  attack=scripted
+  school=2
+  hint=spell_orb_hint
+  hint_header=spell_orb_header
+  
+  scripted {
+    always_hint=0
+    ai_ignore=1
+    script_attack=spell_summon_orb
+    script_calccells=calccells_all_empty
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    //nfeatures=magic_immunitet
+  }
+  params {
+    unit_name=orb_small,orb,orb_big
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=20,10
+    2=30,20
+    3=40,35
+  }
+}
+
+spell_icethorn {
+  category=s
+  profit=3
+  price=7000
+  rare=1
+  hide=0
+  image=book_spell_ice_thorns.png
+  button_image=book_scroll_ice_thorns.png
+  label=SN_spell_icethorn
+  attack=scripted
+  school=1
+  hint=spell_icethorn_hint
+  hint_header=spell_icethorn_header
+  
+  scripted {
+    always_hint=0
+    ai_ignore=1
+    script_attack=lina_devatron
+    script_highlight=devatron_highlight
+    script_calccells=devatron_calccells
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    //nfeatures=magic_immunitet
+  }
+  params {}
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=20,10
+    2=15,8
+    3=10,6
+  }
+}
+
+spell_gizmo {
+  category=s
+  profit=3
+  price=8000
+  hide=0
+  rare=1
+  image=book_spell_gizmo.png
+  button_image=book_scroll_gizmo.png
+  label=SN_spell_gizmo
+  attack=scripted
+  school=1
+  hint=spell_gizmo_hint
+  hint_header=spell_gizmo_header
+  
+  scripted {
+    always_hint=0
+    ai_ignore=1
+    script_attack=lina_gizmo
+    script_calccells=gizmo_calccells
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    //nfeatures=magic_immunitet
+  }
+  params {
+    typedmg=astral
+    damage=100-150
+    heal=100
+    lvl_dmg=150
+    lvl_heal=100
+    apally=0,0,1
+    apenemy=0,1,1
+    dispellbad=1,1,1
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=20,10
+    2=20,15
+    3=25,20
+  }
+}
+
+spell_souldrain {
+  category=s
+  profit=2
+  price=25000
+  rare=1
+  hide=0
+  image=book_spell_soul_drain.png
+  button_image=book_scroll_soul_drain.png
+  label=SN_spell_souldrain
+  attack=scripted
+  school=3
+  hint=spell_souldrain_hint
+  hint_header=spell_souldrain_header
+  
+  scripted {
+    always_hint=1
+    nfeatures=pawn,undead,golem,plant,mech,magic_immunitet,boss
+    ai_ignore=1
+    script_attack=death_reaping
+    script_calccells=calccells_all_enemy_actors_takes_damage
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+  }
+  params {
+    typedmg=astral
+    kill=10,20,30
+    lvl_dmg=100
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,10
+    2=20,20
+    3=40,30
+  }
+}
+
+spell_darkhole {
+  category=s
+  profit=5
+  rare=1
+  price=60000
+  hide=0
+  image=book_spell_black_hole.png
+  button_image=book_scroll_black_hole.png
+  label=SN_spell_darkhole
+  attack=scripted
+  school=3
+  hint=spell_darkhole_hint
+  hint_header=spell_darkhole_header
+  
+  scripted {
+    always_hint=0
+    ai_ignore=1
+    script_attack=death_blackhole
+    script_calccells=
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    //nfeatures=magic_immunitet
+  }
+  params {
+    typedmg=astral
+    damage=150-250
+    lvl_dmg=100
+    level_influence=50
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=30,20
+    2=45,25
+    3=60,30
+  }
+}

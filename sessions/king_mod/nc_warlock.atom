@@ -1,0 +1,460 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_warlock.bma
+  cullcat=0
+}
+
+arena_params {
+  features_label=nc_refresh_nc_warlock_features
+  features_hints=nc_refresh_nc_warlock_feature_0_head/nc_refresh_nc_warlock_feature_0_hint,nc_refresh_nc_warlock_feature_1_head/nc_refresh_nc_warlock_feature_1_hint
+  race=demon
+  cost=4000
+  level=5
+  leadership=800
+  attack=22
+  defense=18
+  defenseup=5
+  initiative=3
+  speed=2
+  hitpoint=300
+  movetype=0
+  krit=12
+  hitback=1
+  hitbackprotect=0
+  attacks=moveattack,shot,hell_breath,portal,doom
+  //posthitmaster=features_curse
+  features=demon,shot,humanoid,mage
+
+  arena_bonuses {
+    1 {
+      logbits=lava
+      defense=50%
+    }
+    2 {
+      logbits=winter
+      defense=-50%
+    }
+  }
+
+resistances {
+ physical=0
+ poison=0
+ magic=25
+ fire=50
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    group=1,1
+    nonextifenemy=1
+    ad_factor=1
+
+damage {
+ magic=12,18
+}
+    custom_params {
+      burn=0
+      freeze=0
+    }
+  }
+
+shot {
+    group=1,2
+    showdmg=1
+    device=skull_ball
+    base_attack=1
+    class=throw
+    distance=4
+    mindist=1
+    friendly_fire=0
+    penalty=0.5
+    animation=throw_attack/throw/thtarget
+    throw=skull_ball
+    framekey=x
+
+damage {
+ magic=12,18
+}
+  }
+
+hell_breath {
+  hint=nc_refresh_nc_warlock_hell_breath_hint
+  hinthead=nc_refresh_nc_warlock_hell_breath_head
+  reload=2
+  nfeatures=demon,magic_immunitet,pawn,boss
+ class=scripted
+ attack_cursor=magicstick
+ no_hint=1
+ ad_factor=0
+ script_attack=nc_roster_hell_breath
+ script_calccells=calccells_all_ally
+ picture=BA1_Bless_
+ picture_small=BA1_Bless_small.png
+}
+
+portal {
+  hint=nc_refresh_nc_warlock_portal_hint
+  hinthead=nc_refresh_nc_warlock_portal_head
+  moves=2
+ class=scripted
+ attack_cursor=magicstick
+ no_hint=1
+ ad_factor=0
+ script_attack=nc_roster_summon
+ script_calccells=calccells_all_empty_around
+ picture=BA1_call_demon_
+ picture_small=BA1_call_demon_small.png
+
+custom_params {
+  budget_percent=30
+  units=cerberus,demon,demon2
+}
+}
+
+doom {
+  hint=nc_refresh_nc_warlock_doom_hint
+  hinthead=nc_refresh_nc_warlock_doom_head
+  moves=1
+  nfeatures=magic_immunitet,boss,pawn
+ class=scripted
+ attack_cursor=magicstick
+ no_hint=1
+ ad_factor=0
+ script_attack=nc_roster_doom
+ script_calccells=calccells_all_enemy_no_magic_immunitet
+ picture=BA1_Random_Spell_
+ picture_small=BA1_Random_Spell_small.png
+}
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+
+animations {
+  idle=nc_warlock_idle.bsa/fr:30:30
+  attack=nc_warlock_attack.bsa/fr:30:30
+  death=nc_warlock_death.bsa/fr:30:30
+  move=nc_warlock_move.bsa/fr:35:70
+  move_uni=nc_warlock_move_uni.bsa/fr:35:70
+  start=nc_warlock_start.bsa/fr:35:70
+  stop=nc_warlock_stop.bsa/fr:35:70
+  clock=nc_warlock_clock.bsa/fr:40:80
+  contra=nc_warlock_contra.bsa/fr:40:80
+  clock2=nc_warlock_clock2.bsa/fr:40:80
+  contra2=nc_warlock_contra2.bsa/fr:40:80
+  lturn=nc_warlock_lturn.bsa/fr:35:70
+  rturn=nc_warlock_rturn.bsa/fr:35:70
+  slew=nc_warlock_slew.bsa/fr:30:30
+  idlemain=nc_warlock_idle.bsa/fr:30:30
+  rare=nc_warlock_idle.bsa/fr:30:30
+  damage=nc_warlock_idle.bsa/fr:30:30
+  respawn=nc_warlock_idle.bsa/fr:30:30
+  cursor=nc_warlock_idle.bsa/fr:30:30
+  teleout=nc_warlock_idle.bsa/fr:30:30
+  telein=nc_warlock_idle.bsa/fr:30:30
+  happy=nc_warlock_idle.bsa/fr:30:30
+  victory=nc_warlock_idle.bsa/fr:30:30
+  cast=nc_warlock_attack.bsa/fr:30:30
+  perk_cast=nc_warlock_spell.bsa/fr:30:30
+  throw_attack=nc_warlock_spell.bsa/fr:30:30
+
+  @attack {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @cast {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @perk_cast {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @throw_attack {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 19.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 19.0?y=
+}
+
+  cure=nc_warlock_spell.bsa/fr:30:30
+  special=nc_warlock_spell.bsa/fr:30:30
+  castmagic=nc_warlock_spell.bsa/fr:30:30
+  transform=nc_warlock_spell.bsa/fr:30:30
+  mark=nc_warlock_spell.bsa/fr:30:30
+  power=nc_warlock_spell.bsa/fr:30:30
+  rush=nc_warlock_spell.bsa/fr:30:30
+  @respawn {
+    19.0?x=
+    19.0?y=
+  }
+  @cursor {
+    19.0?x=
+    19.0?y=
+  }
+  @teleout {
+    19.0?x=
+    19.0?y=
+  }
+  @telein {
+    19.0?x=
+    19.0?y=
+  }
+  @cure {
+    19.0?x=
+    19.0?y=
+  }
+  @special {
+    19.0?x=
+    19.0?y=
+  }
+  @castmagic {
+    19.0?x=
+    19.0?y=
+  }
+  @transform {
+    19.0?x=
+    19.0?y=
+  }
+  @mark {
+    19.0?x=
+    19.0?y=
+  }
+  @power {
+    19.0?x=
+    19.0?y=
+  }
+  @rush {
+    19.0?x=
+    19.0?y=
+  }
+
+ longattack=nc_warlock_spell.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_warlock_spell.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_warlock_spell.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  scale=1
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  0 {
+    particle {
+      trans=0/-0/0/1
+      animation=cast
+      frame=0/1655
+      restart=true
+      file=bgrem_bright_tail.ptb
+    }
+    slot=5
+  }
+  1 {
+    particle {
+      trans=0/-0/0/0.69999999
+      animation=cast
+      frame=13/22
+      file=cast_evilbook_rays.ptb
+    }
+    particle {
+      trans=0/0.2/0/0/-0/0/0.69999999
+      animation=cast
+      frame=15/22
+      file=cast_demonportal_blast.ptb
+    }
+    coord=0.3704834/2.09869385/-0.2/0/-0/0/1
+  }
+  1 {
+    sound {
+      animation=attack
+      frame=0.01/2.00999999
+      file=necromant_attack
+      fadetime=60
+    }
+    sound {
+      animation=move
+      frame=0.01
+      file=necromant_move
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01
+      file=necromant_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01
+      file=necromant_stop
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01
+      file=necromant_clock
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01
+      file=necromant_contra
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01
+      file=necromant_clock2
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01
+      file=necromant_contra2
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01
+      file=necromant_turn
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01
+      file=necromant_turn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01
+      file=necromant_damage
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01
+      file=necromant_death
+      fadetime=60
+    }
+    sound {
+      animation=cast
+      frame=0.01/2.00999999
+      file=necromant_cast
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01
+      file=necromant_slew
+      fadetime=60
+    }
+    sound {
+      animation=happy
+      frame=0.01/2.00999999
+      file=necromant_happy
+      fadetime=60
+    }
+    sound {
+      animation=throw_attack
+      frame=0.01/2.00999999
+      file=necromant_throw_attack
+      fadetime=60
+    }
+  }
+  1 {
+    particle {
+      trans=0/1.20000005/-1.5/-0.23268609/1.47386813/0/0.60000002
+      animation=throw_attack
+      frame=10/16
+      file=dynam_firearrow_core.ptb
+    }
+  }
+  1 {
+    particle {
+      trans=0/0/0.3704834/0/-0/0/1
+      animation=throw_attack
+      frame=13
+      file=magic_dispel_star.ptb
+    }
+    omni {
+      trans=0/-0/0/1
+      animation=throw_attack
+      frame=13/35
+      restart=true
+      lightland=true
+      key=0.2/FFFF595E/2/1.5
+      key=1/FF000000/2/1
+    }
+    coord=0/1.20000005/-1.60000002/3.10276365/-0/0/1
+  }
+}
+
+prefetch {
+  nc_warlock_attack.bsa=file
+  nc_warlock_clock.bsa=file
+  nc_warlock_clock2.bsa=file
+  nc_warlock_contra.bsa=file
+  nc_warlock_contra2.bsa=file
+  nc_warlock_death.bsa=file
+  nc_warlock_idle.bsa=file
+  nc_warlock_lturn.bsa=file
+  nc_warlock_move.bsa=file
+  nc_warlock_move_uni.bsa=file
+  nc_warlock_rturn.bsa=file
+  nc_warlock_slew.bsa=file
+  nc_warlock_spell.bsa=file
+  nc_warlock_start.bsa=file
+  nc_warlock_stop.bsa=file
+}

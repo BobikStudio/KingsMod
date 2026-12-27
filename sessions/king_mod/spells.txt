@@ -1,0 +1,2730 @@
+==spells_spirit.txt
+///////////////////////////////////////
+/// ПОРЯДОК  
+///////////////////////////////////////
+
+// Рассеивание 
+// 1урв - все со своих. 2урв - все со всех, 3ий - со своих плохое с врагов хорошее
+spell_dispell {
+  category=s
+  profit=1
+  price=400
+  image=book_spell_dispell.png
+  button_image=book_scroll_dispell.png
+  label=SN_dispell
+  attack=scripted
+  hint_config=object_spell
+  school=1
+  hint_config=object_spell
+  hint=spell_dispell_hint
+  hint_header=spell_dispell_header
+  icon=book_spell_dispell.png
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_dispell_attack
+    script_calccells=calccells_one_intellect
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=0
+    target=ally,all,all		// на кого действует
+    spell=all,all,custom	// какие эффекты снимает
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,1
+    2=5,2
+    3=5,5
+  }
+}
+
+// Лечение. Наносит урон нежити
+// На 3-ем уровне снимает Отравление, Чуму и Слабость
+spell_healing {
+  category=s
+  profit=1
+  image=book_spell_healing.png
+  button_image=book_scroll_healing.png
+  label=SN_healing
+  attack=scripted
+  school=1
+  hInt_config=object_spell
+  hint=spell_healing_hint
+  hint_header=spell_healing_header
+  price=700
+  
+  scripted {
+    script_attack=spell_cure_attack
+    log_label=null
+    warning=warning_cure
+    script_calccells=calccells_all_need_cure_all
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=demon,magic_immunitet,pawn,boss,plant,golem
+  }
+  params {
+    rephits=50          	// урон в формате min-max
+    typedmg=magic    // тип урона
+    lvl_dmg=200             // прирост урона с уровнем в %
+    duration=0              // длительность. Хотя бы 0 должно быть у каждого спелла для корректного хинта
+    prc_damage=100            // какой процент наносит урон нежити заклинание от базовой силы
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=3,1
+    2=2,2
+    3=1,3
+  }
+}
+
+// Беззащитность
+spell_defenseless {
+  profit=1
+  category=s
+  price=500
+  image=book_spell_defenseless.png
+  button_image=book_scroll_defenseless.png
+  icon=s_overtime_defenseless.png
+  label=SN_defenseless
+  attack=scripted
+  school=1
+  hint_config=object_spell
+  hint=spell_defenseless_hint
+  hint_header=spell_defenseless_header
+  icon=book_spell_defenseless.png
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_defenseless_attack
+    script_calccells=calccells_all_enemy
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=3,4,5
+    defless=30
+    lvl_def=50  //на сколько % усиливается действие с уровенем
+    type=penalty
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=2,1
+    2=4,2
+    3=6,4
+  }
+}
+
+// Каменная кожа
+spell_stone_skin {
+  category=s
+  profit=1
+  price=350
+  hide=0
+  image=book_spell_stone_skin.png
+  icon=s_overtime_stone_skin.png
+  button_image=book_scroll_stone_skin.png
+  label=SN_stone_skin
+  attack=scripted
+  school=2
+  hint=spell_stone_skin_hint
+  hint_header=spell_stone_skin_header
+  icon=book_spell_stone_skin.png
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_stone_skin_attack
+    script_calccells=calccells_all_ally
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=3,4,5
+    type=bonus
+    power=20,30,40
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    penalty=1,1,1		// на сколько падает инициатива
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=3,1
+    2=5,2
+    3=7,4
+  }
+}
+
+// Стрелы Дракона
+// Дает лучникам стрелы, игнорирующие дистанцию, броню и все резисты
+spell_dragon_arrow {
+  category=s
+  icon=s_overtime_dragon_arrow.png
+  profit=2
+  price=2300
+  button_image=book_scroll_dragon_arrow.png
+  image=book_spell_dragon_arrow.png
+  label=SN_dragon_arrow
+  
+  hint_config=object_spell
+  school=1
+  hint=spell_dragon_arrow_hint
+  hint_header=spell_dragon_arrow_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    features=archer
+    script_attack=spell_dragon_arrow_attack
+    script_calccells=calccells_all_ally
+    attack_cursor=magicstick
+  }
+  params {
+    count=1,2,3 // сколько дается стрел лучникам
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=4,2
+    2=4,3
+    3=4,4
+  }
+}
+
+// Магическая секира
+spell_magic_axe {
+  category=s
+  profit=2
+  price=2500
+  image=book_spell_magic_axe.png
+  button_image=book_scroll_magic_axe.png
+  label=SN_magic_axe
+  
+  attack=scripted
+  school=1
+  hint_config=object_spell
+  hint=spell_magic_axe_hint
+  hint_header=spell_magic_axe_header
+  
+  scripted {
+    script_attack=spell_magic_axe_attack
+    script_calccells=calccells_all_enemy_actors_takes_damage
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet
+    ad_factor=0  // use attack/defense
+  }
+  params {
+    duration=0
+    damage=100	// урон 1 топора
+    typedmg=physical
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,2
+    2=10,4
+    3=15,6
+  }
+}
+
+// Благословление 
+spell_bless {
+  category=s
+  profit=2
+  price=1800
+  image=book_spell_bless.png
+  button_image=book_scroll_bless.png
+  icon=s_overtime_bless.png
+  label=SN_bless
+  attack=scripted
+  school=1
+  hint_config=object_spell
+  hint=spell_bless_hint
+  hint_header=spell_bless_header
+  icon=book_spell_bless.png
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_bless_attack
+    script_calccells=calccells_complex_ally
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=undead,magic_immunitet,pawn,boss
+  }
+  params {
+    duration=2,3,3
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    unit_count=one,one,all
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,3
+    2=10,3
+    3=20,10
+  }
+}
+
+//Прилив сил
+spell_adrenalin {
+  category=s
+  profit=3
+  price=3500
+  icon=s_overtime_reaction.png
+  image=book_spell_adrenalin.png
+  button_image=book_scroll_adrenalin.png
+  label=SN_adrenalin
+  hint_config=object_spell
+  school=1
+  hint=spell_adrenalin_hint
+  hint_header=spell_adrenalin_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    nfeatures=magic_immunitet,pawn,boss
+    script_attack=spell_adrenalin_attack
+    script_calccells=calccells_all_ally
+    attack_cursor=magicstick
+  }
+  params {
+    power=1,2,3
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=20,6
+    2=20,6
+    3=20,6
+  }
+}
+
+// Миролюбие.
+spell_pacifism {
+  category=s
+  profit=3
+  price=2800
+  image=book_spell_pacifism.png
+  button_image=book_scroll_pacifism.png
+  icon=s_overtime_pacifism.png
+  label=SN_pacifism
+  attack=scripted
+  hint_config=object_spell
+  school=1
+  hint_config=object_spell
+  hint=spell_pacifism_hint
+  hint_header=spell_pacifism_header
+  icon=book_spell_pacifism.png
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_pacifism_attack
+    script_calccells=calccells_all_one
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=3,4,5
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    penalty=30,30,30	// на сколько падает наносимый урон
+    bonus=30,40,50	// на сколько растет хитпоинт
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,3
+    2=7,3
+    3=10,3
+  }
+}
+
+// Убийца Драконов
+spell_dragon_slayer {
+  profit=3
+  category=s
+  price=5000
+  icon=s_overtime_dragon_slayer.png
+  image=book_spell_dragon_slayer.png
+  button_image=book_scroll_dragon_slayer.png
+  label=SN_dragon_slayer
+  hint_config=object_spell
+  school=1
+  hint=spell_dragon_slayer_hint
+  hint_header=spell_dragon_slayer_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_dragon_slayer_attack
+    script_calccells=calccells_complex_ally
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=3,4,4
+    bonus_damage=20,30,30 // бонус урона в %
+    unit_count=one,one,all
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    script=post_spell_dragon_slayer
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,3
+    2=10,3
+    3=25,25
+  }
+}
+
+// Феникс 
+spell_phoenix {
+  category=s
+  profit=3
+  price=7000
+  icon=s_overtime_phoenix.png
+  image=book_spell_phoenix.png
+  button_image=book_scroll_phoenix.png
+  label=SN_phoenix
+  hint_config=object_spell
+  school=1
+  hint=spell_phoenix_hint
+  hint_header=spell_phoenix_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_phoenix_call_new
+    script_calccells=calccells_ally_empty_around
+    //calccells_all_empty
+    attack_cursor=magicstick
+  }
+  params {
+    unit_name=phoenix_young,phoenix,phoenix_old
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=20,10
+    2=25,15
+    3=35,20
+  }
+}
+
+// Природный Зов
+spell_animal_call {
+  category=s
+  profit=1
+  price=2500
+  icon=s_overtime_animal_call.png
+  image=book_spell_animal_call.png
+  button_image=book_scroll_animal_call.png
+  label=SN_animal_call
+  hint_config=object_spell
+  school=1
+  hint=spell_animal_call_hint
+  hint_header=spell_animal_call_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_animal_call
+    script_calccells=calccells_ally_empty_around
+    //calccells_all_empty
+    attack_cursor=magicstick
+  }
+  params {
+    units=bear,bear2,bear_white,wolf,graywolf,unicorn,unicorn2,snake,snake_green,snake_royal,griffin,griffin2,dragonfly_fire,dragonfly_lake,hyena
+    lead=300,700,1500
+    level=2,3,4
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=20,4
+    2=30,8
+    3=40,12
+  }
+}
+
+// Управление Гневом
+spell_anger_management {
+  category=s
+  profit=3
+  price=7000
+  icon=s_overtime_anger_management.png
+  image=book_spell_anger_management.png
+  button_image=book_scroll_anger_management.png
+  label=SN_anger_management
+  hint_config=object_spell
+  school=1
+  hint=spell_anger_management_hint
+  hint_header=spell_anger_management_header
+  
+  attack=scripted
+  
+  scripted {
+    ai_ignore=1
+    no_hint=1
+    script_attack=spell_anger_management
+    script_calccells=spell_anger_management_check
+    warning=warning_norage
+  }
+  params {
+    no_spend_mana=1
+    rage=35,45,55
+    mana=15,20,25
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=1,15
+    2=1,20
+    3=1,30
+  }
+}
+
+// Убийца Демонов
+spell_demon_slayer {
+  category=s
+  profit=4
+  hide=0
+  price=9000
+  icon=s_overtime_demon_slayer.png
+  image=book_spell_demon_slayer.png
+  button_image=book_scroll_demon_slayer.png
+  label=SN_demon_slayer
+  hint_config=object_spell
+  school=1
+  hint=spell_demon_slayer_hint
+  hint_header=spell_demon_slayer_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_demon_slayer_attack
+    script_calccells=calccells_complex_ally
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=3,4,4
+    bonus_damage=20,30,30 // бонус урона в %
+    unit_count=one,one,all
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    script=post_spell_demon_slayer
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,3
+    2=10,3
+    3=25,25
+  }
+}
+
+// Молния. Бьет всех  вокруг расщепляясь на разряды со второго уровня.
+spell_lightning {
+  category=s
+  profit=4
+  price=17000
+  image=book_spell_lightning.png
+  button_image=book_scroll_lightning.png
+  label=SN_lightning
+  school=1
+  hint_config=object_spell
+  hint=spell_lightning_hint
+  hint_header=spell_lightning_header
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=spell_lightning_attack
+    script_calccells=calccells_all_enemy_actors_takes_damage
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+  }
+  params {
+    damage=100-200               // урон в формате min-max
+    typedmg=magic    // тип урона
+    lvl_dmg=70              // прирост урона с уровнем в %
+    duration=0              // длительность
+    shock=15                        // вероятность шока в зависимости от уровня
+    count=0,2,4
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=15,7
+    2=25,10
+    3=35,20
+  }
+}
+
+// Воскрешение
+spell_resurrection {
+  category=s
+  profit=4
+  price=12000
+  image=book_spell_resurrection.png
+  button_image=book_scroll_resurrection.png
+  label=SN_resurrection
+  attack=scripted
+  school=1
+  hint_config=object_spell
+  hint=spell_resurrection_hint
+  hint_header=spell_resurrection_header
+  
+  scripted {
+    always_hint=1
+    log_label=null
+    warning=warning_resurrect
+    script_attack=spell_resurrection_attack
+    script_calccells=calccells_all_need_resurrect_ally
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,undead,plant,golem,pawn,boss,mech
+  }
+  params {
+    duration=0
+    rephits=200	// сколько лечит
+    lev_ref=100	// на сколько % повышается с уровнем
+    level=2,3,4
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,10
+    2=20,15
+    3=30,25
+  }
+}
+
+// Доспехи Бога
+spell_divine_armor {
+  category=s
+  profit=4
+  price=9000
+  image=book_spell_divine_armor.png
+  button_image=book_scroll_divine_armor.png
+  icon=s_overtime_divine_armor.png
+  label=SN_divine_armor
+  attack=scripted
+  school=1
+  hint_config=object_spell
+  hint=spell_divine_armor_hint
+  hint_header=spell_divine_armor_header
+  icon=book_spell_divine_armor.png
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_divine_armor_attack
+    script_calccells=calccells_all_ally
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=undead,magic_immunitet,pawn,boss
+  }
+  params {
+    duration=2,3,4
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    power=20,25,30
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=15,8
+    2=20,12
+    3=30,20
+  }
+}
+
+// Свет Жизни
+spell_holy_rain {
+  category=s
+  profit=5
+  price=50000
+  hide=0
+  rare=0
+  image=book_spell_holy_rain.png
+  label=SN_holy_rain
+  attack=scripted
+  school=1
+  hint_config=object_spell
+  hint=spell_holy_rain_hint
+  hint_header=spell_holy_rain_header
+  button_image=book_scroll_holy_rain.png
+  
+  scripted {
+    ai_ignore=1
+    script_attack=spell_holy_rain_attack
+    script_calccells=calccells_mass_all
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=pawn,boss
+  }
+  params {
+    rephits=150              // урон в формате min-max
+    typedmg=magic    // тип урона
+    lvl_dmg=90             // прирост урона с уровнем в %
+    duration=0              // длительность
+    prc_damage=100		// какая часть от силы лечения наносит урон. Можно ставить и больше 100%, тогда урон будет сильнее лечения
+    multi=7
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,4
+    2=20,8
+    3=30,16
+  }
+}
+
+// Ангел-Мститель
+spell_angel_avenger {
+  category=s
+  profit=2
+  price=2500
+  icon=s_overtime_angel_avenger.png
+  image=Book_Spell_angel_avenger.png
+  button_image=book_scroll_angel_avenger.png
+  label=SN_lightning
+  school=1
+  hint_config=object_spell
+  hint=spell_angel_avenger_hint
+  hint_header=spell_angel_avenger_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_angel_avenger_attack
+    script_calccells=calccells_all_ally
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+  }
+  params {
+    damage=80-120               // урон в формате min-max
+    type=bonus
+    typedmg=magic    // тип урона
+    lvl_dmg=80              // прирост урона с уровнем в %
+    duration=4,5,6              // длительность
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=15,7
+    2=20,10
+    3=25,15
+  }
+}
+
+///////////////////////////////////////
+/// ИСКАЖЕНИЕ
+///////////////////////////////////////
+
+// Точность
+spell_accuracy {
+  category=s
+  profit=1
+  price=500
+  icon=s_overtime_accuracy.png
+  button_image=book_scroll_accuracy.png
+  image=book_spell_accuracy.png
+  label=SN_accuracy
+  hint_config=object_spell
+  school=2
+  hint=spell_accuracy_hint
+  hint_header=spell_accuracy_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_accuracy_attack
+    script_calccells=calccells_complex_ally
+    attack_cursor=magicstick
+    features=shot
+    nfeatures=eyeless,magic_immunitet,pawn,boss
+  }
+  params {
+    duration=3,4,4
+    bonus=25,30,30
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    unit_count=one,one,all
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=2,2
+    2=4,4
+    3=16,16
+  }
+}
+
+// Ускорение 
+spell_haste {
+  category=s
+  profit=1
+  price=1000
+  image=book_spell_haste.png
+  button_image=book_scroll_haste.png
+  icon=s_overtime_haste.png
+  label=SN_haste
+  attack=scripted
+  school=2
+  hint=spell_haste_hint
+  hint_header=spell_haste_header
+  icon=book_spell_haste.png
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_haste_attack
+    script_calccells=calccells_complex_ally
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=3,4,4
+    bonus=1,2,2
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    unit_count=one,one,all
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=3,2
+    2=5,5
+    3=10,15
+  }
+}
+
+// Замедление
+spell_slow {
+  category=s
+  profit=1
+  price=1200
+  image=book_spell_slow.png
+  button_image=book_scroll_slow.png
+  icon=s_overtime_slow.png
+  label=SN_slow
+  attack=scripted
+  school=2
+  hint=spell_slow_hint
+  hint_header=spell_slow_header
+  icon=book_spell_slow.png
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_slow_attack
+    script_calccells=calccells_complex_enemy
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=2,3,3
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    penalty=1,2,3
+    unit_count=one,one,one
+    type=penalty
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,2
+    2=7,5
+    3=12,12
+  }
+}
+
+// Боевой Клич
+spell_reaction {
+  category=s
+  profit=2
+  price=2800
+  image=book_spell_reaction.png
+  button_image=book_scroll_reaction.png
+  icon=s_overtime_reaction.png
+  label=SN_reaction
+  attack=scripted
+  school=1
+  hint_config=object_spell
+  hint=spell_reaction_hint
+  hint_header=spell_reaction_header
+  icon=book_spell_reaction.png
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_reaction_attack
+    script_calccells=calccells_complex_ally
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=2,3,3
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    unit_count=all,all,all
+    bonus=1,2,3
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,3
+    2=10,12
+    3=15,20
+  }
+}
+
+// Берсеркер
+// Юнит сражается в режиме автобоя!
+spell_berserker {
+  category=s
+  profit=2
+  price=900
+  icon=s_overtime_berserker.png
+  image=book_spell_berserker.png
+  button_image=book_scroll_berserker.png
+  label=SN_berserker
+  hint_config=object_spell
+  school=2
+  hint=spell_berserker_hint
+  hint_header=spell_berserker_header
+  onremove=spell_berserker_onremove
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_berserker_attack
+    script_calccells=calccells_all_ally_level//one
+    attack_cursor=magicstick
+    nfeatures=mind_immunitet,magic_immunitet,pawn,boss,undead
+  }
+  params {
+    duration=3,4,5
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    attack_bonus=75,100,125
+    level=2,3,4
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=2,2
+    2=5,5
+    3=8,8
+  }
+}
+
+// снятие Берсеркера, невидимый автоспелл
+spell_berserker_duration_end {
+  category=s
+  hide=1
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=spell_berserker_duration_end
+  }
+}
+
+// Масляное Облако
+spell_shroud {
+  category=s
+  profit=2
+  hide=0
+  price=1000
+  icon=s_overtime_shroud.png
+  image=book_spell_shroud.png
+  button_image=book_scroll_shroud.png
+  label=SN_shroud
+  hint_config=object_spell
+  school=2
+  hint=spell_shroud_hint
+  hint_header=spell_shroud_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_shroud_attack
+    script_calccells=calccells_mass_all
+    attack_cursor=magicstick
+    log_label=add_blog_pelena
+    
+    custom_params {}
+  }
+  params {
+    duration=2,3,4
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    penalty=30,50,70
+    resistlow=20,30,40
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,2
+    2=5,4
+    3=5,6
+  }
+}
+
+// Зеркало боли
+spell_pain_mirror {
+  category=s
+  profit=2
+  price=1700
+  icon=s_overtime_pain_mirror.png
+  image=book_spell_pain_mirror.png
+  button_image=book_scroll_pain_mirror.png
+  label=SN_pain_mirror
+  hint_config=object_spell
+  school=2
+  hint=spell_pain_mirror_hint
+  hint_header=spell_pain_mirror_header
+  
+  attack=scripted
+  
+  scripted {
+    ai_ignore=1
+    script_attack=spell_pain_mirror_attack
+    script_calccells=calccells_pain_mirror
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    power=60,80,100
+  }
+  
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,2
+    2=7,7
+    3=10,10
+  }
+}
+
+// Мишень
+spell_target {
+  category=s
+  profit=3
+  price=2200
+  icon=s_overtime_target.png
+  image=book_spell_target.png
+  button_image=book_scroll_target.png
+  label=SN_target
+  hint_config=object_spell
+  school=2
+  hint=spell_target_hint
+  hint_header=spell_target_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_target_attack
+    script_calccells=calccells_all_ally
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=1,2,3
+    lvl=2,3,4
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=3,2
+    2=6,6
+    3=12,12
+  }
+}
+
+// Источник Магии
+spell_magic_source {
+  category=s
+  profit=2
+  price=1600
+  icon=s_overtime_magic_source.png
+  image=book_spell_magic_source.png
+  button_image=book_scroll_magic_source.png
+  label=SN_magic_source
+  hint_config=object_spell
+  school=2
+  hint=spell_magic_source_hint
+  hint_header=spell_magic_source_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_magic_source_attack
+    script_calccells=calccells_all_ally
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=3,4,5
+    penalty=5,10,15 //повышение защиты прибавка
+    mana=5,5,5			 // сколько маны дается
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    script=post_spell_mana_source
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,3
+    2=7,7
+    3=9,12
+  }
+}
+
+// Разбудить Дракона
+spell_dragon_wake {
+  category=s
+  profit=2
+  price=1600
+  icon=s_overtime_dragon_wake.png
+  image=book_spell_dragon_wake.png
+  button_image=book_scroll_dragon_wake.png
+  label=SN_dragon_wake
+  hint_config=object_spell
+  school=2
+  hint=spell_dragon_wake_hint
+  hint_header=spell_dragon_wake_header
+  
+  attack=scripted
+  
+  scripted {
+    ai_ignore=1
+    script_attack=spell_dragon_wake
+    script_calccells=spell_dragon_wake_check
+    warning=warning_pet_not_sleap
+  }
+  params {
+    mana=10,10,10 //сколько маны тратит спелл
+    manaburn=30,20,10 //сколько маны сгорает в %, дополнительно к фиксированному значению
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,5 //при изменении маны, нужно продублировать число в params.mana, т.к. скрипт должен знать сколько маны тратит спелл
+    2=10,10
+    3=10,15
+  }
+}
+
+// Ловушка
+// На 3-ем уровне отравляет
+// Какой уровень, столько ловушек можно поставить одновременнро
+spell_trap {
+  category=s
+  profit=2
+  hide=0
+  price=2200
+  icon=s_overtime_trap.png
+  image=book_spell_trap.png
+  button_image=book_scroll_trap.png
+  label=SN_trap
+  hint_config=object_spell
+  school=2
+  hint=spell_trap_hint
+  hint_header=spell_trap_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_trap_attack
+    script_calccells=calccells_all_empty
+    attack_cursor=magicstick
+    
+    custom_params {}
+  }
+  params {
+    duration=3,4,5	// время жизни
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    typedmg=physical
+    damage=80-120	// урон
+    lvl_dmg=120	// прирост урона с уровнем в %
+    count=1,1,1	// не используется
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,4
+    2=10,8
+    3=15,14
+  }
+}
+
+// Невидимость
+spell_invisibility {
+  category=s
+  profit=3
+  hide=0
+  price=6000
+  icon=s_overtime_invisibility.png
+  image=book_spell_invisibility.png
+  button_image=book_scroll_invisibility.png
+  label=SN_invisibility
+  hint_config=object_spell
+  school=2
+  hint=spell_invisibility_hint
+  hint_header=spell_invisibility_header
+  onremove=spell_invisibility_onremove
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    nfeatures=magic_immunitet,pawn,boss
+    script_attack=spell_invisibility
+    script_calccells=calccells_all_ally
+    attack_cursor=magicstick
+    custom_params {}
+  }
+  params {
+    duration=2,3,4
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    unit_count=one,one,one
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,3
+    2=20,6
+    3=30,9
+  }
+}
+
+// Меч-Призрак
+spell_ghost_sword {
+  category=s
+  profit=3
+  price=5000
+  image=book_spell_ghost_sword.png
+  button_image=book_scroll_ghost_sword.png
+  label=SN_ghost_sword
+  school=2
+  hint=spell_ghost_sword_hint
+  hint_header=spell_ghost_sword_header
+  
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=spell_ghost_sword_attack
+    script_calccells=calccells_all_enemy_actors_takes_damage
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+    
+  }
+  params {
+    duration=0
+    damage=100
+    typedmg=physical
+    lvl_dmg=100 //%
+    power=50,75,100
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,3
+    2=10,6
+    3=10,9
+  }
+}
+
+// Фантом
+spell_phantom {
+  category=s
+  profit=3
+  hide=0
+  price=6000
+  image=book_spell_phantom.png
+  button_image=book_scroll_phantom.png
+  icon=s_overtime_phantom.png
+  label=SN_phantom
+  attack=scripted
+  school=2
+  log_label=null
+  hint=spell_phantom_hint
+  hint_header=spell_phantom_header
+  icon=book_spell_phantom.png
+  onremove=spell_phantom_onremove
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_phantom_attack
+    script_calccells=calccells_phantom
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+    log_label=null
+  }
+  params {
+    duration=3,3,3
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    health=20,30,40	//% здоровья фантомного отряда от оригинала
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=15,3
+    2=20,6
+    3=25,9
+  }
+}
+
+// Телепорт
+// На 3, 5 и любое число клеток
+spell_teleport {
+  category=s
+  profit=3
+  price=7000
+  image=book_spell_teleport.png
+  button_image=book_scroll_teleport.png
+  label=SN_teleport
+  attack=scripted
+  school=2
+  hint=spell_teleport_hint
+  hint_header=spell_teleport_header
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_teleport_attack_new
+    script_calccells=calccells_teleport
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+    log_label=null
+  }
+  params {
+    duration=0
+    all=4               //когда начинает переносить всех юнитов, уровень заведомо недостижимый, значит никогда
+    dist=4,6,100    //радиус телепортации от переносимого юнита, если 100 - нет ограничений
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,2
+    2=8,5
+    3=12,15
+  }
+}
+
+// Карлик
+spell_pygmy {
+  category=s
+  profit=4
+  price=13000
+  icon=s_overtime_pygmy.png
+  button_image=book_scroll_pygmy.png
+  image=book_spell_pygmy.png
+  label=SN_pygmy
+  hint_config=object_spell
+  school=2
+  onremove=spell_pygmy_onremove
+  hint=spell_pygmy_hint
+  hint_header=spell_pygmy_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_pygmy_attack
+    script_calccells=calccells_all_enemy_level
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=2,2,2
+    level=2,3,4
+    int=0 // если =1 то интеллект влияет на длительность заклинания    
+    penalty=20,30,40
+    type=penalty
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,4
+    2=10,8
+    3=20,12
+  }
+}
+
+// Ослепление 
+spell_blind {
+  category=s
+  profit=4
+  price=9000
+  image=book_spell_blind.png
+  button_image=book_scroll_blind.png
+  icon=s_overtime_blind.png
+  label=SN_blind
+  attack=scripted
+  onremove=spell_blind_attack_onremove
+  school=2
+  hint=spell_blind_hint
+  hint_header=spell_blind_header
+  icon=book_spell_blind.png
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_blind_attack
+    script_calccells=calccells_all_enemy_level
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=eyeless,magic_immunitet,pawn,boss
+  }
+  params {
+    duration=2,2,2
+    level=2,3,4
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    type=penalty
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,4
+    2=15,8
+    3=20,12
+  }
+}
+
+// Гипноз 
+spell_hypnosis {
+  category=s
+  profit=5
+  price=25000
+  attack=scripted
+  icon=s_overtime_hypnosis.png
+  image=book_spell_hypnosis.png
+  button_image=book_scroll_hypnosis.png
+  label=SN_hypnosis
+  hint_config=object_spell
+  school=2
+  hint=spell_hypnosis_hint
+  hint_header=spell_hypnosis_header
+  onremove=spell_hypnosis_onremove
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_hypnosis_attack
+    script_calccells=calccells_hypnosis
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,mind_immunitet,undead,pawn,boss
+  }
+  params {
+    duration=2,2,2
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    power=40,60,80
+    level=2,3,4
+    type=bonus //это упырьское заклинание, т.к. когда враг под гипнозом - его нужно снимать, т.к. он свой
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=20,10
+    2=30,20
+    3=40,30
+  }
+}
+
+// Гейзер 
+spell_geyser {
+  category=s
+  profit=5
+  price=30000
+  hide=0
+  image=book_spell_geyser.png
+  button_image=book_scroll_geyser.png
+  label=SN_geyser
+  attack=scripted
+  school=2
+  hint=spell_geyser_hint
+  hint_header=spell_geyser_header
+  
+  scripted {
+    script_attack=spell_geyser_attack
+    script_calccells=
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+  }
+  params {
+    duration=0
+    typedmg=physical
+    damage=110-210
+    lvl_dmg=90
+    count=4,6,8	// максимальное количество поражаемых целей
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=20,10
+    2=30,20
+    3=40,30
+  }
+}
+
+// Экзорцизм
+// мощное заклинание по одной цели.
+spell_exorcism {
+  category=s
+  profit=4
+  price=10000
+  image=book_spell_exorcism.png
+  button_image=book_scroll_exorcism.png
+  label=SN_exorcism
+  school=2
+  hint=spell_exorcism_hint
+  hint_header=spell_exorcism_header
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=spell_exorcism_attack_new
+    script_calccells=calccells_exorcism
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,boss
+  }
+  params {
+    damage=200-200             // урон в формате min-max
+    typedmg=magic           // тип урона
+    lvl_dmg=100             // прирост урона с уровнем в %
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,8
+    2=20,14
+    3=30,20
+  }
+}
+
+// Время Назад
+spell_time_return {
+  category=s
+  profit=5
+  price=50000
+  image=book_spell_time_return.png
+  button_image=book_scroll_time_return.png
+  label=SN_time_return
+  school=2
+  hint=spell_time_return_hint
+  hint_header=spell_time_return_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_time_return
+    script_calccells=calccells_spell_time_return
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+  }
+  params {
+    level=3,4,5
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=30,10
+    2=30,20
+    3=30,30
+  }
+}
+
+///////////////////////////////////////
+/// ХАОС
+///////////////////////////////////////
+
+
+//Огненая Стрела
+spell_fire_arrow {
+  category=s
+  profit=1
+  price=700
+  image=book_spell_fire_arrow.png
+  button_image=book_scroll_fire_arrow.png
+  label=SN_fire_arrow
+  school=3
+  hint=spell_fire_arrow_hint
+  hint_header=spell_fire_arrow_header
+  
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=spell_fire_arrow_attack
+    script_calccells=calccells_all_enemy_actors_takes_damage
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+    
+  }
+  params {
+    damage=70               // урон в формате min-max
+    typedmg=fire    // тип урона
+    lvl_dmg=100             // прирост урона с уровнем в %
+    duration=0              // длительность
+    burn=20                     // вероятность поджога в зависимости от уровня
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,1
+    2=5,3
+    3=5,5
+  }
+}
+
+// Ядовитый Череп
+spell_smile_skull {
+  category=s
+  profit=1
+  price=900
+  image=book_spell_smile_skull.png
+  button_image=book_scroll_smile_skull.png
+  label=SN_smile_skull
+  attack=scripted
+  school=3
+  hint=spell_smile_skull_hint
+  hint_header=spell_smile_skull_header
+  
+  scripted {
+    script_attack=spell_smile_skull_attack
+    script_calccells=calccells_all_enemy_actors_takes_damage
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+  }
+  params {
+    duration=0
+    damage=40-140
+    lvl_dmg=80
+    typedmg=poison
+    poison=30
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,2
+    2=7,3
+    3=10,5
+  }
+}
+
+// Испуг
+spell_scare {
+  category=s
+  profit=1
+  price=900
+  hide=0
+  icon=s_overtime_scare.png
+  image=book_spell_scare.png
+  button_image=book_scroll_scare.png
+  label=SN_scare
+  hint_config=object_spell
+  school=3
+  hint=spell_scare_hint
+  hint_header=spell_scare_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_scare_attack
+    script_calccells=calccells_all_enemy
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,mind_immunitet,undead,pawn,boss
+    custom_params {
+      duration=2
+    }
+  }
+  params {
+    duration=2,3,4
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,3
+    2=10,3
+    3=10,3
+  }
+}
+
+// Чума
+spell_plague {
+  category=s
+  icon=s_overtime_infection.png
+  profit=3
+  price=7000
+  button_image=book_scroll_infection.png
+  image=book_spell_infection.png
+  label=SN_plague
+  
+  hint_config=object_spell
+  school=3
+  hint=spell_plague_hint
+  hint_header=spell_plague_header
+  button_image=book_scroll_plague.png
+  attack=scripted
+  //each_turn_attack=scripted
+  
+  scripted {
+    no_hint=1
+    nfeatures=plant,golem,demon,pawn,boss
+    script_attack=spell_plague_attack
+    script_calccells=calccells_all_enemy
+    attack_cursor=magicstick
+  }
+  params {
+    duration=2,2,2
+    penalty=15,20,25
+    power=15,20,25 //на сколько % падают характеристики
+    type=penalty
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,5
+    2=15,15
+    3=20,20
+  }
+}
+
+// Дыхание Ада
+spell_fire_breath {
+  category=s
+  hide=0
+  profit=2
+  price=2600
+  icon=s_overtime_fire_breath.png
+  image=book_spell_fire_breath.png
+  button_image=book_scroll_fire_breath.png
+  label=SN_fire_breath
+  hint_config=object_spell
+  school=3
+  hint=spell_fire_breath_hint
+  hint_header=spell_fire_breath_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_fire_breath_attack
+    script_calccells=calccells_all_ally
+    attack_cursor=magicstick
+    nfeatures=demon,magic_immunitet,pawn,boss
+  }
+  params {
+    duration=2,3,4
+    power=20,30,40
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    type=bonus
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,2
+    2=15,5
+    3=20,10
+  }
+}
+
+// Магические оковы
+spell_magic_bondage {
+  category=s
+  profit=2
+  price=3000
+  icon=s_overtime_magic_bondage.png
+  button_image=book_scroll_magic_bondage.png
+  image=book_spell_magic_bondage.png
+  label=SN_magic_bondage
+  hint_config=object_spell
+  school=2
+  hint=spell_magic_bondage_hint
+  hint_header=spell_magic_bondage_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_magic_bondage_attack
+    script_calccells=calccells_all_enemy_level_complex_koef
+    attack_cursor=magicstick
+    nfeatures=mind_immunitet,magic_immunitet,pawn,boss
+  }
+  params {
+    level=3,4,4
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    unit_count=one,one,all
+    duration=2,2,2
+    leadship=100,100,100
+    type=penalty
+    power=100,140,200
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,2
+    2=10,10
+    3=35,35
+  }
+}
+
+// Ледяная Змея
+spell_ice_serpent {
+  category=s
+  profit=4
+  price=16000
+  image=book_spell_ice_serpent.png
+  button_image=book_scroll_ice_serpent.png
+  label=SN_ice_serpent
+  attack=scripted
+  school=3
+  hint_config=object_spell
+  hint=spell_ice_serpent_hint
+  hint_header=spell_ice_serpent_header
+  
+  scripted {
+    script_attack=spell_ice_serpent_attack
+    script_highlight=spell_ice_serpent_highlight
+    script_calccells=calccells_ice_serpent
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+  }
+  params {
+    duration=0
+    typedmg=physical
+    damage=130		// урон цели
+    periphery_damage=20-60	// урон соседям
+    lvl_dmg=110
+    freeze=20    //вероятность заморозки * на уровень. Скорость -1
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,8
+    2=20,14
+    3=30,20
+  }
+}
+
+// Огненный Шар
+spell_fire_ball {
+  category=s
+  profit=3
+  price=5000
+  image=book_spell_fire_ball.png
+  button_image=book_scroll_fire_ball.png
+  label=SN_fire_ball
+  attack=scripted
+  school=3
+  hint=spell_fire_ball_hint
+  hint_header=spell_fire_ball_header
+  
+  scripted {
+    script_attack=spell_fire_ball_attack
+    script_calccells=calccells_mass_all
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+  }
+  params {
+    duration=0
+    typedmg=fire
+    damage=120		// урон в эпицентре
+    lvl_dmg=110
+    periphery_damage=25-50	// урон соседним
+    burn=10 //10
+    multi=7
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,5
+    2=15,7
+    3=20,10
+  }
+}
+
+// Жертвоприношение
+spell_sacrifice {
+  category=s
+  profit=3
+  price=2400
+  icon=s_overtime_sacrifice.png
+  button_image=book_scroll_sacrifice.png
+  image=book_spell_sacrifice.png
+  label=SN_sacrifice
+  hint_config=object_spell
+  school=3
+  hint=spell_sacrifice_hint
+  hint_header=spell_sacrifice_header
+  
+  attack=scripted
+  nfeatures=magic_immunitet,undead,mech
+  
+  scripted {
+    ai_ignore=1
+    log_label=null
+    script_attack=spell_sacrifice_attack
+    script_calccells=calccells_sacrifice
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,pawn
+    ad_factor=0  // use attack/defense
+  }
+  params {
+    duration=0
+    damage=250
+    lvl_dmg=100              // прирост урона с уровнем в %
+    power=40,50,60					// какой процент от отнятого здоровья идет на увеличение численности
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=20,10
+    2=30,20
+    3=40,30
+  }
+}
+
+//Слабость. Цель наносит минимальный урон
+spell_weakness {
+  category=s
+  profit=3
+  price=1700
+  image=book_spell_weakness.png
+  icon=s_overtime_weakness.png
+  button_image=book_scroll_weakness.png
+  label=SN_weakness
+  attack=scripted
+  school=3
+  hint_config=object_spell
+  hint=spell_weakness_hint
+  hint_header=spell_weakness_header
+  icon=book_spell_weakness.png
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_weakness_attack
+    script_calccells=calccells_complex_enemy
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=undead,golem,plant,magic_immunitet,pawn,boss
+  }
+  params {
+    duration=2,3,3
+    int=1 // если =1 то интеллект влияет на длительность заклинания
+    unit_count=one,one,all
+    type=penalty
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,5
+    2=5,5
+    3=20,20
+  }
+}
+
+// Книга Зла
+spell_evilbook {
+  category=s
+  profit=3
+  hide=0
+  price=3600
+  icon=s_overtime_evilbook.png
+  image=book_spell_evilbook.png
+  button_image=book_scroll_evilbook.png
+  label=SN_evilbook
+  hint_config=object_spell
+  school=3
+  hint=spell_evilbook_hint
+  hint_header=spell_evilbook_header
+  onremove=spell_evilbook_onremove
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_evilbook_attack_new
+    script_calccells=calccells_ally_empty_around
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet
+    
+    custom_params {}
+  }
+  params {
+    duration=0
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=15,3
+    2=20,6
+    3=30,9
+  }
+}
+
+// Камикадзе
+spell_kamikaze {
+  category=s
+  profit=3
+  hide=0
+  price=2800
+  icon=s_overtime_kamikaze.png
+  image=book_spell_kamikaze.png
+  button_image=book_scroll_kamikaze.png
+  label=SN_kamikaze
+  hint_config=object_spell
+  school=3
+  hint=spell_kamikaze_hint
+  hint_header=spell_kamikaze_header
+  onremove=spell_kamikaze_onremove
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_kamikaze_attack
+    script_calccells=calccells_all_one
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    damage=130-200              // урон в формате min-max
+    typedmg=physical    // тип урона
+    lvl_dmg=100              // прирост урона с уровнем в %
+    duration=0,0,0
+    power=3,3,3			// время действия - power~!
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    type=penalty
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,3
+    2=10,5
+    3=15,8
+  }
+}
+
+// Злой рок
+spell_crue_fate {
+  category=s
+  profit=4
+  hide=0
+  price=7000
+  icon=s_overtime_crue_fate.png
+  image=book_spell_crue_fate.png
+  button_image=book_scroll_crue_fate.png
+  label=SN_crue_fate
+  hint_config=object_spell
+  school=3
+  hint=spell_crue_fate_hint
+  hint_header=spell_crue_fate_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_crue_fate_attack
+    script_calccells=calccells_all_enemy_level
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    duration=2,3,4
+    type=penalty
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    level=2,3,4
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=20,4
+    2=20,8
+    3=20,12
+  }
+}
+
+// Баран
+spell_ram {
+  category=s
+  profit=4
+  hide=0
+  price=14000
+  icon=s_overtime_ram.png
+  image=book_spell_ram.png
+  button_image=book_scroll_ram.png
+  label=SN_ram
+  hint_config=object_spell
+  school=3
+  hint=spell_ram_hint
+  hint_header=spell_ram_header
+  onremove=spell_ram_onremove
+  button_image=book_scroll_ram.png
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_ram_attack
+    script_calccells=calccells_all_enemy_level
+    attack_cursor=magicstick
+    nfeatures=magic_immunitet,pawn,boss,mech
+  }
+  params {
+    duration=2,2,2
+    level=2,3,4
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+    type=penalty
+    speed=4		// скорость барана
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=30,8
+    2=35,16
+    3=40,24
+  }
+}
+
+// Портал Демонов
+spell_demonologist {
+  category=s
+  profit=4
+  hide=0
+  price=12000
+  icon=s_overtime_demonologist.png
+  image=book_spell_demonologist.png
+  button_image=book_scroll_demonologist.png
+  label=SN_demonologist
+  hint_config=object_spell
+  school=3
+  hint=spell_demonologist_hint
+  hint_header=spell_demonologist_header
+  onremove=spell_invisibility_onremove
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_demonologist
+    script_calccells=calccells_demonologist
+    attack_cursor=magicstick
+    
+    custom_params {}
+  }
+  params {
+    time=1,1,1					// время, через которое призовутся демоны
+    level=2-3,2-4,3-5		// уровень демонов
+    units1=imp,imp2,cerberus		// какие юниты могут быть призваны на каком уровне
+    units2=imp,imp2,cerberus,demon,demoness
+    units3=cerberus,demon,demoness,archdemon,demon2
+    leadership=700,1400,2100	// суммарное лидерство
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=15,6
+    2=25,16
+    3=35,26
+  }
+}
+
+// Огненный Дождь
+spell_fire_rain {
+  category=s
+  profit=4
+  price=10000
+  image=book_spell_fire_rain.png
+  button_image=book_scroll_fire_rain.png
+  label=SN_fire_rain
+  attack=scripted
+  school=3
+  hint=spell_fire_rain_hint
+  hint_header=spell_fire_rain_header
+  
+  scripted {
+    script_attack=spell_fire_rain_attack
+    script_calccells=calccells_mass_all
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet
+  }
+  params {
+    duration=0
+    typedmg=fire
+    damage=70-80
+    lvl_dmg=210
+    burn=5   //5
+    multi=7
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=7,7
+    2=12,10
+    3=22,25
+  }
+}
+
+// Зов Некроманта
+spell_necromancy {
+  category=s
+  icon=s_overtime_bless.png
+  profit=4
+  price=9000
+  button_image=book_scroll_necromancy.png
+  image=book_spell_necromancy.png
+  label=SN_necromancy
+  
+  hint_config=object_spell
+  school=3
+  hint=spell_necromancy_hint
+  hint_header=spell_necromancy_header
+  
+  attack=scripted
+  
+  scripted {
+    always_hint=1
+    hint_gen_script=necromancy_hint_new
+    log_label=null
+    nfeatures=nonecro,golem,plant,demon,magic_immunitet,holy
+    script_attack=spell_necromancy_attack_new
+    script_calccells=calccells_all_corpse
+    attack_cursor=magicstick
+  }
+  params {
+    // кто из кого поднимается
+    skeleton=,sprite,dryad,werewolf,druid,sprite_lake,robber,peasant,footman,goblin2,goblin,robber2,pirat,pirat2,skeleton,satyr,
+    archer=,elf,elf2,bowman,archer,
+    pirat_ghost=,pirat,pirat2,
+    spider_undead=,spider,spider_venom,spider_fire,spider_undead,
+    zombie=,werewolf,druid,wolf,robber,footman,zombie,miner,orc2,barbarian,orc,satyr,
+    zombie2=,footman2,zombie2,dwarf,cannoner,alchemist,catapult,barbarian2,ogre,orc2,miner2,troll,gorguana,gorguana2,ingeneer,witch_hunter,goblin_shaman,orc_hunter,
+    ghost=,druid,griffin,ghost,alchemist,giant,hyena,catapult,bear,graywolf,brontor,gorguana,gorguana2,
+    ghost2=,ghost2,bear_white,bear2,ogre,shaman,unicorn2,unicorn,troll,giant,griffin2,ingeneer,ogre_chieftain,shaman_blood,
+    vampire=,bat,werewolf,horseman,knight,vampire,footman2,pirat2,priest,priest2,assassin,witch_hunter,
+    vampire2=,bat2,archmage,vampire2,assassin,
+    blackknight=,horseman,knight,blackknight,paladin,
+    necromant=,druid,archmage,necromant,demonologist,runemage,
+    bonedragon=,bonedragon,greendragon,blackdragon,reddragon,tirex,highterrant,
+    power=500,1000,1500 // суммарный хитпоинт
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,5
+    2=20,10
+    3=30,20
+  }
+}
+
+// Злогн
+spell_zlogn {
+  category=s
+  profit=3
+  hide=0
+  price=8000
+  icon=s_overtime_zlogn.png
+  image=book_spell_zlogn.png
+  button_image=book_scroll_zlogn.png
+  label=SN_zlogn
+  hint_config=object_spell
+  school=3
+  hint=spell_zlogn_hint
+  hint_header=spell_zlogn_header
+  
+  attack=scripted
+  
+  scripted {
+    no_hint=1
+    ai_ignore=1
+    script_attack=spell_zlogn_attack
+    script_calccells=calccells_all_corpse
+    attack_cursor=magicstick
+    
+    custom_params {}
+  }
+  params {
+    kill=30,40,50	// убийство 
+    resur=10,20,30
+    int=0 // если =1 то интеллект влияет на длительность заклинания
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=15,5
+    2=25,10
+    3=35,15
+  }
+}
+
+// Армагеддон
+spell_armageddon {
+  category=s
+  profit=5
+  price=60000
+  hide=0
+  image=book_spell_armageddon.png
+  button_image=book_scroll_armageddon.png
+  label=SN_armageddon
+  attack=scripted
+  school=3
+  hint=spell_armageddon_hint
+  hint_header=spell_armageddon_header
+  
+  scripted {
+    script_attack=spell_armageddon_attack
+    script_calccells=
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    //nfeatures=magic_immunitet
+  }
+  params {
+    duration=0
+    typedmg=astral
+    damage=200-300
+    lvl_dmg=70
+    prc=50,50,50
+    burn=30
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=30,15
+    2=40,25
+    3=50,35
+  }
+}
+
+// Звезда Смерти
+spell_death_star {
+  category=s
+  profit=5
+  price=50000
+  hide=0
+  image=book_spell_death_star.png
+  button_image=book_scroll_death_star.png
+  label=SN_armageddon
+  attack=scripted
+  school=3
+  hint=spell_death_star_hint
+  hint_header=spell_death_star_header
+  
+  scripted {
+    always_hint=1
+    ai_ignore=1
+    script_attack=spell_death_star_attack
+    script_calccells=calccells_all_empty
+    script_highlight=spell_death_star_highlight
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+    //nfeatures=magic_immunitet
+  }
+  params {
+    typedmg=astral
+    damage=180-230
+    lvl_dmg=80
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=30,20
+    2=40,25
+    3=50,30
+  }
+}
+
+// Автоснятие фантома. Невидимое заклинание
+spell_phantom_duration_end {
+  category=s
+  hide=1
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=spell_phantom_duration_end
+  }
+}
+
+// Взрыв камикадзе. Невидимое заклинание
+spell_bomb_explode {
+  category=s
+  hide=1
+  icon=s_overtime_bless.png
+  hint_config=object_spell
+  school=3
+  hint=feat_rabid_small
+  hint_header=feat_rabid_head
+  
+  attack=scripted
+  
+  scripted {
+    ad_factor=0
+    script_attack=spell_bomb_explode_attack
+    script_calccells=
+    attack_cursor=magicstick
+  }
+  params {
+    duration=1
+    level=3 //%
+    type=penalty
+  }
+  levels {}
+}
+
+// Для скила ТАКТИКА
+spell_army_disposition {
+  category=s
+  hide=1
+  attack=scripted
+  
+  scripted {
+    infohint=bah_tactics
+    script_attack=spell_army_disposition
+    script_calccells=calccells_army_disposition
+    attack_cursor=arrow
+    log_label=null
+  }
+}
+
+// TOME_SPELLS_BEGIN
+spell_kbtome_light_spirit {
+  category=s
+  profit=1
+  price=1400
+  image=book_spell_kbtome_light_spirit.png
+  button_image=book_scroll_kbtome_light_spirit.png
+  icon=book_spell_kbtome_light_spirit.png
+  label=SN_kbtome_light_spirit
+  school=1
+  hint_config=object_spell
+  hint=spell_kbtome_light_spirit_hint
+  hint_header=spell_kbtome_light_spirit_header
+  attack=scripted
+  scripted {
+    no_hint=1
+    ad_factor=0
+    attack_cursor=magicstick
+    script_attack=kbtome_light_spirit
+    script_calccells=calccells_ally_empty_around
+  }
+  params {
+  }
+  levels {
+    1=10,0
+    2=20,0
+    3=30,0
+  }
+}
+
+spell_kbtome_storm_spirit {
+  category=s
+  profit=1
+  price=1400
+  image=book_spell_kbtome_storm_spirit.png
+  button_image=book_scroll_kbtome_storm_spirit.png
+  icon=book_spell_kbtome_storm_spirit.png
+  label=SN_kbtome_storm_spirit
+  school=1
+  hint_config=object_spell
+  hint=spell_kbtome_storm_spirit_hint
+  hint_header=spell_kbtome_storm_spirit_header
+  attack=scripted
+  scripted {
+    no_hint=1
+    ad_factor=0
+    attack_cursor=magicstick
+    script_attack=kbtome_storm_spirit
+    script_calccells=calccells_ally_empty_around
+  }
+  params {
+  }
+  levels {
+    1=10,0
+    2=20,0
+    3=30,0
+  }
+}
+
+spell_kbtome_snow_spirit {
+  category=s
+  profit=1
+  price=1500
+  image=book_spell_kbtome_snow_spirit.png
+  button_image=book_scroll_kbtome_snow_spirit.png
+  icon=book_spell_kbtome_snow_spirit.png
+  label=SN_kbtome_snow_spirit
+  school=2
+  hint_config=object_spell
+  hint=spell_kbtome_snow_spirit_hint
+  hint_header=spell_kbtome_snow_spirit_header
+  attack=scripted
+  scripted {
+    no_hint=1
+    ad_factor=0
+    attack_cursor=magicstick
+    script_attack=kbtome_snow_spirit
+    script_calccells=calccells_ally_empty_around
+  }
+  params {
+  }
+  levels {
+    1=10,0
+    2=20,0
+    3=30,0
+  }
+}
+
+spell_kbtome_copper_golem {
+  category=s
+  profit=1
+  price=1800
+  image=book_spell_kbtome_copper_golem.png
+  button_image=book_scroll_kbtome_copper_golem.png
+  icon=book_spell_kbtome_copper_golem.png
+  label=SN_kbtome_copper_golem
+  school=2
+  hint_config=object_spell
+  hint=spell_kbtome_copper_golem_hint
+  hint_header=spell_kbtome_copper_golem_header
+  attack=scripted
+  scripted {
+    no_hint=1
+    ad_factor=0
+    attack_cursor=magicstick
+    script_attack=kbtome_copper_golem
+    script_calccells=calccells_ally_empty_around
+  }
+  params {
+  }
+  levels {
+    1=10,0
+    2=20,0
+    3=30,0
+  }
+}
+
+spell_kbtome_root_servant {
+  category=s
+  profit=1
+  price=1200
+  image=book_spell_kbtome_root_servant.png
+  button_image=book_scroll_kbtome_root_servant.png
+  icon=book_spell_kbtome_root_servant.png
+  label=SN_kbtome_root_servant
+  school=1
+  hint_config=object_spell
+  hint=spell_kbtome_root_servant_hint
+  hint_header=spell_kbtome_root_servant_header
+  attack=scripted
+  scripted {
+    no_hint=1
+    ad_factor=0
+    attack_cursor=magicstick
+    script_attack=kbtome_root_servant
+    script_calccells=calccells_ally_empty_around
+  }
+  params {
+  }
+  levels {
+    1=10,0
+    2=20,0
+    3=30,0
+  }
+}
+
+spell_kbtome_skeleton {
+  category=s
+  profit=1
+  price=800
+  image=book_spell_kbtome_skeleton.png
+  button_image=book_scroll_kbtome_skeleton.png
+  icon=book_spell_kbtome_skeleton.png
+  label=SN_kbtome_skeleton
+  school=3
+  hint_config=object_spell
+  hint=spell_kbtome_skeleton_hint
+  hint_header=spell_kbtome_skeleton_header
+  attack=scripted
+  scripted {
+    no_hint=1
+    ad_factor=0
+    attack_cursor=magicstick
+    script_attack=kbtome_skeleton
+    script_calccells=calccells_ally_empty_around
+  }
+  params {
+  }
+  levels {
+    1=10,0
+    2=20,0
+    3=30,0
+  }
+}
+
+spell_kbtome_fanatic {
+  category=s
+  profit=1
+  price=1000
+  image=book_spell_kbtome_fanatic.png
+  button_image=book_scroll_kbtome_fanatic.png
+  icon=book_spell_kbtome_fanatic.png
+  label=SN_kbtome_fanatic
+  school=1
+  hint_config=object_spell
+  hint=spell_kbtome_fanatic_hint
+  hint_header=spell_kbtome_fanatic_header
+  attack=scripted
+  scripted {
+    no_hint=1
+    ad_factor=0
+    attack_cursor=magicstick
+    script_attack=kbtome_fanatic
+    script_calccells=calccells_ally_empty_around
+  }
+  params {
+  }
+  levels {
+    1=10,0
+    2=20,0
+    3=30,0
+  }
+}
+
+spell_kbtome_flash {
+  category=s
+  profit=1
+  price=600
+  image=book_spell_kbtome_flash.png
+  button_image=book_scroll_kbtome_flash.png
+  icon=book_spell_kbtome_flash.png
+  label=SN_kbtome_flash
+  school=1
+  hint_config=object_spell
+  hint=spell_kbtome_flash_hint
+  hint_header=spell_kbtome_flash_header
+  attack=scripted
+  scripted {
+    no_hint=1
+    ad_factor=0
+    attack_cursor=magicstick
+    script_attack=kbtome_flash
+    script_calccells=calccells_all_enemy_actors_takes_damage
+    nfeatures=magic_immunitet
+  }
+  params {
+    damage=100-200               // урон в формате min-max
+    typedmg=magic    // тип урона
+    lvl_dmg=70              // прирост урона с уровнем в %
+    duration=0              // длительность
+    shock=15                        // вероятность шока в зависимости от уровня
+    count=0,2,4
+  }
+  levels {
+    1=8,0
+    2=12,0
+    3=16,0
+  }
+}
+
+spell_kbtome_rock_burst {
+  category=s
+  profit=1
+  price=500
+  image=book_spell_kbtome_rock_burst.png
+  button_image=book_scroll_kbtome_rock_burst.png
+  icon=book_spell_kbtome_rock_burst.png
+  label=SN_kbtome_rock_burst
+  school=2
+  hint_config=object_spell
+  hint=spell_kbtome_rock_burst_hint
+  hint_header=spell_kbtome_rock_burst_header
+  attack=scripted
+  scripted {
+    no_hint=1
+    ad_factor=0
+    attack_cursor=magicstick
+    script_attack=kbtome_rock_burst
+    script_calccells=calccells_all_enemy_actors_takes_damage
+    nfeatures=magic_immunitet
+  }
+  params {
+    typedmg=physical
+    damage=50-80
+    lvl_dmg=100
+    count=3,7,19
+  }
+  levels {
+    1=7,0
+    2=10,0
+    3=13,0
+  }
+}
+
+spell_kbtome_tentacle {
+  category=s
+  profit=1
+  price=300
+  image=book_spell_kbtome_tentacle.png
+  button_image=book_scroll_kbtome_tentacle.png
+  icon=book_spell_kbtome_tentacle.png
+  label=SN_kbtome_tentacle
+  school=2
+  hint_config=object_spell
+  hint=spell_kbtome_tentacle_hint
+  hint_header=spell_kbtome_tentacle_header
+  attack=scripted
+  scripted {
+    no_hint=1
+    ad_factor=0
+    attack_cursor=magicstick
+    script_attack=kbtome_tentacle
+    script_calccells=calccells_complex_enemy
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    type=penalty
+    duration=1,1,1
+    penalty=4,5,6
+    unit_count=one,one,one
+  }
+  levels {
+    1=7,0
+    2=10,0
+    3=13,0
+  }
+}
+
+// KB_TOME_NATIVE_PROBE
+spell_kbtprobe {
+  category=s
+  hide=1
+  attack=scripted
+  school=1
+  price=0
+  image=book_spell_healing.png
+  button_image=book_scroll_healing.png
+  scripted {
+    script_attack=kb_tome_native_probe_attack
+    script_calccells=calccells_all_actors_takes_damage
+    ad_factor=0
+  }
+  params {
+    type=bonus
+    duration=0
+  }
+  levels {
+    1=0,0
+    2=0,0
+    3=0,0
+  }
+}

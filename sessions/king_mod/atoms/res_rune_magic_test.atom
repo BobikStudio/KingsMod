@@ -1,0 +1,117 @@
+main {
+  class=box
+  selfdestruct=1
+  model=build_resource.bma
+  lutemplate=template_item_ft
+  spawnscale=0.5
+  infobox {
+    hint=res_R03_hint
+    msgbox=res_R03_msg
+  }
+  cullcat=9
+}
+editor {
+  arena {
+    align=chessboard
+    angle=30,90,150,210,270,330
+  }
+  map {
+    align=grid/0/0/0.1/0.1
+    angle=0:1:360
+    scale=0.5
+  }
+  logicunit {
+    typeflags=vars,capture,items
+    name=Rune_magic
+    vars {
+      taken=rune_blue msg_rune_found_02
+    }
+    items {
+      rune_magic {
+        count=1
+      }
+    }
+    capture {
+      traps=crystals_common
+    }
+    items {
+      rune_magic {
+        count=1
+      }
+    }
+  }
+}
+animations {
+  idle=rune_magic_idle.bsa/fr:25:50
+  charge=rune_magic_charge.bsa/fr:25:50
+  click=rune_magic_click.bsa/fr:25:50
+  cursor=rune_magic_cursor.bsa/fr:25:50
+  finish=rune_magic_finish.bsa/fr:25:50
+  release=rune_magic_release.bsa/fr:25:50
+  take=rune_magic_take.bsa/fr:25:50
+  @take {
+    3.0=alpha/0/7
+  }
+}
+collisions {
+  ground=0.5
+  test0=0.8
+}
+attachments {
+  1 {
+    coord=0/-0/0/0.60000002
+    particle {
+      file=rune_magic_curl.ptb
+    }
+    particle {
+      trans=1.90050638/-0/0/1
+      file=rune_magic_curl.ptb
+    }
+    particle {
+      trans=-2.13319206/-0/0/1
+      file=rune_magic_curl.ptb
+    }
+  }
+  1 {
+    particle {
+      trans=0/0.40000001/0/0/-0/0/0.61000001
+      animation=click
+      frame=0/25
+      file=common_click.ptb
+    }
+    particle {
+      trans=0/0.61737061/0/0/-0/0/1
+      animation=take
+      file=rune_magic_puff.ptb
+    }
+  }
+  1 {
+    sound {
+      animation=charge
+      frame=1
+      file=rune3
+      fadetime=60
+    }
+    sound {
+      animation=click
+      frame=1
+      file=rune4
+      fadetime=60
+    }
+    sound {
+      animation=cursor
+      file=rune1
+    }
+    sound {
+      animation=release
+      frame=1
+      file=rune3
+    }
+    sound {
+      animation=take
+      frame=2
+      file=rune2
+      fadetime=60
+    }
+  }
+}

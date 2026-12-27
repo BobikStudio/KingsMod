@@ -1,0 +1,374 @@
+gui_begin 0 0
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 239 119 405 141
+gui_object_name "kb_totallead"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 239 119 405 141
+gui_object_name "kb_totallead_text"
+gui_object_frigid 1
+gui_object_text "" "kb_card_totallead_value" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 399 119 560 141
+gui_object_name "kb_totalhp"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 399 119 560 141
+gui_object_name "kb_totalhp_text"
+gui_object_frigid 1
+gui_object_text "" "kb_card_totalhp_value" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 308 449 348 489
+gui_object_name "kb_type_attack_image"
+gui_object_frigid 1
+gui_object_text "rus_combat_types.lng" "kb_type_attack_image" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 308 449 348 489
+gui_object_name "kb_type_attack"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 356 449 396 489
+gui_object_name "kb_type_armor_image"
+gui_object_frigid 1
+gui_object_text "rus_combat_types.lng" "kb_type_armor_image" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 356 449 396 489
+gui_object_name "kb_type_armor"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 245 155 361 304
+gui_object_name "morale_hit"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 380 265 560 285
+gui_object_name "crit"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 249 286 264 301
+gui_object_name "cpimorales"
+gui_object_frigid 1
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 237 383 548 432
+gui_object_name "features"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 540 108 573 126
+gui_object_name "level"
+gui_object_frigid 0
+gui_object_hint "rus_units.lng" "cpi_pic_level"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 375 283 508 303
+gui_object_name "damage"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 375 307 555 327
+gui_object_name "health"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 375 245 555 265
+gui_object_name "movement"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 375 225 555 245
+gui_object_name "initiative"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 375 205 555 225
+gui_object_name "defense"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 375 185 555 205
+gui_object_name "attack"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 375 147 555 167
+gui_object_name "leadership"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 336 347 366 378
+gui_object_name "cpi_spell_8"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 304 347 334 378
+gui_object_name "cpi_spell_7"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 272 347 302 378
+gui_object_name "cpi_spell_6"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 240 347 270 378
+gui_object_name "cpi_spell_5"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 336 313 366 344
+gui_object_name "cpi_spell_4"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 304 313 334 344
+gui_object_name "cpi_spell_3"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 272 313 302 344
+gui_object_name "cpi_spell_2"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 240 313 270 344
+gui_object_name "cpi_spell_1"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin button
+gui_object_position 440 457 560 485
+gui_object_name "b_ok"
+gui_object_frigid 0
+gui_object_button_normal "buttonok_normal.png" "" "" 0.000000 1 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buttonok_onmouse.png" "" "" 0.000000 1 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buttonok_onpress.png" "" "" 0.000000 1 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buttonok_disable.png" "" "" 0.000000 1 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 220 452 267 490
+gui_object_name "b_kill"
+gui_object_frigid 0
+gui_object_hint "rus_button_hint.lng" "cpi_btn_dismiss"
+gui_object_button_normal "buttondismiss3_normal.png" "" "" 0.000000 1 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buttondismiss3_onmouse.png" "" "" 0.000000 1 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buttondismiss3_onpress.png" "" "" 0.000000 1 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buttondismiss3_disable.png" "" "" 0.000000 1 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 461 266 540 286
+gui_object_name "crit_text_2"
+gui_object_frigid 1
+gui_object_text "" "kb_card_crit" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 381 266 466 286
+gui_object_name "crit_text_1"
+gui_object_frigid 1
+gui_object_text "" "cpi_crit_t" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 237 385 549 432
+gui_object_name "features_text"
+gui_object_frigid 1
+gui_object_text "" "cpi_features_t" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 436 349 496 369
+gui_object_name "abilities_none"
+gui_object_frigid 1
+gui_object_text "" "cpi_ab2" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 380 351 440 371
+gui_object_name "text_20"
+gui_object_frigid 1
+gui_object_text "" "cpi_abilities_t" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 425 286 504 306
+gui_object_name "text_18"
+gui_object_frigid 1
+gui_object_text "" "kb_card_damage" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 381 286 449 306
+gui_object_name "text_16"
+gui_object_frigid 1
+gui_object_text "" "cpi_damage_t" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 461 308 540 328
+gui_object_name "text_15"
+gui_object_frigid 1
+gui_object_text "" "kb_card_health" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 381 308 466 328
+gui_object_name "text_11"
+gui_object_frigid 1
+gui_object_text "" "cpi_health_t" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 461 247 540 267
+gui_object_name "text_8"
+gui_object_frigid 1
+gui_object_text "" "kb_card_movement" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 381 247 466 267
+gui_object_name "text_7"
+gui_object_frigid 1
+gui_object_text "" "cpi_movement_t" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 461 227 540 247
+gui_object_name "text_6"
+gui_object_frigid 1
+gui_object_text "" "kb_card_initiative" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 381 227 466 247
+gui_object_name "text_5"
+gui_object_frigid 1
+gui_object_text "" "cpi_initiative_t" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 487 148 547 168
+gui_object_name "text_2"
+gui_object_frigid 1
+gui_object_text "" "cpi_leadership" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 242 283 359 306
+gui_object_name "text_0"
+gui_object_frigid 1
+gui_object_text "" "cpi_number" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 461 207 540 227
+gui_object_name "text_7"
+gui_object_frigid 1
+gui_object_text "" "kb_card_defense" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 381 207 466 227
+gui_object_name "text_2"
+gui_object_frigid 1
+gui_object_text "" "cpi_defense_t" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 461 187 540 207
+gui_object_name "text_4"
+gui_object_frigid 1
+gui_object_text "" "kb_card_attack" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 381 187 466 207
+gui_object_name "text_2"
+gui_object_frigid 1
+gui_object_text "" "cpi_attack_t" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 399 148 484 167
+gui_object_name "text_0"
+gui_object_frigid 1
+gui_object_text "" "cpi_leadership_t" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 247 78 503 115
+gui_object_name "text_0"
+gui_object_frigid 1
+gui_object_text "" "cpi_name" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 541 109 574 127
+gui_object_name "text_5"
+gui_object_frigid 1
+gui_object_text "" "cpi_level" 0.000000 1.000000 0.000000 1.000000
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unitinfo_bg1.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 186 50 588 434
+gui_object_name "picture_2"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "kb_unitinfo_bg2.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 206 434 573 520
+gui_object_name "bg2"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 1
+gui_object_position 500 65 546 111
+gui_object_name "cpirace"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture "unknown_picture.png"
+gui_object_picture_angle 0.000000 1
+gui_object_position 243 152 363 305
+gui_object_name "cpiface"
+gui_object_frigid 0
+gui_object_end
+gui_end

@@ -1,0 +1,260 @@
+shaman_rabid {
+  category=s
+  hide=1
+  icon=s_overtime_mad.png
+  hint_config=object_spell
+  school=3
+  hint=shaman_rabid_small
+  hint_header=shaman_rabid_head
+  
+  attack=scripted
+  scripted {}
+  params {
+    duration=2
+    power=100
+  }
+  levels {}
+}
+
+//кровопускание
+moldok_bleeding {
+  category=s
+  hide=1
+  params {
+    duration=2
+    power=30 //%
+    type=penalty
+    chance=100
+  }
+}
+
+//фича рунический чародеев
+runemage_runic {
+  category=s
+  hide=1
+  icon=s_overtime_runemage_runic.png
+  hint_config=object_spell
+  school=3
+  hint=runemage_runic_hint
+  hint_header=runemage_runic_head
+  params {
+    rune_single_res_koeff=3 //коэффициент усиления резиста за руны, когда есть 1 главная
+    rune_base_dam_koeff=2 //по сколько накручивать урона при стрельбе за руны силы
+    rune_max=20 //максимальное кол-во рун, которые  влияют на параметры
+    rune_res=10 //процент резистов за руны
+    rune_health=15  //прибавка к здоровью за руны
+    rune_health_power=9 //процент бонуса при хиле
+    rune_illusion_power=7 //бонус для клонирования
+    rune_effect_chance=30 //процент вероятности срабатываения спешиала
+    rune_might_power=12 //процент бонуса к таланту разрушение за руны силы
+    rune_spell_duration=3 //длительность спелла
+  }
+}
+
+//магическая защита ведьмаков
+wh_magic_shield {
+  category=s
+  hide=1
+  icon=s_overtime_wh_magic_shield.png
+  hint_config=object_spell
+  school=3
+  hint=wh_magic_shield_hint
+  hint_header=wh_magic_shield_head
+  params {
+    type=penalty
+  }
+}
+
+//включаем бонус параметров призванным существам
+summon_master {
+  category=s
+  hide=1
+  icon=s_overtime_summon_master.png
+  hint_config=object_spell
+  school=3
+  hint=summon_master_hint
+  hint_header=summon_master_head
+  
+  params {
+    duration=-100
+    power=2.5
+    skill_power_penalty=2
+  }
+}
+
+//яростное ускорение
+veteran_rage_potion {
+  category=s
+  hide=1
+  icon=s_overtime_veteran_rage_potion.png
+  hint_config=Object_spell
+  school=3
+  hint=veteran_rage_potion_small
+  hint_header=veteran_rage_potion_head
+}
+
+//раздали адреналин и озверели
+veteran_trophy_shared_rage {
+  category=s
+  hide=1
+  icon=s_overtime_veteran_trophy_shared_rage.png
+  hint_config=
+  school=3
+  hint=veteran_trophy_shared_rage_hint
+  hint_header=veteran_trophy_shared_rage_header
+}
+
+//стремительность
+veteran_high_speed {
+  category=s
+  hide=1
+  icon=
+  hint_config=
+  school=3
+  hint=
+  hint_header=
+}
+
+//тяжёлая дубина
+ogre_heavy_stun {
+  category=s
+  hide=1
+  icon=s_overtime_heavy_stun.png
+  hint_config=object_spell
+  school=3
+  hint=ogre_heavy_stun_hint
+  hint_header=ogre_heavy_stun_head
+  params {
+    type=penalty
+  }
+}
+
+//толстая шкура
+chieftain_thick_skin {
+  category=s
+  hide=1
+  icon=s_overtime_broken_weapon.png
+  hint_config=object_spell
+  school=3
+  hint=chieftain_thick_skin_hint
+  hint_header=chieftain_thick_skin_head
+  params {
+    power=15
+    duration=2
+    type=penalty
+  }
+}
+
+//жертва гоблинов
+special_goblin_life_jertva {
+  category=s
+  hide=1
+  icon=s_overtime_goblin_life_jertva.png
+  hint_config=object_spell
+  school=3
+  hint=gs_life_lertva_small
+  hint_header=special_goblin_life_jertva_head
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=
+    script_calccells=
+    attack_cursor=
+  }
+  params {
+    type=bonus
+  }
+  levels {}
+}
+//нити жизни гоблинов
+special_goblin_life {
+  category=s
+  hide=1
+  icon=s_overtime_goblin_life_jertva.png
+  hint_config=object_spell
+  school=3
+  hint=special_goblin_life_small
+  hint_header=special_goblin_life_head
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=
+    script_calccells=
+    attack_cursor=
+  }
+  params {
+    type=bonus
+  }
+  levels {}
+}
+
+//трофеи орков
+orcs_trophy {
+  category=s
+  hide=1
+  icon=s_overtime_orcs_adrenaline.png
+  hint_config=object_spell
+  school=3
+  hint=orcs_trophy_hint
+  hint_header=orcs_trophy_head
+  params {
+    trophy_max=20
+    trophy_shaman_onstart=10-15
+    trophy_atk_given=4-7
+    trophy_kill_given=12-12
+    trophy_enemy=3-5
+    trophy_basket_muhomor=5-7
+    trophy_gatrak_onstart=15-20
+  }
+}
+
+//боевой стандарт
+hunter_survivality {
+  params {
+    std_spe=1
+    alone_atk=5
+    alone_def=5
+    type=bonus
+  }
+}
+
+//сеть охотника
+hunter_net {
+  category=s
+  hide=1
+  // поправить
+  icon=s_overtime_net.png
+  attack=scripted
+  school=1
+  hint_config=object_spell
+  hint=hunter_net_small
+  hint_header=hunter_net_head
+  onremove=hunter_net_onremove
+  
+  scripted {
+    script_attack=hunter_net_attack
+    script_calccells=calccells_all_enemy_around
+    attack_cursor=magicstick
+    nfeatures=pawn,boss
+    ad_factor=0  // use attack/defense
+  }
+  params {
+    duration=2
+    type=penalty
+  }
+}
+
+totem_adrenalin {
+  category=s
+  hide=1
+  icon=s_overtime_totem_adrenaline.png
+  hint_config=object_spell
+  school=2
+  hint=spell_totem_adrenalin_small
+  hint_header=spell_totem_adrenalin_head
+  params {
+    type=penalty
+  }
+}

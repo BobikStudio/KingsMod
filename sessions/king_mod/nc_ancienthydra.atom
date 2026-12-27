@@ -1,0 +1,715 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_ancienthydra.bma
+  cullcat=0
+}
+
+arena_params {
+  features_label=nc_refresh_nc_ancienthydra_features
+  features_hints=nc_refresh_nc_ancienthydra_feature_0_head/nc_refresh_nc_ancienthydra_feature_0_hint,nc_refresh_nc_ancienthydra_feature_1_head/nc_refresh_nc_ancienthydra_feature_1_hint
+  race=lizard
+  cost=9000
+  level=5
+  leadership=1800
+  attack=65
+  defense=60
+  defenseup=3
+  initiative=4
+  speed=3
+  hitpoint=1400
+  movetype=0
+  krit=15
+  hitback=1
+  hitbackprotect=0
+  attacks=moveattack,cry
+  features=beast
+
+resistances {
+ physical=50
+ poison=80
+ magic=0
+ fire=-50
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    ad_factor=1
+    options=3in1
+
+damage {
+ physical=80,110
+}
+  }
+
+cry {
+  moves=1
+    class=spell
+    spell=special_wolf_cry
+    picture=BA1_Wolf_Cry_
+    picture_small=BA1_Wolf_Cry_small.png
+    hinthead=nc_refresh_nc_ancienthydra_cry_head
+    hint=nc_refresh_nc_ancienthydra_cry_hint
+  }
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+
+animations {
+  idle=nc_ancienthydra_idle.bsa/fr:30:30
+  attack=nc_ancienthydra_attack.bsa/fr:30:30
+  death=nc_ancienthydra_death.bsa/fr:30:30
+  move=nc_ancienthydra_move.bsa/fr:35:70
+  move_uni=nc_ancienthydra_move_uni.bsa/fr:35:70
+  start=nc_ancienthydra_start.bsa/fr:35:70
+  stop=nc_ancienthydra_stop.bsa/fr:35:70
+  clock=nc_ancienthydra_clock.bsa/fr:40:80
+  contra=nc_ancienthydra_contra.bsa/fr:40:80
+  clock2=nc_ancienthydra_clock2.bsa/fr:40:80
+  contra2=nc_ancienthydra_contra2.bsa/fr:40:80
+  lturn=nc_ancienthydra_lturn.bsa/fr:35:70
+  rturn=nc_ancienthydra_rturn.bsa/fr:35:70
+  slew=nc_ancienthydra_slew.bsa/fr:30:30
+  idlemain=nc_ancienthydra_idle.bsa/fr:30:30
+  rare=nc_ancienthydra_idle.bsa/fr:30:30
+  damage=nc_ancienthydra_idle.bsa/fr:30:30
+  respawn=nc_ancienthydra_idle.bsa/fr:30:30
+  cursor=nc_ancienthydra_idle.bsa/fr:30:30
+  teleout=nc_ancienthydra_idle.bsa/fr:30:30
+  telein=nc_ancienthydra_idle.bsa/fr:30:30
+  happy=nc_ancienthydra_idle.bsa/fr:30:30
+  victory=nc_ancienthydra_idle.bsa/fr:30:30
+  cast=nc_ancienthydra_spell.bsa/fr:30:30
+  perk_cast=nc_ancienthydra_spell.bsa/fr:30:30
+  rush=nc_ancienthydra_spell.bsa/fr:30:30
+
+  @attack {
+    25.0?x=
+    0.0=cam
+
+ 25.0?y=
+}
+
+  @cast {
+    25.0?x=
+    0.0=cam
+
+ 25.0?y=
+}
+
+  @perk_cast {
+    25.0?x=
+    0.0=cam
+
+ 25.0?y=
+}
+
+  @rush {
+    25.0?x=
+    0.0=cam
+
+ 25.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 25.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 25.0?y=
+}
+
+  cure=nc_ancienthydra_spell.bsa/fr:30:30
+  special=nc_ancienthydra_spell.bsa/fr:30:30
+  castmagic=nc_ancienthydra_spell.bsa/fr:30:30
+  transform=nc_ancienthydra_spell.bsa/fr:30:30
+  mark=nc_ancienthydra_spell.bsa/fr:30:30
+  power=nc_ancienthydra_spell.bsa/fr:30:30
+  @respawn {
+    25.0?x=
+    25.0?y=
+  }
+  @cursor {
+    25.0?x=
+    25.0?y=
+  }
+  @teleout {
+    25.0?x=
+    25.0?y=
+  }
+  @telein {
+    25.0?x=
+    25.0?y=
+  }
+  @cure {
+    25.0?x=
+    25.0?y=
+  }
+  @special {
+    25.0?x=
+    25.0?y=
+  }
+  @castmagic {
+    25.0?x=
+    25.0?y=
+  }
+  @transform {
+    25.0?x=
+    25.0?y=
+  }
+  @mark {
+    25.0?x=
+    25.0?y=
+  }
+  @power {
+    25.0?x=
+    25.0?y=
+  }
+
+ throw_attack=nc_ancienthydra_spell.bsa/fr:30:30
+ @throw_attack {
+  1.0?x=
+  1.0?y=
+ }
+
+ longattack=nc_ancienthydra_spell.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_ancienthydra_spell.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_ancienthydra_spell.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  scale=1
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  0 {
+    particle {
+      trans=0/-0/0/1
+      compass=true
+      animation=idlemain
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      compass=true
+      animation=rare
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      compass=true
+      animation=attack
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      compass=true
+      animation=move
+      file=cerberus_footflame_fast.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      compass=true
+      animation=start
+      file=cerberus_footflame_fast.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      compass=true
+      animation=stop
+      file=cerberus_footflame_fast.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      compass=true
+      animation=lturn
+      file=cerberus_footflame_fast.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      compass=true
+      animation=rturn
+      file=cerberus_footflame_fast.ptb
+    }
+    slot=1
+  }
+  0 {
+    particle {
+      trans=0/-0/0/1
+      animation=idlemain
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=rare
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=attack
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=cast
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=damage
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=start
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=move
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=stop
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=lturn
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=rturn
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=clock
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=contra
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=slew
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=2clock
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=2contra
+      file=cerberus_footflame.ptb
+    }
+    slot=0
+  }
+  0 {
+    particle {
+      trans=0/-0/0/1
+      animation=idlemain
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=rare
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=attack
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=cast
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=damage
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=start
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=move
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=stop
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=lturn
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=rturn
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=clock
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=contra
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=slew
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=2clock
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=2contra
+      file=cerberus_footflame.ptb
+    }
+    slot=5
+  }
+  0 {
+    particle {
+      trans=0/-0/0/1
+      animation=idlemain
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=rare
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=attack
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=cast
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=damage
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=start
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=move
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=stop
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=lturn
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=rturn
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=clock
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=contra
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=slew
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=2clock
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0/0/1
+      animation=2contra
+      file=cerberus_footflame.ptb
+    }
+    slot=6
+  }
+  0 {
+    particle {
+      trans=0/-0.18000001/0.05/0/-0/0/1
+      animation=idlemain
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.18000001/0.05/0/-0/0/1
+      animation=rare
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.18000001/0.05/0/-0/0/1
+      animation=start
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.18000001/0.05/0/-0/0/1
+      animation=move
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.18000001/0.05/0/-0/0/1
+      animation=stop
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.18000001/0.05/0/-0/0/1
+      animation=attack
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.18000001/0.05/0/-0/0/1
+      animation=lturn
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.18000001/0.05/0/-0/0/1
+      animation=rturn
+      file=cerberus_footflame.ptb
+    }
+    slot=7
+  }
+  0 {
+    particle {
+      trans=0/-0.1/0.1/0/-0/0/0.5
+      animation=idlemain
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.1/0.1/0/-0/0/0.5
+      animation=rare
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.1/0.1/0/-0/0/0.5
+      animation=start
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.1/0.1/0/-0/0/0.5
+      animation=move
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.1/0.1/0/-0/0/0.5
+      animation=stop
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.1/0.1/0/-0/0/0.5
+      animation=lturn
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.1/0.1/0/-0/0/0.5
+      animation=rturn
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.1/0.1/0/-0/0/0.5
+      animation=damage
+      file=cerberus_footflame.ptb
+    }
+    particle {
+      trans=0/-0.1/0.1/0/-0/0/0.5
+      animation=attack
+      file=cerberus_footflame.ptb
+    }
+    slot=8
+  }
+  1 {
+    sound {
+      animation=move
+      frame=0.01/2.00999999
+      file=cerberus_move
+      fadetime=60
+    }
+    sound {
+      animation=rare
+      frame=0.01
+      file=cerberus_rare
+      fadetime=60
+    }
+    sound {
+      animation=attack
+      frame=0.01
+      file=cerberus_attack
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01
+      file=cerberus_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01
+      file=cerberus_stop
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01
+      file=cerberus_clock
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01
+      file=cerberus_contra
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01
+      file=cerberus_clock2
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01
+      file=cerberus_contra2
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01
+      file=cerberus_lturn
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01
+      file=cerberus_lturn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01
+      file=cerberus_damage
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01
+      file=cerberus_death
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01
+      file=cerberus_slew
+      fadetime=60
+    }
+    sound {
+      animation=rush
+      frame=0.01
+      file=cerberus_rush
+      fadetime=60
+    }
+    sound {
+      animation=idlemain
+      frame=0.01
+      file=cerberus_idlemain
+      fadetime=60
+    }
+    sound {
+      frame=0.01
+      file=
+    }
+  }
+}
+
+prefetch {
+  nc_ancienthydra_attack.bsa=file
+  nc_ancienthydra_clock.bsa=file
+  nc_ancienthydra_clock2.bsa=file
+  nc_ancienthydra_contra.bsa=file
+  nc_ancienthydra_contra2.bsa=file
+  nc_ancienthydra_death.bsa=file
+  nc_ancienthydra_idle.bsa=file
+  nc_ancienthydra_lturn.bsa=file
+  nc_ancienthydra_move.bsa=file
+  nc_ancienthydra_move_uni.bsa=file
+  nc_ancienthydra_rturn.bsa=file
+  nc_ancienthydra_slew.bsa=file
+  nc_ancienthydra_spell.bsa=file
+  nc_ancienthydra_start.bsa=file
+  nc_ancienthydra_stop.bsa=file
+}

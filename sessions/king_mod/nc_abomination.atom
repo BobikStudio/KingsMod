@@ -1,0 +1,431 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_abomination.bma
+  cullcat=0
+}
+
+arena_params {
+  ondamage=features_decay
+  features_label=nc_refresh_nc_abomination_features
+  features_hints=nc_refresh_nc_abomination_feature_0_head/nc_refresh_nc_abomination_feature_0_hint,nc_refresh_nc_abomination_feature_1_head/nc_refresh_nc_abomination_feature_1_hint
+  race=undead
+  cost=420
+  level=4
+  leadership=210
+  attack=25
+  defense=22
+  defenseup=3
+  initiative=2
+  speed=2
+  hitpoint=500
+  hitback=1
+  krit=12
+  hitbackprotect=0
+  attacks=moveattack
+  movetype=0
+  features=undead
+
+  arena_bonuses {
+    1 {
+      logbits=cemetery
+      moral=1
+    }
+    2 {
+      logbits=dungeon
+      daytime=8
+      attack=50%
+    }
+  }
+
+resistances {
+ physical=0
+ poison=50
+ magic=0
+ fire=0
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    ad_factor=1
+
+damage {
+ physical=16,20
+}
+  }
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+
+animations {
+  idle=nc_abomination_idle.bsa/fr:30:30
+  attack=nc_abomination_attack.bsa/fr:30:30
+  death=nc_abomination_death.bsa/fr:30:30
+  move=nc_abomination_move.bsa/fr:35:70
+  move_uni=nc_abomination_move_uni.bsa/fr:35:70
+  start=nc_abomination_start.bsa/fr:35:70
+  stop=nc_abomination_stop.bsa/fr:35:70
+  clock=nc_abomination_clock.bsa/fr:40:80
+  contra=nc_abomination_contra.bsa/fr:40:80
+  clock2=nc_abomination_clock2.bsa/fr:40:80
+  contra2=nc_abomination_contra2.bsa/fr:40:80
+  lturn=nc_abomination_lturn.bsa/fr:35:70
+  rturn=nc_abomination_rturn.bsa/fr:35:70
+  slew=nc_abomination_slew.bsa/fr:30:30
+  idlemain=nc_abomination_idle.bsa/fr:30:30
+  rare=nc_abomination_idle.bsa/fr:30:30
+  damage=nc_abomination_idle.bsa/fr:30:30
+  respawn=nc_abomination_idle.bsa/fr:30:30
+  cursor=nc_abomination_idle.bsa/fr:30:30
+  teleout=nc_abomination_idle.bsa/fr:30:30
+  telein=nc_abomination_idle.bsa/fr:30:30
+  happy=nc_abomination_idle.bsa/fr:30:30
+  victory=nc_abomination_idle.bsa/fr:30:30
+  cast=nc_abomination_attack.bsa/fr:30:30
+  spare=nc_abomination_attack.bsa/fr:30:30
+  rush=nc_abomination_attack.bsa/fr:30:30
+  skip=nc_abomination_attack.bsa/fr:30:30
+
+  @attack {
+    28.0?x=
+    0.0=cam
+
+ 28.0?y=
+}
+
+  @cast {
+    28.0?x=
+    0.0=cam
+
+ 28.0?y=
+}
+
+  @spare {
+    28.0?x=
+    0.0=cam
+
+ 28.0?y=
+}
+
+  @rush {
+    28.0?x=
+    0.0=cam
+
+ 28.0?y=
+}
+
+  @skip {
+    28.0?x=
+    0.0=cam
+
+ 28.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 28.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 28.0?y=
+}
+
+  cure=nc_abomination_attack.bsa/fr:30:30
+  special=nc_abomination_attack.bsa/fr:30:30
+  castmagic=nc_abomination_attack.bsa/fr:30:30
+  transform=nc_abomination_attack.bsa/fr:30:30
+  mark=nc_abomination_attack.bsa/fr:30:30
+  power=nc_abomination_attack.bsa/fr:30:30
+  @respawn {
+    28.0?x=
+    28.0?y=
+  }
+  @cursor {
+    28.0?x=
+    28.0?y=
+  }
+  @teleout {
+    28.0?x=
+    28.0?y=
+  }
+  @telein {
+    28.0?x=
+    28.0?y=
+  }
+  @cure {
+    28.0?x=
+    28.0?y=
+  }
+  @special {
+    28.0?x=
+    28.0?y=
+  }
+  @castmagic {
+    28.0?x=
+    28.0?y=
+  }
+  @transform {
+    28.0?x=
+    28.0?y=
+  }
+  @mark {
+    28.0?x=
+    28.0?y=
+  }
+  @power {
+    28.0?x=
+    28.0?y=
+  }
+
+ throw_attack=nc_abomination_attack.bsa/fr:30:30
+ @throw_attack {
+  1.0?x=
+  1.0?y=
+ }
+
+ longattack=nc_abomination_attack.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_abomination_attack.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_abomination_attack.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  scale=1.0
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  1 {
+    particle {
+      animation=idlemain
+      frame=1
+      file=env_fly.ptb
+    }
+    particle {
+      animation=rare
+      file=env_fly.ptb
+    }
+    particle {
+      trans=0/0.1/-0.2/0/-0/0/0.40000001
+      animation=death
+      frame=11/21
+      file=death_decay_durt.ptb
+    }
+    particle {
+      trans=0/-0/0/0.69999999
+      animation=death
+      frame=13/18
+      file=death_decay_splash.ptb
+    }
+    particle {
+      trans=0/0.1/-0.80000001/0/-0/0/0.63
+      animation=death
+      frame=14/18
+      file=death_decay_splash.ptb
+    }
+    particle {
+      trans=0.5/0/-0.30000001/0/-0/0/0.69999999
+      animation=death
+      frame=14/16
+      file=death_decay_splash.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/1
+      animation=idlemain
+      file=move_zombie_steam.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/1
+      animation=rare
+      file=move_zombie_steam.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/1
+      animation=slew
+      file=move_zombie_steam.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/1
+      animation=damage
+      file=move_zombie_steam.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/1
+      animation=clock
+      file=move_zombie_steam.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/1
+      animation=contra
+      file=move_zombie_steam.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/1
+      animation=happy
+      file=move_zombie_steam.ptb
+    }
+  }
+  1 {
+    sound {
+      animation=rare
+      frame=0.01
+      file=zombie_rare
+      fadetime=60
+    }
+    sound {
+      animation=attack
+      frame=0.01
+      file=zombie_attack
+      fadetime=60
+    }
+    sound {
+      animation=move
+      frame=0.01
+      file=zombie_move
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01
+      file=zombie_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01
+      file=zombie_stop
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01
+      file=zombie_clock
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01
+      file=zombie_contra
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01
+      file=zombie_clock2
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01
+      file=zombie_contra2
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01
+      file=zombie_rturn
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01
+      file=zombie_lturn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01
+      file=zombie_damage
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01
+      file=zombie_slew
+      fadetime=60
+    }
+    sound {
+      animation=rush
+      frame=0.01
+      file=zombie_rush
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01
+      file=zombie_death
+      fadetime=60
+    }
+    sound {
+      animation=cursor
+      frame=0.01
+      file=zombie_rare
+      fadetime=60
+    }
+    sound {
+      animation=skip
+      frame=0.01/2.00999999
+      file=zombie_skip
+      fadetime=60
+    }
+    sound {
+      animation=happy
+      frame=0.01/2.00999999
+      file=zombie_happy
+      fadetime=60
+    }
+    sound {
+      animation=victory
+      file=zombie_victory
+      fadetime=60
+    }
+  }
+}
+
+prefetch {
+  nc_abomination_attack.bsa=file
+  nc_abomination_clock.bsa=file
+  nc_abomination_clock2.bsa=file
+  nc_abomination_contra.bsa=file
+  nc_abomination_contra2.bsa=file
+  nc_abomination_death.bsa=file
+  nc_abomination_idle.bsa=file
+  nc_abomination_lturn.bsa=file
+  nc_abomination_move.bsa=file
+  nc_abomination_move_uni.bsa=file
+  nc_abomination_rturn.bsa=file
+  nc_abomination_slew.bsa=file
+  nc_abomination_start.bsa=file
+  nc_abomination_stop.bsa=file
+}

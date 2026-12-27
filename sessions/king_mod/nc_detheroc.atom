@@ -1,0 +1,402 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_detheroc.bma
+  cullcat=0
+}
+
+arena_params {
+  posthitmaster=features_vampirism
+  features_label=nc_refresh_nc_detheroc_features
+  features_hints=nc_refresh_nc_detheroc_feature_0_head/nc_refresh_nc_detheroc_feature_0_hint,nc_refresh_nc_detheroc_feature_1_head/nc_refresh_nc_detheroc_feature_1_hint,nc_refresh_nc_detheroc_feature_2_head/nc_refresh_nc_detheroc_feature_2_hint
+  race=undead
+  cost=10000
+  level=5
+  leadership=1800
+  attack=58
+  defense=48
+  defenseup=4
+  initiative=5
+  speed=3
+  hitpoint=1200
+  features=undead
+  movetype=0
+  krit=15
+  hitback=1
+  hitbackprotect=0
+  attacks=moveattack,piranhas,hypnosis
+
+  arena_bonuses {
+    1 {
+      logbits=cemetery
+      moral=1
+    }
+    2 {
+      logbits=dungeon
+      daytime=8
+      attack=50%
+    }
+  }
+
+resistances {
+ physical=0
+ poison=50
+ magic=0
+ fire=0
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    ad_factor=1
+
+damage {
+ physical=65,90
+}
+  }
+
+piranhas {
+  hint=nc_refresh_nc_detheroc_piranhas_hint
+  hinthead=nc_refresh_nc_detheroc_piranhas_head
+  moves=1
+ class=scripted
+ attack_cursor=magicstick
+ no_hint=1
+ ad_factor=0
+ script_attack=nc_roster_piranhas
+ script_calccells=slime_fishes_calc_cells
+ picture=BA1_NC_Swarm_
+ picture_small=BA1_NC_Swarm_small.png
+
+custom_params {
+  damage_max=200
+  damage_min=150
+}
+}
+
+hypnosis {
+  hint=nc_refresh_nc_detheroc_hypnosis_hint
+  hinthead=nc_refresh_nc_detheroc_hypnosis_head
+  moves=1
+  nfeatures=undead,plant,golem,mind_immunitet,magic_immunitet,boss,pawn
+ class=scripted
+ attack_cursor=magicstick
+ no_hint=1
+ ad_factor=0
+ script_attack=nc_roster_hypnosis
+ script_calccells=calccells_enemy_lead
+ picture=BA1_NC_Hypnosis_
+ picture_small=BA1_NC_Hypnosis_small.png
+
+custom_params {
+  k=80-80
+  level=5
+}
+}
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+clippers {
+  transmute {
+    clipatom=clip_icemagic,vampiretrans,clip
+    toatom=magic_bat,idle
+  }
+}
+
+animations {
+  idle=nc_detheroc_idle.bsa/fr:30:30
+  attack=nc_detheroc_attack.bsa/fr:30:30
+  death=nc_detheroc_death.bsa/fr:30:30
+  move=nc_detheroc_move.bsa/fr:35:70
+  move_uni=nc_detheroc_move_uni.bsa/fr:35:70
+  start=nc_detheroc_start.bsa/fr:35:70
+  stop=nc_detheroc_stop.bsa/fr:35:70
+  clock=nc_detheroc_clock.bsa/fr:40:80
+  contra=nc_detheroc_contra.bsa/fr:40:80
+  clock2=nc_detheroc_clock2.bsa/fr:40:80
+  contra2=nc_detheroc_contra2.bsa/fr:40:80
+  lturn=nc_detheroc_lturn.bsa/fr:35:70
+  rturn=nc_detheroc_rturn.bsa/fr:35:70
+  slew=nc_detheroc_slew.bsa/fr:30:30
+  idlemain=nc_detheroc_idle.bsa/fr:30:30
+  rare=nc_detheroc_idle.bsa/fr:30:30
+  damage=nc_detheroc_idle.bsa/fr:30:30
+  respawn=nc_detheroc_idle.bsa/fr:30:30
+  cursor=nc_detheroc_idle.bsa/fr:30:30
+  teleout=nc_detheroc_idle.bsa/fr:30:30
+  telein=nc_detheroc_idle.bsa/fr:30:30
+  happy=nc_detheroc_idle.bsa/fr:30:30
+  victory=nc_detheroc_idle.bsa/fr:30:30
+  cast=nc_detheroc_spell.bsa/fr:30:30
+  perk_cast=nc_detheroc_spell.bsa/fr:30:30
+  transform=nc_detheroc_spell.bsa/fr:30:30
+
+  @attack {
+    28.0?x=
+    0.0=cam
+
+ 28.0?y=
+}
+
+  @cast {
+    28.0?x=
+    0.0=cam
+
+ 28.0?y=
+}
+
+  @perk_cast {
+    28.0?x=
+    0.0=cam
+
+ 28.0?y=
+}
+
+  @transform {
+    28.0?x=
+    0.0=cam
+
+ 28.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 28.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 28.0?y=
+}
+
+  cure=nc_detheroc_spell.bsa/fr:30:30
+  special=nc_detheroc_spell.bsa/fr:30:30
+  castmagic=nc_detheroc_spell.bsa/fr:30:30
+  mark=nc_detheroc_spell.bsa/fr:30:30
+  power=nc_detheroc_spell.bsa/fr:30:30
+  rush=nc_detheroc_spell.bsa/fr:30:30
+  @respawn {
+    28.0?x=
+    28.0?y=
+  }
+  @cursor {
+    28.0?x=
+    28.0?y=
+  }
+  @teleout {
+    28.0?x=
+    28.0?y=
+  }
+  @telein {
+    28.0?x=
+    28.0?y=
+  }
+  @cure {
+    28.0?x=
+    28.0?y=
+  }
+  @special {
+    28.0?x=
+    28.0?y=
+  }
+  @castmagic {
+    28.0?x=
+    28.0?y=
+  }
+  @mark {
+    28.0?x=
+    28.0?y=
+  }
+  @power {
+    28.0?x=
+    28.0?y=
+  }
+  @rush {
+    28.0?x=
+    28.0?y=
+  }
+
+ throw_attack=nc_detheroc_spell.bsa/fr:30:30
+ @throw_attack {
+  1.0?x=
+  1.0?y=
+ }
+
+ longattack=nc_detheroc_spell.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_detheroc_spell.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_detheroc_spell.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  scale=1
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  1 {
+    sound {
+      animation=transform
+      frame=0.01
+      file=vampire_transform
+      fadetime=60
+    }
+    sound {
+      animation=attack
+      frame=0.01
+      file=vampire_attack
+      fadetime=60
+    }
+    sound {
+      animation=move
+      frame=0.01
+      file=vampire_move
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01
+      file=vampire_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01
+      file=vampire_stop
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01
+      file=vampire_clocont
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01
+      file=vampire_clocont
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01
+      file=vampire_clocont
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01
+      file=vampire_clocont
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01
+      file=vampire_turn
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01
+      file=vampire_turn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01
+      file=vampire_damage
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01
+      file=vampire_slew
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01
+      file=vampire_death
+      fadetime=60
+    }
+    sound {
+      animation=cursor
+      frame=0.01
+      file=vampire_rare
+      fadetime=60
+    }
+    sound {
+      animation=rare
+      frame=0.01
+      file=vampire_rare
+      fadetime=60
+    }
+    sound {
+      animation=happy
+      frame=0.01
+      file=vampire_victory
+      fadetime=60
+    }
+  }
+  1 {
+    particle {
+      trans=0.5/1.11114502/0/0/-0.69815296/0/1
+      animation=transform
+      frame=36/38
+      file=magic_vampire_dust.ptb
+    }
+    particle {
+      trans=-0.5/1.11114502/0/0/-0.69815296/0/1
+      animation=transform
+      frame=36/38
+      file=magic_vampire_dust.ptb
+    }
+  }
+}
+
+prefetch {
+  nc_detheroc_attack.bsa=file
+  nc_detheroc_clock.bsa=file
+  nc_detheroc_clock2.bsa=file
+  nc_detheroc_contra.bsa=file
+  nc_detheroc_contra2.bsa=file
+  nc_detheroc_death.bsa=file
+  nc_detheroc_idle.bsa=file
+  nc_detheroc_lturn.bsa=file
+  nc_detheroc_move.bsa=file
+  nc_detheroc_move_uni.bsa=file
+  nc_detheroc_rturn.bsa=file
+  nc_detheroc_slew.bsa=file
+  nc_detheroc_spell.bsa=file
+  nc_detheroc_start.bsa=file
+  nc_detheroc_stop.bsa=file
+}

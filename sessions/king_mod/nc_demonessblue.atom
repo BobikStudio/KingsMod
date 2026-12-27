@@ -1,0 +1,437 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_demonessblue.bma
+  cullcat=0
+}
+
+arena_params {
+  posthitmaster=features_poison
+  features_label=nc_refresh_nc_demonessblue_features
+  features_hints=nc_refresh_nc_demonessblue_feature_0_head/nc_refresh_nc_demonessblue_feature_0_hint,nc_refresh_nc_demonessblue_feature_1_head/nc_refresh_nc_demonessblue_feature_1_hint,nc_refresh_nc_demonessblue_feature_2_head/nc_refresh_nc_demonessblue_feature_2_hint
+  race=demon
+  cost=900
+  level=4
+  leadership=180
+  attack=30
+  defense=23
+  defenseup=8
+  initiative=6
+  speed=3
+  hitpoint=125
+  krit=25
+  movetype=0
+  hitback=1
+  hitbackprotect=0
+  attacks=moveattack,charm,change,hit_back
+  features=demon
+
+  arena_bonuses {
+    1 {
+      logbits=lava
+      defense=50%
+    }
+    2 {
+      logbits=winter
+      defense=-50%
+    }
+  }
+
+resistances {
+ physical=0
+ poison=0
+ magic=0
+ fire=50
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    ad_factor=1
+
+damage {
+ physical=11,15
+}
+
+custom_params {
+  poison=30
+}
+}
+
+charm {
+  reload=3
+    class=scripted
+    hinthead=nc_refresh_nc_demonessblue_charm_head
+    hint=nc_refresh_nc_demonessblue_charm_hint
+    picture=BA1_Seduction_
+    picture_small=BA1_Seduction_small.png
+    ad_factor=1
+    warning=sw_charm
+    script_attack=special_demoness_charm
+    script_calccells=calccells_all_enemy_around2
+    attack_cursor=magicstick
+    features=humanoid
+    nfeatures=undead,magic_immunitet,boss,pawn
+
+damage {
+ physical=11,15
+}
+    custom_params {
+      duration=2
+      k=80-80
+    }
+  }
+
+change {
+  reload=4
+    class=scripted
+    no_hint=1
+    log_label=null
+    nfeatures=magic_immunitet,boss,pawn
+    script_attack=special_change_place_new
+    script_calccells=calccells_change_place
+    attack_cursor=magicstick
+    picture=BA1_Change_
+    picture_small=BA1_Change_small.png
+    hinthead=nc_refresh_nc_demonessblue_change_head
+    hint=nc_refresh_nc_demonessblue_change_hint
+  }
+
+hit_back {
+  moves=1
+    class=scripted
+    picture=BA1_hit_back_
+    picture_small=BA1_hit_back_small.png
+    hinthead=nc_refresh_nc_demonessblue_hit_back_head
+    hint=nc_refresh_nc_demonessblue_hit_back_hint
+    ad_factor=1
+    nfeatures=boss
+    script_attack=special_hit_back_new
+    script_calccells=calccells_hit_back
+    attack_cursor=magicstick
+
+damage {
+ physical=11,15
+}
+
+    custom_params {
+  poison=30
+      spoison=100
+      nomiss=1
+    }
+  }
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+
+animations {
+  idle=nc_demonessblue_idle.bsa/fr:30:30
+  attack=nc_demonessblue_attack.bsa/fr:30:30
+  death=nc_demonessblue_death.bsa/fr:30:30
+  move=nc_demonessblue_move.bsa/fr:35:70
+  move_uni=nc_demonessblue_move_uni.bsa/fr:35:70
+  start=nc_demonessblue_start.bsa/fr:35:70
+  stop=nc_demonessblue_stop.bsa/fr:35:70
+  clock=nc_demonessblue_clock.bsa/fr:40:80
+  contra=nc_demonessblue_contra.bsa/fr:40:80
+  clock2=nc_demonessblue_clock2.bsa/fr:40:80
+  contra2=nc_demonessblue_contra2.bsa/fr:40:80
+  lturn=nc_demonessblue_lturn.bsa/fr:35:70
+  rturn=nc_demonessblue_rturn.bsa/fr:35:70
+  slew=nc_demonessblue_slew.bsa/fr:30:30
+  idlemain=nc_demonessblue_idle.bsa/fr:30:30
+  rare=nc_demonessblue_idle.bsa/fr:30:30
+  damage=nc_demonessblue_idle.bsa/fr:30:30
+  respawn=nc_demonessblue_idle.bsa/fr:30:30
+  cursor=nc_demonessblue_idle.bsa/fr:30:30
+  teleout=nc_demonessblue_idle.bsa/fr:30:30
+  telein=nc_demonessblue_idle.bsa/fr:30:30
+  happy=nc_demonessblue_idle.bsa/fr:30:30
+  victory=nc_demonessblue_idle.bsa/fr:30:30
+  cast=nc_demonessblue_spell.bsa/fr:30:30
+  perk_cast=nc_demonessblue_spell.bsa/fr:30:30
+  special=nc_demonessblue_spell.bsa/fr:30:30
+  clear=nc_demonessblue_spell.bsa/fr:30:30
+
+  @attack {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @cast {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @perk_cast {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @special {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @clear {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 19.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 19.0?y=
+}
+
+  cure=nc_demonessblue_spell.bsa/fr:30:30
+  castmagic=nc_demonessblue_spell.bsa/fr:30:30
+  transform=nc_demonessblue_spell.bsa/fr:30:30
+  mark=nc_demonessblue_spell.bsa/fr:30:30
+  power=nc_demonessblue_spell.bsa/fr:30:30
+  rush=nc_demonessblue_spell.bsa/fr:30:30
+  @respawn {
+    19.0?x=
+    19.0?y=
+  }
+  @cursor {
+    19.0?x=
+    19.0?y=
+  }
+  @teleout {
+    19.0?x=
+    19.0?y=
+  }
+  @telein {
+    19.0?x=
+    19.0?y=
+  }
+  @cure {
+    19.0?x=
+    19.0?y=
+  }
+  @castmagic {
+    19.0?x=
+    19.0?y=
+  }
+  @transform {
+    19.0?x=
+    19.0?y=
+  }
+  @mark {
+    19.0?x=
+    19.0?y=
+  }
+  @power {
+    19.0?x=
+    19.0?y=
+  }
+  @rush {
+    19.0?x=
+    19.0?y=
+  }
+
+ throw_attack=nc_demonessblue_spell.bsa/fr:30:30
+ @throw_attack {
+  1.0?x=
+  1.0?y=
+ }
+
+ longattack=nc_demonessblue_spell.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_demonessblue_spell.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_demonessblue_spell.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  scale=1.0
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  1 {
+    particle {
+      trans=0/1/0/0/-0/0/0.80000001
+      animation=clear
+      frame=5/15
+      file=post_green_accum.ptb
+    }
+    particle {
+      trans=0/1/0/0/-0/0/0.60000002
+      animation=clear
+      frame=9/22
+      file=post_green_rays.ptb
+    }
+  }
+  1 {
+    sound {
+      animation=move
+      frame=0.01/2.00999999
+      file=demoness_move
+      fadetime=60
+    }
+    sound {
+      animation=attack
+      frame=0.01/2.00999999
+      file=demoness_attack
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01/2.00999999
+      file=demoness_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01/2.00999999
+      file=demoness_stop
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01/2.00999999
+      file=demoness_clock
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01/2.00999999
+      file=demoness_contra
+      fadetime=0.74066162
+    }
+    sound {
+      animation=clock2
+      frame=0.01/2.00999999
+      file=demoness_clock2
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01/2.00999999
+      file=demoness_contra2
+      fadetime=60
+    }
+    sound {
+      animation=special
+      frame=0.01/2.00999999
+      file=demoness_special
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01/2.00999999
+      file=demoness_lturn
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01/2.00999999
+      file=demoness_rturn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01/2.00999999
+      file=demoness_damage
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01/2.00999999
+      file=demoness_slew
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01/2.00999999
+      file=demoness_death
+      fadetime=60
+    }
+    sound {
+      animation=happy
+      frame=0.01/2.00999999
+      file=demoness_happy
+      fadetime=60
+    }
+    sound {
+      animation=telein
+      frame=0.01/2.00999999
+      file=demoness_special
+      fadetime=60
+    }
+    sound {
+      animation=teleout
+      frame=0.01/2.00999999
+      file=demoness_special
+      fadetime=60
+    }
+    sound {
+      animation=clear
+      frame=0.01/2.00999999
+      file=demoness_special
+      fadetime=60
+    }
+  }
+}
+
+prefetch {
+  nc_demonessblue_attack.bsa=file
+  nc_demonessblue_clock.bsa=file
+  nc_demonessblue_clock2.bsa=file
+  nc_demonessblue_contra.bsa=file
+  nc_demonessblue_contra2.bsa=file
+  nc_demonessblue_death.bsa=file
+  nc_demonessblue_idle.bsa=file
+  nc_demonessblue_lturn.bsa=file
+  nc_demonessblue_move.bsa=file
+  nc_demonessblue_move_uni.bsa=file
+  nc_demonessblue_rturn.bsa=file
+  nc_demonessblue_slew.bsa=file
+  nc_demonessblue_spell.bsa=file
+  nc_demonessblue_start.bsa=file
+  nc_demonessblue_stop.bsa=file
+}

@@ -1,0 +1,426 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_heretic.bma
+  cullcat=0
+}
+
+arena_params {
+  features_label=nc_refresh_nc_heretic_features
+  features_hints=nc_refresh_nc_heretic_feature_0_head/nc_refresh_nc_heretic_feature_0_hint
+  race=undead
+  cost=300
+  level=2
+  leadership=60
+  attack=10
+  defense=10
+  defenseup=5
+  initiative=3
+  speed=2
+  hitpoint=42
+  movetype=0
+  krit=10
+  hitback=1
+  hitbackprotect=0
+  attacks=moveattack,animate_dead,plague
+  features=undead,humanoid,mage
+
+  arena_bonuses {
+    1 {
+      logbits=cemetery
+      moral=1
+    }
+    2 {
+      logbits=dungeon
+      daytime=8
+      attack=50%
+    }
+  }
+
+resistances {
+ physical=0
+ poison=50
+ magic=10
+ fire=0
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    ad_factor=1
+
+damage {
+ physical=3,5
+}
+  }
+
+animate_dead {
+  moves=1
+    class=scripted
+    warning=sw_necro
+    hinthead=nc_refresh_nc_heretic_animate_dead_head
+    hint=nc_refresh_nc_heretic_animate_dead_hint
+    log_label=null
+    always_hint=1
+    script_attack=special_animate_dead_new_powered
+    script_calccells=calccells_all_corpse
+    picture=BA1_Turn_Undead_
+    picture_small=BA1_Turn_Undead_small.png
+    attack_cursor=magicstick
+    anim_attack=cast
+    nfeatures=nonecro,golem,plant,demon
+    custom_params {
+      k=60-60
+    }
+  }
+
+plague {
+  hint=nc_refresh_nc_heretic_plague_hint
+  hinthead=nc_refresh_nc_heretic_plague_head
+  nfeatures=undead,plant,golem,demon,boss,pawn,magic_immunitet
+  reload=3
+ class=scripted
+ attack_cursor=magicstick
+ no_hint=1
+ ad_factor=0
+ script_attack=nc_roster_plague
+ script_calccells=calccells_all_enemy_no_magic_immunitet
+ picture=BA1_Plague_
+ picture_small=BA1_Plague_small.png
+}
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+
+animations {
+  idle=nc_heretic_idle.bsa/fr:30:30
+  attack=nc_heretic_attack.bsa/fr:30:30
+  death=nc_heretic_death.bsa/fr:30:30
+  move=nc_heretic_move.bsa/fr:35:70
+  move_uni=nc_heretic_move_uni.bsa/fr:35:70
+  start=nc_heretic_start.bsa/fr:35:70
+  stop=nc_heretic_stop.bsa/fr:35:70
+  clock=nc_heretic_clock.bsa/fr:40:80
+  contra=nc_heretic_contra.bsa/fr:40:80
+  clock2=nc_heretic_clock2.bsa/fr:40:80
+  contra2=nc_heretic_contra2.bsa/fr:40:80
+  lturn=nc_heretic_lturn.bsa/fr:35:70
+  rturn=nc_heretic_rturn.bsa/fr:35:70
+  slew=nc_heretic_slew.bsa/fr:30:30
+  idlemain=nc_heretic_idle.bsa/fr:30:30
+  rare=nc_heretic_idle.bsa/fr:30:30
+  damage=nc_heretic_idle.bsa/fr:30:30
+  respawn=nc_heretic_idle.bsa/fr:30:30
+  cursor=nc_heretic_idle.bsa/fr:30:30
+  teleout=nc_heretic_idle.bsa/fr:30:30
+  telein=nc_heretic_idle.bsa/fr:30:30
+  happy=nc_heretic_idle.bsa/fr:30:30
+  victory=nc_heretic_idle.bsa/fr:30:30
+  cast=nc_heretic_attack.bsa/fr:30:30
+  perk_cast=nc_heretic_spell.bsa/fr:30:30
+  throw_attack=nc_heretic_spell.bsa/fr:30:30
+
+  @attack {
+    18.0?x=
+    0.0=cam
+
+ 18.0?y=
+}
+
+  @cast {
+    18.0?x=
+    0.0=cam
+
+ 18.0?y=
+}
+
+  @perk_cast {
+    18.0?x=
+    0.0=cam
+
+ 18.0?y=
+}
+
+  @throw_attack {
+    18.0?x=
+    0.0=cam
+
+ 18.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 18.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 18.0?y=
+}
+
+  cure=nc_heretic_spell.bsa/fr:30:30
+  special=nc_heretic_spell.bsa/fr:30:30
+  castmagic=nc_heretic_spell.bsa/fr:30:30
+  transform=nc_heretic_spell.bsa/fr:30:30
+  mark=nc_heretic_spell.bsa/fr:30:30
+  power=nc_heretic_spell.bsa/fr:30:30
+  rush=nc_heretic_spell.bsa/fr:30:30
+  @respawn {
+    18.0?x=
+    18.0?y=
+  }
+  @cursor {
+    18.0?x=
+    18.0?y=
+  }
+  @teleout {
+    18.0?x=
+    18.0?y=
+  }
+  @telein {
+    18.0?x=
+    18.0?y=
+  }
+  @cure {
+    18.0?x=
+    18.0?y=
+  }
+  @special {
+    18.0?x=
+    18.0?y=
+  }
+  @castmagic {
+    18.0?x=
+    18.0?y=
+  }
+  @transform {
+    18.0?x=
+    18.0?y=
+  }
+  @mark {
+    18.0?x=
+    18.0?y=
+  }
+  @power {
+    18.0?x=
+    18.0?y=
+  }
+  @rush {
+    18.0?x=
+    18.0?y=
+  }
+
+ longattack=nc_heretic_spell.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_heretic_spell.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_heretic_spell.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  scale=1
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  0 {
+    particle {
+      animation=cast
+      frame=1/27
+      restart=true
+      file=cast_necromant_pink.ptb
+    }
+    particle {
+      trans=0/-0.3704834/-0.3704834/0/-0/0/1
+      animation=cast
+      frame=10/15
+      file=cast_necromant_pink.ptb
+    }
+    particle {
+      trans=0/-0.3704834/0.3704834/0/-0/0/1.5
+      animation=cast
+      frame=11/16
+      restart=true
+      file=cast_necromant_pink.ptb
+    }
+    particle {
+      animation=cast
+      frame=22/30
+      file=cast_necromant_lite_pink.ptb
+    }
+    particle {
+      trans=0/-0/0/0.2
+      animation=throw_attack
+      frame=0/20
+      file=cast_necromant_accum_pink.ptb
+    }
+    particle {
+      trans=0/-0/0/0.5
+      animation=attack
+      frame=11/22
+      file=cast_necromant_accum_pink.ptb
+    }
+    slot=5
+  }
+  1 {
+    particle {
+      trans=0/-0/0/0.69999999
+      animation=cast
+      frame=15/22
+      file=cast_necromant_cluster_pink.ptb
+    }
+    coord=0.3704834/2.09869385/-0.2/0/-0/0/1
+  }
+  1 {
+    sound {
+      animation=attack
+      frame=0.01/2.00999999
+      file=necromant_attack
+      fadetime=60
+    }
+    sound {
+      animation=move
+      frame=0.01
+      file=necromant_move
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01
+      file=necromant_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01
+      file=necromant_stop
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01
+      file=necromant_clock
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01
+      file=necromant_contra
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01
+      file=necromant_clock2
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01
+      file=necromant_contra2
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01
+      file=necromant_turn
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01
+      file=necromant_turn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01
+      file=necromant_damage
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01
+      file=necromant_death
+      fadetime=60
+    }
+    sound {
+      animation=cast
+      frame=0.01/2.00999999
+      file=necromant_cast
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01
+      file=necromant_slew
+      fadetime=60
+    }
+    sound {
+      animation=happy
+      frame=0.01
+      file=necromant_happy
+      fadetime=60
+    }
+    sound {
+      animation=throw_attack
+      frame=0.01
+      file=necromant_throw_attack
+      fadetime=60
+    }
+  }
+  1 {
+    particle {
+      trans=0/1.20000005/-1.5/0/-0/0/1
+      animation=throw
+      frame=10/16
+      file=cast_necromant_horiz.ptb
+    }
+  }
+}
+
+prefetch {
+  nc_heretic_attack.bsa=file
+  nc_heretic_clock.bsa=file
+  nc_heretic_clock2.bsa=file
+  nc_heretic_contra.bsa=file
+  nc_heretic_contra2.bsa=file
+  nc_heretic_death.bsa=file
+  nc_heretic_idle.bsa=file
+  nc_heretic_lturn.bsa=file
+  nc_heretic_move.bsa=file
+  nc_heretic_move_uni.bsa=file
+  nc_heretic_rturn.bsa=file
+  nc_heretic_slew.bsa=file
+  nc_heretic_spell.bsa=file
+  nc_heretic_start.bsa=file
+  nc_heretic_stop.bsa=file
+}

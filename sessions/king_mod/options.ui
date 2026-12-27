@@ -1,0 +1,934 @@
+gui_begin 0 0
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 375 148 506 176
+gui_object_name "onof_radar_hit"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 606 200 778 228
+gui_object_name "onof_mouse_invert_y_hit"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 606 170 778 198
+gui_object_name "onof_mouse_invert_x_hit"
+gui_object_frigid 0
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 637 175 877 197
+gui_object_name "mouse_invert_x_text"
+gui_object_frigid 1
+gui_object_text "" "opt_mouse_invert_x" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button_check
+gui_object_position 608 171 633 196
+gui_object_name "onof_mouse_invert_x"
+gui_object_frigid 0
+gui_object_button_unchecked_normal "preferences_b_unchecked_normal.png"
+gui_object_button_unchecked_focused "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_pressed "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_disabled "preferences_b_unchecked_normal.png"
+gui_object_button_checked_normal "preferences_b_checked_normal.png"
+gui_object_button_checked_focused "preferences_b_checked_onmouse.png"
+gui_object_button_checked_pressed "preferences_b_checked_onmouse.png"
+gui_object_button_checked_disabled "preferences_b_checked_normal.png"
+gui_object_end
+gui_object_begin combo_box
+gui_object_position 375 482 502 510
+gui_object_name "combo_box_shadows"
+gui_object_frigid 0
+gui_object_combobox 0
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 673 563 810 578
+gui_object_name "text_10"
+gui_object_frigid 1
+gui_object_text "" "opt_stereo_more" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 567 563 704 578
+gui_object_name "text_9"
+gui_object_frigid 1
+gui_object_text "" "opt_stereo_less" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 813 541 879 561
+gui_object_name "stereo_num"
+gui_object_frigid 1
+gui_object_text "" "opt_stereo_num" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 553 188 608 207
+gui_object_name "mouse_sens_num"
+gui_object_frigid 1
+gui_object_text "" "opt_mouse_sens_num" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 437 211 556 226
+gui_object_name "text_6"
+gui_object_frigid 1
+gui_object_text "" "opt_mouse_sens_more" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 308 211 432 226
+gui_object_name "text_5"
+gui_object_frigid 1
+gui_object_text "" "opt_mouse_sens_less" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 637 205 879 227
+gui_object_name "mouse_invert_y_text"
+gui_object_frigid 1
+gui_object_text "" "opt_mouse_invert_y" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 91 188 311 210
+gui_object_name "text_3"
+gui_object_frigid 1
+gui_object_text "" "opt_mouse_sens" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button_check
+gui_object_position 608 201 633 226
+gui_object_name "onof_mouse_invert_y"
+gui_object_frigid 0
+gui_object_button_unchecked_normal "preferences_b_unchecked_normal.png"
+gui_object_button_unchecked_focused "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_pressed "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_disabled "preferences_b_unchecked_normal.png"
+gui_object_button_checked_normal "preferences_b_checked_normal.png"
+gui_object_button_checked_focused "preferences_b_checked_onmouse.png"
+gui_object_button_checked_pressed "preferences_b_checked_onmouse.png"
+gui_object_button_checked_disabled "preferences_b_checked_normal.png"
+gui_object_end
+gui_object_begin button
+gui_object_position 315 187 337 211
+gui_object_name "mouse_sens_left"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_left_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_left_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_left_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_left_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 526 187 548 211
+gui_object_name "mouse_sens_right"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_right_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_right_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_right_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_right_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin slider
+gui_object_position 335 185 527 207
+gui_object_name "mouse_sens"
+gui_object_frigid 0
+gui_object_slider_background ""
+gui_object_slider_button "buy_scroll2_normal.png" "buy_scroll2_disable.png" 40.000000 28.000000
+gui_object_end
+gui_object_begin button
+gui_object_position 573 541 595 565
+gui_object_name "stereo_effect_left"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_left_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_left_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_left_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_left_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 784 541 806 565
+gui_object_name "stereo_effect_right"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_right_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_right_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_right_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_right_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin slider
+gui_object_position 593 539 785 561
+gui_object_name "stereo_effect"
+gui_object_frigid 0
+gui_object_slider_background ""
+gui_object_slider_button "buy_scroll2_normal.png" "buy_scroll2_disable.png" 40.000000 28.000000
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 431 537 568 563
+gui_object_name "stereo_effect_hint"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint18"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 284 535 408 563
+gui_object_name "onof_stereo_hit"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint17"
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 387 541 567 563
+gui_object_name "stereo_effect_text"
+gui_object_frigid 1
+gui_object_text "" "opt_stereo_effect" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 316 541 429 563
+gui_object_name "onof_stereo_text"
+gui_object_frigid 1
+gui_object_text "" "opt_stereo_on" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button_check
+gui_object_position 285 536 310 561
+gui_object_name "onof_stereo"
+gui_object_frigid 0
+gui_object_button_unchecked_normal "preferences_b_unchecked_normal.png"
+gui_object_button_unchecked_focused "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_pressed "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_disabled "preferences_b_unchecked_normal.png"
+gui_object_button_checked_normal "preferences_b_checked_normal.png"
+gui_object_button_checked_focused "preferences_b_checked_onmouse.png"
+gui_object_button_checked_pressed "preferences_b_checked_onmouse.png"
+gui_object_button_checked_disabled "preferences_b_checked_normal.png"
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 139 545 254 567
+gui_object_name "text_0"
+gui_object_frigid 1
+gui_object_text "" "opt_subtitle4" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button_check
+gui_object_position 375 149 400 174
+gui_object_name "onof_radar"
+gui_object_frigid 0
+gui_object_button_unchecked_normal "preferences_b_unchecked_normal.png"
+gui_object_button_unchecked_focused "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_pressed "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_disabled "preferences_b_unchecked_normal.png"
+gui_object_button_checked_normal "preferences_b_checked_normal.png"
+gui_object_button_checked_focused "preferences_b_checked_onmouse.png"
+gui_object_button_checked_pressed "preferences_b_checked_onmouse.png"
+gui_object_button_checked_disabled "preferences_b_checked_normal.png"
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 406 154 597 176
+gui_object_name "text_1"
+gui_object_frigid 1
+gui_object_text "" "opt_radar" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 574 419 663 448
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint11"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 574 378 663 407
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint10"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 574 339 663 368
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint09"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 279 481 373 510
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint08"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 199 440 373 469
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint07"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 199 402 373 431
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint06"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 199 363 373 392
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint05"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 199 325 373 354
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint04"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 199 287 373 316
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint03"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 269 249 373 278
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint02"
+gui_object_end
+gui_object_begin combo_box
+gui_object_position 375 249 548 277
+gui_object_name "combo_box_res"
+gui_object_frigid 0
+gui_object_combobox 0
+gui_object_end
+gui_object_begin combo_box
+gui_object_position 375 287 548 315
+gui_object_name "combo_box_refresh"
+gui_object_frigid 0
+gui_object_combobox 0
+gui_object_end
+gui_object_begin combo_box
+gui_object_position 375 326 548 354
+gui_object_name "combo_box_anim_speed"
+gui_object_frigid 0
+gui_object_combobox 0
+gui_object_end
+gui_object_begin combo_box
+gui_object_position 375 364 548 392
+gui_object_name "combo_box_distance"
+gui_object_frigid 0
+gui_object_combobox 0
+gui_object_end
+gui_object_begin combo_box
+gui_object_position 375 403 548 431
+gui_object_name "combo_box_water"
+gui_object_frigid 0
+gui_object_combobox 0
+gui_object_end
+gui_object_begin combo_box
+gui_object_position 375 442 502 470
+gui_object_name "combo_box_filtering"
+gui_object_frigid 0
+gui_object_combobox 0
+gui_object_end
+gui_object_begin combo_box
+gui_object_position 667 339 840 367
+gui_object_name "combo_box_mipland"
+gui_object_frigid 0
+gui_object_combobox 0
+gui_object_end
+gui_object_begin combo_box
+gui_object_position 667 379 840 407
+gui_object_name "combo_box_mipother"
+gui_object_frigid 0
+gui_object_combobox 0
+gui_object_end
+gui_object_begin combo_box
+gui_object_position 667 420 840 448
+gui_object_name "combo_box_mipunits"
+gui_object_frigid 0
+gui_object_combobox 0
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 284 640 384 668
+gui_object_name "onof_sound_hit"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint16"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 284 597 384 625
+gui_object_name "onof_music_hit"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint15"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 607 274 848 302
+gui_object_name "onof_vsync_hit"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint14"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 607 244 749 272
+gui_object_name "onof_fsaa_hit"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint13"
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 607 140 779 168
+gui_object_name "onof_movies_hit"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint12"
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 608 68 896 108
+gui_object_name "text_comp_info"
+gui_object_frigid 1
+gui_object_text "" "" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 377 45 583 103
+gui_object_name "text_title"
+gui_object_frigid 1
+gui_object_text "" "opt_title" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 139 150 250 172
+gui_object_name "subtitle1"
+gui_object_frigid 1
+gui_object_text "" "opt_subtitle1" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 139 254 250 276
+gui_object_name "subtitle2"
+gui_object_frigid 1
+gui_object_text "" "opt_subtitle2" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 139 608 250 630
+gui_object_name "subtitle3"
+gui_object_frigid 1
+gui_object_text "" "opt_subtitle3" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 243 254 371 276
+gui_object_name "text_2"
+gui_object_frigid 1
+gui_object_hint "rus_windows.lng" "opt_hint02"
+gui_object_text "" "opt_resolution" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 81 292 371 314
+gui_object_name "text_3"
+gui_object_frigid 1
+gui_object_text "" "opt_refresh" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 81 329 371 351
+gui_object_name "text_4"
+gui_object_frigid 1
+gui_object_text "" "opt_anim_speed" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 81 368 371 390
+gui_object_name "text_5"
+gui_object_frigid 1
+gui_object_text "" "opt_distance" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 81 407 371 429
+gui_object_name "text_6"
+gui_object_frigid 1
+gui_object_text "" "opt_water" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 81 445 371 467
+gui_object_name "text_7"
+gui_object_frigid 1
+gui_object_text "" "opt_filt" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 81 485 371 507
+gui_object_name "text_8"
+gui_object_frigid 1
+gui_object_text "" "opt_shadows" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 638 146 876 168
+gui_object_name "text_9"
+gui_object_frigid 1
+gui_object_text "" "opt_movies" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 638 250 876 272
+gui_object_name "text_10"
+gui_object_frigid 1
+gui_object_text "" "opt_antial" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 638 279 876 301
+gui_object_name "text_11"
+gui_object_frigid 1
+gui_object_text "" "opt_vsync" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 667 315 876 337
+gui_object_name "text_12"
+gui_object_frigid 1
+gui_object_text "" "opt_textures" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 551 345 662 367
+gui_object_name "text_13"
+gui_object_frigid 1
+gui_object_text "" "opt_textures_land" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 551 385 662 407
+gui_object_name "text_14"
+gui_object_frigid 1
+gui_object_text "" "opt_textures_objects" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 551 426 662 448
+gui_object_name "text_15"
+gui_object_frigid 1
+gui_object_text "" "opt_textures_units" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 501 483 570 505
+gui_object_name "text_16"
+gui_object_frigid 1
+gui_object_text "" "opt_gamma" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 316 603 429 625
+gui_object_name "text_17"
+gui_object_frigid 1
+gui_object_text "" "opt_music" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 316 644 429 666
+gui_object_name "text_18"
+gui_object_frigid 1
+gui_object_text "" "opt_sound" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 375 603 566 625
+gui_object_name "text_19"
+gui_object_frigid 1
+gui_object_text "" "opt_vol_music" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 375 644 566 666
+gui_object_name "text_20"
+gui_object_frigid 1
+gui_object_text "" "opt_vol_sound" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 567 502 704 517
+gui_object_name "text_21"
+gui_object_frigid 1
+gui_object_text "" "opt_gamma1" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 673 502 810 517
+gui_object_name "text_22"
+gui_object_frigid 1
+gui_object_text "" "opt_gamma2" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 567 624 704 639
+gui_object_name "text_23"
+gui_object_frigid 1
+gui_object_text "" "opt_vol1" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 673 624 810 639
+gui_object_name "text_24"
+gui_object_frigid 1
+gui_object_text "" "opt_vol2" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 567 665 704 680
+gui_object_name "text_25"
+gui_object_frigid 1
+gui_object_text "" "opt_vol1" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 673 665 810 680
+gui_object_name "text_26"
+gui_object_frigid 1
+gui_object_text "" "opt_vol2" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 813 481 879 503
+gui_object_name "gamma_text"
+gui_object_frigid 1
+gui_object_text "" "opt_num_gamma" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 813 603 879 625
+gui_object_name "music_vol_text"
+gui_object_frigid 1
+gui_object_text "" "opt_num_vol_music" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 812 644 878 666
+gui_object_name "sound_vol_text"
+gui_object_frigid 1
+gui_object_text "" "opt_num_vol_sound" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 66 719 175 757
+gui_object_name "b_default"
+gui_object_frigid 0
+gui_object_button_normal "preferences_button_normal.png" "" "opt_button_default" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "preferences_button_onmouse.png" "" "opt_button_default" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "preferences_button_onpress.png" "" "opt_button_default" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "preferences_button_disabled.png" "" "opt_button_default" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 665 719 774 757
+gui_object_name "b_ok"
+gui_object_frigid 0
+gui_object_button_normal "preferences_button_normal.png" "" "opt_button_apply" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "preferences_button_onmouse.png" "" "opt_button_apply" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "preferences_button_onpress.png" "" "opt_button_apply" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "preferences_button_disabled.png" "" "opt_button_apply" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 777 718 886 756
+gui_object_name "b_cancel"
+gui_object_frigid 0
+gui_object_button_normal "preferences_button_normal.png" "" "opt_button_cancel" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "preferences_button_onmouse.png" "" "opt_button_cancel" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "preferences_button_onpress.png" "" "opt_button_cancel" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "preferences_button_disabled.png" "" "opt_button_cancel" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 376 249 547 277
+gui_object_name "res_combo_button"
+gui_object_frigid 0
+gui_object_button_normal "newgame_menu_button_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "newgame_menu_button_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "newgame_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "newgame_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 376 287 547 315
+gui_object_name "refresh_open"
+gui_object_frigid 0
+gui_object_button_normal "newgame_menu_button_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "newgame_menu_button_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "newgame_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "newgame_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 376 326 547 354
+gui_object_name "anim_speed_open"
+gui_object_frigid 0
+gui_object_button_normal "newgame_menu_button_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "newgame_menu_button_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "newgame_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 376 364 547 392
+gui_object_name "distance_open"
+gui_object_frigid 0
+gui_object_button_normal "newgame_menu_button_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "newgame_menu_button_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "newgame_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 376 403 547 431
+gui_object_name "water_open"
+gui_object_frigid 0
+gui_object_button_normal "newgame_menu_button_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "newgame_menu_button_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "newgame_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 375 442 500 470
+gui_object_name "filtering_combo_button"
+gui_object_frigid 0
+gui_object_button_normal "preferences_menu_button_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "preferences_menu_button_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "preferences_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 375 482 500 510
+gui_object_name "shadow_combo_button"
+gui_object_frigid 0
+gui_object_button_normal "preferences_menu_button_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "preferences_menu_button_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "preferences_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "preferences_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 668 339 839 367
+gui_object_name "mipland_open"
+gui_object_frigid 0
+gui_object_button_normal "newgame_menu_button_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "newgame_menu_button_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "newgame_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 668 379 839 407
+gui_object_name "mip_objects"
+gui_object_frigid 0
+gui_object_button_normal "newgame_menu_button_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "newgame_menu_button_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "newgame_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 668 420 839 448
+gui_object_name "mipunits_open"
+gui_object_frigid 0
+gui_object_button_normal "newgame_menu_button_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "newgame_menu_button_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "newgame_menu_button_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button_check
+gui_object_position 608 141 633 166
+gui_object_name "onof_movies"
+gui_object_frigid 0
+gui_object_button_unchecked_normal "preferences_b_unchecked_normal.png"
+gui_object_button_unchecked_focused "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_pressed "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_disabled "preferences_b_unchecked_normal.png"
+gui_object_button_checked_normal "preferences_b_checked_normal.png"
+gui_object_button_checked_focused "preferences_b_checked_onmouse.png"
+gui_object_button_checked_pressed "preferences_b_checked_onmouse.png"
+gui_object_button_checked_disabled "preferences_b_checked_normal.png"
+gui_object_end
+gui_object_begin button_check
+gui_object_position 608 245 633 270
+gui_object_name "onof_fsaa"
+gui_object_frigid 0
+gui_object_button_unchecked_normal "preferences_b_unchecked_normal.png"
+gui_object_button_unchecked_focused "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_pressed "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_disabled "preferences_b_unchecked_normal.png"
+gui_object_button_checked_normal "preferences_b_checked_normal.png"
+gui_object_button_checked_focused "preferences_b_checked_onmouse.png"
+gui_object_button_checked_pressed "preferences_b_checked_onmouse.png"
+gui_object_button_checked_disabled "preferences_b_checked_normal.png"
+gui_object_end
+gui_object_begin button_check
+gui_object_position 608 275 633 300
+gui_object_name "onof_vsync"
+gui_object_frigid 0
+gui_object_button_unchecked_normal "preferences_b_unchecked_normal.png"
+gui_object_button_unchecked_focused "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_pressed "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_disabled "preferences_b_unchecked_normal.png"
+gui_object_button_checked_normal "preferences_b_checked_normal.png"
+gui_object_button_checked_focused "preferences_b_checked_onmouse.png"
+gui_object_button_checked_pressed "preferences_b_checked_onmouse.png"
+gui_object_button_checked_disabled "preferences_b_unchecked_normal.png"
+gui_object_end
+gui_object_begin button_check
+gui_object_position 285 598 310 623
+gui_object_name "onof_music"
+gui_object_frigid 0
+gui_object_button_unchecked_normal "preferences_b_unchecked_normal.png"
+gui_object_button_unchecked_focused "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_pressed "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_disabled "preferences_b_unchecked_normal.png"
+gui_object_button_checked_normal "preferences_b_checked_normal.png"
+gui_object_button_checked_focused "preferences_b_checked_onmouse.png"
+gui_object_button_checked_pressed "preferences_b_checked_onmouse.png"
+gui_object_button_checked_disabled "preferences_b_checked_normal.png"
+gui_object_end
+gui_object_begin button_check
+gui_object_position 285 640 310 665
+gui_object_name "onof_sound"
+gui_object_frigid 0
+gui_object_button_unchecked_normal "preferences_b_unchecked_normal.png"
+gui_object_button_unchecked_focused "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_pressed "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_disabled "preferences_b_unchecked_normal.png"
+gui_object_button_checked_normal "preferences_b_checked_normal.png"
+gui_object_button_checked_focused "preferences_b_checked_onmouse.png"
+gui_object_button_checked_pressed "preferences_b_checked_onmouse.png"
+gui_object_button_checked_disabled "preferences_b_checked_normal.png"
+gui_object_end
+gui_object_begin button
+gui_object_position 573 480 595 504
+gui_object_name "slider_gamma_left"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_left_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_left_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_left_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_left_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 784 480 806 504
+gui_object_name "slider_gamma_right"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_right_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_right_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_right_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_right_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin slider
+gui_object_position 593 478 785 500
+gui_object_name "slider_gamma"
+gui_object_frigid 0
+gui_object_slider_background ""
+gui_object_slider_button "buy_scroll2_normal.png" "buy_scroll2_disable.png" 40.000000 28.000000
+gui_object_end
+gui_object_begin button
+gui_object_position 573 601 595 625
+gui_object_name "volume_music_left"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_left_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_left_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_left_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_left_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 784 601 806 625
+gui_object_name "volume_music_right"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_right_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_right_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_right_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_right_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin slider
+gui_object_position 593 599 785 621
+gui_object_name "volume_music"
+gui_object_frigid 0
+gui_object_slider_background ""
+gui_object_slider_button "buy_scroll2_normal.png" "buy_scroll2_disable.png" 40.000000 28.000000
+gui_object_end
+gui_object_begin button
+gui_object_position 573 642 595 666
+gui_object_name "volume_sound_left"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_left_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_left_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_left_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_left_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 784 642 806 666
+gui_object_name "volume_sound_right"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_right_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_right_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_right_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_right_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin slider
+gui_object_position 593 640 785 662
+gui_object_name "volume_sound"
+gui_object_frigid 0
+gui_object_slider_background ""
+gui_object_slider_button "buy_scroll2_normal.png" "buy_scroll2_disable.png" 40.000000 28.000000
+gui_object_end
+gui_object_begin picture
+gui_object_picture ""
+gui_object_picture_angle 0.000000 0
+gui_object_position 284 681 384 709
+gui_object_name "onof_voice_hit"
+gui_object_frigid 0
+gui_object_hint "rus_windows.lng" "opt_hint_voice"
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 316 685 429 707
+gui_object_name "voice_label"
+gui_object_frigid 1
+gui_object_text "" "opt_voice" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 375 685 566 707
+gui_object_name "voice_volume_label"
+gui_object_frigid 1
+gui_object_text "" "opt_vol_voice" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin simple_text
+gui_object_position 812 685 878 707
+gui_object_name "voice_vol_text"
+gui_object_frigid 1
+gui_object_text "" "opt_num_vol_voice" 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button_check
+gui_object_position 285 681 310 706
+gui_object_name "onof_voice"
+gui_object_frigid 0
+gui_object_button_unchecked_normal "preferences_b_unchecked_normal.png"
+gui_object_button_unchecked_focused "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_pressed "preferences_b_unchecked_onmouse.png"
+gui_object_button_unchecked_disabled "preferences_b_unchecked_normal.png"
+gui_object_button_checked_normal "preferences_b_checked_normal.png"
+gui_object_button_checked_focused "preferences_b_checked_onmouse.png"
+gui_object_button_checked_pressed "preferences_b_checked_onmouse.png"
+gui_object_button_checked_disabled "preferences_b_checked_normal.png"
+gui_object_end
+gui_object_begin button
+gui_object_position 573 683 595 707
+gui_object_name "volume_voice_left"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_left_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_left_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_left_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_left_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin button
+gui_object_position 784 683 806 707
+gui_object_name "volume_voice_right"
+gui_object_frigid 0
+gui_object_button_normal "buy_scroll_right_normal.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_focused "buy_scroll_right_onmouse.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_pressed "buy_scroll_right_onpress.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_button_disabled "buy_scroll_right_disable.png" "" "" 0.000000 0 0.010000 0.990000 0.010000 0.990000
+gui_object_end
+gui_object_begin slider
+gui_object_position 593 681 785 703
+gui_object_name "volume_voice"
+gui_object_frigid 0
+gui_object_slider_background ""
+gui_object_slider_button "buy_scroll2_normal.png" "buy_scroll2_disable.png" 40.000000 28.000000
+gui_object_end
+gui_object_begin picture
+gui_object_picture "preferences_button_bg.png"
+gui_object_picture_angle 0.000000 0
+gui_object_position 0 0 955 826
+gui_object_name "picture_0"
+gui_object_frigid 0
+gui_object_end
+
+
+
+
+
+
+
+
+gui_end

@@ -1,0 +1,476 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_wolfrider.bma
+  cullcat=0
+}
+
+arena_params {
+  features_label=nc_refresh_nc_wolfrider_features
+  features_hints=nc_refresh_nc_wolfrider_feature_0_head/nc_refresh_nc_wolfrider_feature_0_hint
+  race=orc
+  cost=450
+  level=3
+  leadership=90
+  attack=21
+  defense=15
+  defenseup=4
+  initiative=6
+  speed=5
+  hitpoint=75
+  movetype=0
+  krit=12
+  hitback=1
+  hitbackprotect=0
+  attacks=moveattack,web,run
+  features=humanoid
+
+resistances {
+ physical=20
+ poison=0
+ magic=0
+ fire=0
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    ad_factor=1
+
+damage {
+ physical=8,11
+}
+  }
+
+web {
+  reload=3
+    class=spell
+    spell=special_spider_web
+    warning=sw_near
+    picture=BA1_Web_
+    picture_small=BA1_Web_small.png
+    hinthead=nc_refresh_nc_wolfrider_web_head
+    hint=nc_refresh_nc_wolfrider_web_hint
+  }
+
+run {
+  reload=2
+    class=scripted
+    hinthead=nc_refresh_nc_wolfrider_run_head
+    hint=nc_refresh_nc_wolfrider_run_hint
+    endmove=0
+    script_attack=special_run
+    script_calccells=
+    picture_small=BA1_Run_small.png
+    picture=BA1_Run_
+    custom_params {
+      ap=2
+    }
+  }
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+
+animations {
+  stop=nc_wolfrider_stop.bsa/fr:35:70
+  start=nc_wolfrider_start.bsa/fr:35:70
+  idle=nc_wolfrider_idle.bsa/fr:30:30
+  attack=nc_wolfrider_attack.bsa/fr:30:30
+  death=nc_wolfrider_death.bsa/fr:30:30
+  move=nc_wolfrider_move.bsa/fr:35:70
+  move_uni=nc_wolfrider_move_uni.bsa/fr:35:70
+  clock=nc_wolfrider_clock.bsa/fr:40:80
+  contra=nc_wolfrider_contra.bsa/fr:40:80
+  clock2=nc_wolfrider_clock2.bsa/fr:40:80
+  contra2=nc_wolfrider_contra2.bsa/fr:40:80
+  lturn=nc_wolfrider_lturn.bsa/fr:35:70
+  rturn=nc_wolfrider_rturn.bsa/fr:35:70
+  slew=nc_wolfrider_slew.bsa/fr:30:30
+  idlemain=nc_wolfrider_idle.bsa/fr:30:30
+  rare=nc_wolfrider_idle.bsa/fr:30:30
+  damage=nc_wolfrider_idle.bsa/fr:30:30
+  respawn=nc_wolfrider_idle.bsa/fr:30:30
+  cursor=nc_wolfrider_idle.bsa/fr:30:30
+  teleout=nc_wolfrider_idle.bsa/fr:30:30
+  telein=nc_wolfrider_idle.bsa/fr:30:30
+  happy=nc_wolfrider_idle.bsa/fr:30:30
+  victory=nc_wolfrider_idle.bsa/fr:30:30
+  cast=nc_wolfrider_spell.bsa/fr:30:30
+  perk_cast=nc_wolfrider_spell.bsa/fr:30:30
+  spare=nc_wolfrider_spell.bsa/fr:30:30
+  move2=nc_wolfrider_spell.bsa/fr:30:30
+  start2=nc_wolfrider_spell.bsa/fr:30:30
+  lturn2=nc_wolfrider_spell.bsa/fr:30:30
+  rturn2=nc_wolfrider_spell.bsa/fr:30:30
+  victorymain=nc_wolfrider_spell.bsa/fr:30:30
+
+  @attack {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @cast {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @perk_cast {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @spare {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @move2 {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @start2 {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @lturn2 {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @rturn2 {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @rush {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @victorymain {
+    19.0?x=
+    0.0=cam
+
+ 19.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 19.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 19.0?y=
+}
+
+  cure=nc_wolfrider_spell.bsa/fr:30:30
+  special=nc_wolfrider_spell.bsa/fr:30:30
+  castmagic=nc_wolfrider_spell.bsa/fr:30:30
+  transform=nc_wolfrider_spell.bsa/fr:30:30
+  mark=nc_wolfrider_spell.bsa/fr:30:30
+  power=nc_wolfrider_spell.bsa/fr:30:30
+  @respawn {
+    19.0?x=
+    19.0?y=
+  }
+  @cursor {
+    19.0?x=
+    19.0?y=
+  }
+  @teleout {
+    19.0?x=
+    19.0?y=
+  }
+  @telein {
+    19.0?x=
+    19.0?y=
+  }
+  @cure {
+    19.0?x=
+    19.0?y=
+  }
+  @special {
+    19.0?x=
+    19.0?y=
+  }
+  @castmagic {
+    19.0?x=
+    19.0?y=
+  }
+  @transform {
+    19.0?x=
+    19.0?y=
+  }
+  @mark {
+    19.0?x=
+    19.0?y=
+  }
+  @power {
+    19.0?x=
+    19.0?y=
+  }
+
+ throw_attack=nc_wolfrider_spell.bsa/fr:30:30
+ @throw_attack {
+  1.0?x=
+  1.0?y=
+ }
+
+ longattack=nc_wolfrider_spell.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_wolfrider_spell.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_wolfrider_spell.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  scale=1
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  1 {
+    sound {
+      animation=rare
+      frame=0.01
+      file=horseman_rare
+      fadetime=60
+    }
+    sound {
+      animation=attack
+      frame=0.01
+      file=horseman_attack
+      fadetime=60
+    }
+    sound {
+      animation=move
+      frame=0.01
+      file=horseman_move
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01
+      file=horseman_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01
+      file=horseman_stop
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01
+      file=horseman_clocont
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01
+      file=horseman_clocont
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01
+      file=horseman_clocont
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01
+      file=horseman_clocont
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01
+      file=horseman_turn
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01
+      file=horseman_turn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01
+      file=horseman_damage
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01
+      file=horseman_death
+      fadetime=60
+    }
+    sound {
+      animation=cast
+      frame=0.01
+      file=horseman_cast
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01
+      file=horseman_slew
+      fadetime=60
+    }
+    sound {
+      animation=rush
+      frame=0.01
+      file=horseman_rush
+      fadetime=60
+    }
+    sound {
+      animation=victorymain
+      frame=0.01
+      file=horseman_victory
+      fadetime=60
+    }
+    sound {
+      animation=start2
+      frame=0.01
+      file=horseman_start2
+      fadetime=60
+    }
+    sound {
+      animation=move2
+      frame=0.01
+      file=horseman_move2
+      fadetime=2.22198486
+    }
+  }
+  0 {
+    slot=5
+    particle {
+      trans=-0.5/-0.61737061/0/-3.1415925/-0.00000009/-3.1415925/1
+      animation=move2
+      file=move_star_trail.ptb
+    }
+    particle {
+      trans=0.5/-0.61737061/0/-3.1415925/-0.00000009/-3.1415925/1
+      animation=move2
+      file=move_star_trail.ptb
+    }
+    particle {
+      trans=-0.5/-0.61737061/0/-3.1415925/-0.00000009/-3.1415925/1
+      animation=start2
+      file=move_star_trail.ptb
+    }
+    particle {
+      trans=0.5/-0.61737061/0/-3.1415925/-0.00000009/-3.1415925/1
+      animation=start2
+      file=move_star_trail.ptb
+    }
+    particle {
+      trans=-0.5/-0.61737061/0/-3.1415925/-0.00000009/-3.1415925/1
+      animation=rush
+      file=move_star_trail.ptb
+    }
+    particle {
+      trans=0.5/-0.61737061/0/-3.1415925/-0.00000009/-3.1415925/1
+      animation=rush
+      file=move_star_trail.ptb
+    }
+    particle {
+      trans=0/0/-0.61737061/0/-0/0/0.80000001
+      animation=rush
+      file=move_horseman_tail.ptb
+    }
+  }
+  1 {
+    particle {
+      animation=start2
+      file=move_horseman_emi.ptb
+      meshemission=true
+    }
+    particle {
+      animation=move2
+      file=move_horseman_emi.ptb
+      meshemission=true
+    }
+    particle {
+      animation=rush
+      file=move_horseman_emi.ptb
+      meshemission=true
+    }
+    particle {
+      trans=0/0.86425781/-1.35803223/0/-0/0/1
+      animation=rush
+      frame=4/12
+      file=attack_horseman_flash.ptb
+    }
+  }
+}
+
+prefetch {
+  nc_wolfrider_attack.bsa=file
+  nc_wolfrider_clock.bsa=file
+  nc_wolfrider_clock2.bsa=file
+  nc_wolfrider_contra.bsa=file
+  nc_wolfrider_contra2.bsa=file
+  nc_wolfrider_death.bsa=file
+  nc_wolfrider_idle.bsa=file
+  nc_wolfrider_lturn.bsa=file
+  nc_wolfrider_move.bsa=file
+  nc_wolfrider_move_uni.bsa=file
+  nc_wolfrider_rturn.bsa=file
+  nc_wolfrider_slew.bsa=file
+  nc_wolfrider_spell.bsa=file
+  nc_wolfrider_start.bsa=file
+  nc_wolfrider_stop.bsa=file
+}

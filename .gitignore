@@ -1,0 +1,62 @@
+# Installed game files stay on disk; only the working campaign is versioned.
+/Kings Bounty Crossworlds/*
+!/Kings Bounty Crossworlds/sessions/
+/Kings Bounty Crossworlds/sessions/*
+!/Kings Bounty Crossworlds/sessions/king_mod/
+
+# Local build products, backups, logs and transport state.
+*Workspace/
+/Workspace/bridge-lab/overlay-stage/
+/Workspace/bridge-lab/tests-output/
+/Workspace/bridge-lab/backups/
+/Workspace/bridge-lab/*deployment*.json
+/Workspace/bridge-lab/overlay-review.json
+/Workspace/bridge-lab/mailbox-runtime.json
+/Workspace/bridge-lab/runtime-result.json
+/Workspace/bridge-lab/probe-output.txt
+/Workspace/bridge-lab/probe-v1-*.txt
+/Workspace/logs/
+/Workspace/relocation/
+/Workspace/codex_write_access_test.txt
+/codex_write_access_test.txt
+*.log
+*.obj
+*.pdb
+*.tmp
+
+# Local catalog research and test fixtures
+/Workspace/catalog-tool/research/
+/Workspace/catalog-tool/output-tests/
+
+
+/Workspace/skill-tree/output-tests/
+
+
+# Kings Mod local state (repository root is the game directory)
+/$save/
+/save/
+/saves/
+/bridge-mailbox/
+/logs/
+/screenshots/
+/crashes/
+/KingsMod/Backups/
+/KingsMod/Logs/
+/KingsMod/Runtime/
+/KingsMod/installed.json
+/data/game.ini
+/kb-settings.ini
+/KingsModLauncher.exe
+/editor/
+/editor.exe
+/manual/
+/Soundtrack/
+/Template mod/
+/*.pdf
+/King's Bounty - Workshop Uploader GUI.exe
+*.lnk
+*.dmp
+*.sav
+*.bak
+*.lock
+*_DoNotShip/

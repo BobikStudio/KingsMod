@@ -1,0 +1,411 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_heromountainking.bma
+  cullcat=0
+}
+
+arena_params {
+  features_label=nc_refresh_nc_heromountainking_features
+  features_hints=nc_refresh_nc_heromountainking_feature_0_head/nc_refresh_nc_heromountainking_feature_0_hint,nc_refresh_nc_heromountainking_feature_1_head/nc_refresh_nc_heromountainking_feature_1_hint
+  race=dwarf
+  cost=9000
+  level=5
+  leadership=2200
+  attack=62
+  defense=65
+  defenseup=8
+  initiative=4
+  speed=2
+  hitpoint=1000
+  movetype=0
+  krit=12
+  hitback=1
+  hitbackprotect=0
+  //posthitmaster=features_dragon_slayer
+  attacks=moveattack,run,stone_skin
+  features=humanoid,armor
+
+resistances {
+ physical=30
+ poison=0
+ magic=0
+ fire=0
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    ad_factor=1
+
+damage {
+ physical=70,90
+}
+  }
+
+run {
+  moves=1
+    class=scripted
+    hinthead=nc_refresh_nc_heromountainking_run_head
+    hint=nc_refresh_nc_heromountainking_run_hint
+    endmove=0
+    script_attack=special_run
+    script_calccells=
+    picture_small=BA1_Run_small.png
+    picture=BA1_Run_
+    custom_params {
+      ap=2
+    }
+  }
+
+stone_skin {
+  hint=nc_refresh_nc_heromountainking_stone_skin_hint
+  hinthead=nc_refresh_nc_heromountainking_stone_skin_head
+  endmove=0
+  moves=1
+ class=scripted
+ attack_cursor=magicstick
+ no_hint=1
+ ad_factor=0
+ script_attack=nc_roster_stone_skin
+ script_calccells=
+ picture=BA1_NC_StoneSkin_
+ picture_small=BA1_NC_StoneSkin_small.png
+}
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+
+animations {
+  idle=nc_heromountainking_idle.bsa/fr:30:30
+  attack=nc_heromountainking_attack.bsa/fr:30:30
+  death=nc_heromountainking_death.bsa/fr:30:30
+  move=nc_heromountainking_move.bsa/fr:35:70
+  move_uni=nc_heromountainking_move_uni.bsa/fr:35:70
+  start=nc_heromountainking_start.bsa/fr:35:70
+  stop=nc_heromountainking_stop.bsa/fr:35:70
+  clock=nc_heromountainking_clock.bsa/fr:40:80
+  contra=nc_heromountainking_contra.bsa/fr:40:80
+  clock2=nc_heromountainking_clock2.bsa/fr:40:80
+  contra2=nc_heromountainking_contra2.bsa/fr:40:80
+  lturn=nc_heromountainking_lturn.bsa/fr:35:70
+  rturn=nc_heromountainking_rturn.bsa/fr:35:70
+  slew=nc_heromountainking_slew.bsa/fr:30:30
+  idlemain=nc_heromountainking_idle.bsa/fr:30:30
+  rare=nc_heromountainking_idle.bsa/fr:30:30
+  damage=nc_heromountainking_idle.bsa/fr:30:30
+  respawn=nc_heromountainking_idle.bsa/fr:30:30
+  cursor=nc_heromountainking_idle.bsa/fr:30:30
+  teleout=nc_heromountainking_idle.bsa/fr:30:30
+  telein=nc_heromountainking_idle.bsa/fr:30:30
+  happy=nc_heromountainking_idle.bsa/fr:30:30
+  victory=nc_heromountainking_idle.bsa/fr:30:30
+  cast=nc_heromountainking_spell.bsa/fr:30:30
+  perk_cast=nc_heromountainking_spell.bsa/fr:30:30
+  rush=nc_heromountainking_spell.bsa/fr:30:30
+  power=nc_heromountainking_spell.bsa/fr:30:30
+  special=nc_heromountainking_spell.bsa/fr:30:30
+  render=nc_heromountainking_spell.bsa/fr:30:30
+
+  @attack {
+    16.0?x=
+    0.0=cam
+
+ 16.0?y=
+}
+
+  @cast {
+    16.0?x=
+    0.0=cam
+
+ 16.0?y=
+}
+
+  @perk_cast {
+    16.0?x=
+    0.0=cam
+
+ 16.0?y=
+}
+
+  @rush {
+    16.0?x=
+    0.0=cam
+
+ 16.0?y=
+}
+
+  @power {
+    16.0?x=
+    0.0=cam
+
+ 16.0?y=
+}
+
+  @special {
+    16.0?x=
+    0.0=cam
+
+ 16.0?y=
+}
+
+  @render {
+    16.0?x=
+    0.0=cam
+
+ 16.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 16.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 16.0?y=
+}
+
+  cure=nc_heromountainking_spell.bsa/fr:30:30
+  castmagic=nc_heromountainking_spell.bsa/fr:30:30
+  transform=nc_heromountainking_spell.bsa/fr:30:30
+  mark=nc_heromountainking_spell.bsa/fr:30:30
+  @respawn {
+    16.0?x=
+    16.0?y=
+  }
+  @cursor {
+    16.0?x=
+    16.0?y=
+  }
+  @teleout {
+    16.0?x=
+    16.0?y=
+  }
+  @telein {
+    16.0?x=
+    16.0?y=
+  }
+  @cure {
+    16.0?x=
+    16.0?y=
+  }
+  @castmagic {
+    16.0?x=
+    16.0?y=
+  }
+  @transform {
+    16.0?x=
+    16.0?y=
+  }
+  @mark {
+    16.0?x=
+    16.0?y=
+  }
+
+ throw_attack=nc_heromountainking_spell.bsa/fr:30:30
+ @throw_attack {
+  1.0?x=
+  1.0?y=
+ }
+
+ longattack=nc_heromountainking_spell.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_heromountainking_spell.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_heromountainking_spell.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  scale=1
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  1 {
+    particle {
+      trans=0.5/1.35803223/0.3704834/-0.27151436/0/-0.19395284/1
+      animation=power
+      frame=25/74
+      restart=true
+      file=attack_knight_whoosh.ptb
+    }
+  }
+  0 {
+    slot=5
+    particle {
+      trans=0/0.5/0/0.58176231/0.00000001/1.57000005/0.60000002
+      animation=power
+      frame=8/35
+      file=attack_knight_sword.ptb
+    }
+    particle {
+      trans=0/0.69999999/0/-0.27151459/0/1.57000005/0.60000068
+      animation=power
+      frame=8/34
+      file=attack_knight_sword.ptb
+    }
+    particle {
+      trans=0/0.2/0/0.08726647/-0.08726647/1.57079661/1
+      animation=special
+      frame=11/33
+      file=attack_knight_blade.ptb
+    }
+  }
+  1 {
+    sound {
+      animation=attack
+      frame=0.01
+      file=knight_attack
+      fadetime=60
+    }
+    sound {
+      animation=move
+      frame=0.1
+      file=knight_move
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01
+      file=knight_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01
+      file=knight_stop
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01
+      file=knight_clock
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01
+      file=knight_clock
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01
+      file=knight_clock
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01
+      file=knight_clock
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01
+      file=knight_turn
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01
+      file=knight_turn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01
+      file=knight_damage
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01
+      file=knight_death
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01
+      file=knight_slew
+      fadetime=60
+    }
+    sound {
+      animation=rush
+      frame=0.01
+      file=knight_rush
+      fadetime=60
+    }
+    sound {
+      animation=respawn
+      frame=0.01
+      file=knight_respawn
+      fadetime=60
+    }
+    sound {
+      animation=power
+      frame=0.01
+      file=knight_power
+      fadetime=60
+    }
+    sound {
+      animation=happy
+      frame=0.01
+      file=knight_victory
+      fadetime=60
+    }
+    sound {
+      animation=special
+      frame=0.01
+      file=knight_special
+      fadetime=60
+    }
+  }
+}
+
+prefetch {
+  nc_heromountainking_attack.bsa=file
+  nc_heromountainking_clock.bsa=file
+  nc_heromountainking_clock2.bsa=file
+  nc_heromountainking_contra.bsa=file
+  nc_heromountainking_contra2.bsa=file
+  nc_heromountainking_death.bsa=file
+  nc_heromountainking_idle.bsa=file
+  nc_heromountainking_lturn.bsa=file
+  nc_heromountainking_move.bsa=file
+  nc_heromountainking_move_uni.bsa=file
+  nc_heromountainking_rturn.bsa=file
+  nc_heromountainking_slew.bsa=file
+  nc_heromountainking_spell.bsa=file
+  nc_heromountainking_start.bsa=file
+  nc_heromountainking_stop.bsa=file
+}

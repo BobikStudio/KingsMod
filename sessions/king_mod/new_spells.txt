@@ -1,0 +1,117 @@
+//Инфернальный дракон
+spell_inferno_dragon {
+  category=s
+  profit=3
+  price=10000
+  image=Book_Spell_infernal_gragon.png
+  button_image=Book_Scroll_infernal_gragon.png
+  label=SN_phoenix
+  hint_config=object_spell
+  school=3
+  hint=spell_inferno_dragon_hint
+  hint_header=spell_inferno_dragon_header
+  
+  attack=scripted
+  
+  scripted {
+    //no_hint=1
+    always_hint=1
+    hint_gen_script=gen_dc_cell_hint
+    script_highlight=gen_dc_cell_highlight
+    script_filter=gen_dc_cell_filter
+    ad_factor=0 // use attack/defense
+    script_attack=spell_inferno_dragon_call
+    script_calccells=calccells_all_empty
+    //calccells_all_empty
+    attack_cursor=magicstick
+  }
+  params {
+    unit_name=infernodragon_young,infernodragon,infernodragon_old
+    typedmg=fire
+    damage=60-110
+    lvl_dmg=60
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    //1=30,20
+    //2=45,30
+    //3=60,40
+    1=25,15
+    2=35,20
+    3=45,25
+  }
+}
+
+// спелл на установление тотема, дающего оркам адреналин каждый ход.
+// 1урв - рдиус действия - 7, 2 урв - радис действия - 2 клетки, 3 уровень - радиус действия 3 клетки.
+spell_totem_adrenalin {
+  category=s
+  profit=1
+  price=400
+  image=Book_Spell_totem_adrenaline.png
+  button_image=Book_Scroll_totem_adrenaline.png
+  label=SN_dispell
+  attack=scripted
+  hint_config=object_spell
+  school=3
+  hint_config=object_spell
+  hint=spell_totem_adrenalin_hint
+  hint_header=spell_totem_adrenalin_header
+  icon=book_spell_dispell.png
+  
+  scripted {
+    no_hint=1
+    script_attack=spell_totem_adrenaline_setup
+    script_calccells=calccells_all_corpse
+    attack_cursor=magicstick
+  }
+  params {
+    unit_name=totem_adrenaline_1,totem_adrenaline_2,totem_adrenaline_3
+    health=100,300,500
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=10,5
+    2=20,10
+    3=30,15
+  }
+}
+
+// баланс адреналина для орков 
+// 1урв - делим поровну между своими орками, вероятность 33% дать скорость или инту для не орков. 2урв - делим поровну между своими орками +5, вероятность 66% дать скорость или инту для не орков, 3ий - делим поровну между своими орками +10, вероятность 100% дать скорость или инту для не орков
+spell_balance {
+  category=s
+  profit=1
+  price=400
+  image=Book_Spell_balance_adrenalin.png
+  button_image=Book_Scroll_balance_adrenalin.png
+  label=SN_balance
+  attack=scripted
+  hint_config=object_spell
+  school=2
+  hint_config=object_spell
+  hint=spell_balance_hint
+  hint_header=spell_balance_header
+  icon=book_spell_dispell.png
+  
+  scripted {
+    no_hint=1
+    int=1
+    script_attack=spell_balance_attack
+    script_calccells=
+    attack_cursor=
+    ad_factor=0  // use attack/defense
+    nfeatures=magic_immunitet,pawn,boss
+  }
+  params {
+    bonus=1,3,5 // сколько адреналина выдавать с уровнем помимо разделения
+    chance=33,66,100 // вероятность каста на скорость или инту для НЕ орков.
+    duration=1,2,2
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=5,5
+    2=10,10
+    3=15,15
+  }
+}

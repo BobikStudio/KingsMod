@@ -1,0 +1,679 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_neutralballista.bma
+  cullcat=0
+  bboxanim=1
+}
+
+arena_params {
+  features_label=nc_refresh_nc_neutralballista_features
+  features_hints=nc_refresh_nc_neutralballista_feature_0_head/nc_refresh_nc_neutralballista_feature_0_hint,nc_refresh_nc_neutralballista_feature_1_head/nc_refresh_nc_neutralballista_feature_1_hint
+
+  race=human
+  cost=300
+  level=3
+  leadership=120
+  attack=21
+  defense=23
+  defenseup=7
+  initiative=2
+  speed=1
+  hitpoint=110
+  realdeath=1
+  features=shot,mech
+  krit=15
+  movetype=0
+  hitback=1
+  hitbackprotect=0
+  attacks=moveattack,shot
+
+resistances {
+ physical=20
+ poison=0
+ magic=-50
+ fire=0
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    group=1,1
+    nonextifenemy=1
+    ad_factor=1
+
+damage {
+ physical=6,9
+}
+    custom_params {
+      burn=0
+      freeze=0
+    }
+  }
+
+shot {
+  friendly_fire=1
+  7in1=0.5
+  class=throw
+    group=1,2
+    showdmg=1
+    base_attack=1
+    distance=5
+    mindist=2
+    penalty=0.5
+    animation=cast/throw/thtarget
+    throw=droideka_arrow
+    framekey=x
+
+damage {
+ physical=6,9
+}
+  }
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+
+animations {
+  idle=nc_neutralballista_idle.bsa/fr:30:30
+  attack=nc_neutralballista_attack.bsa/fr:30:30
+  death=nc_neutralballista_death.bsa/fr:30:30
+  move=nc_neutralballista_move.bsa/fr:35:70
+  move_uni=nc_neutralballista_move_uni.bsa/fr:35:70
+  start=nc_neutralballista_start.bsa/fr:35:70
+  stop=nc_neutralballista_stop.bsa/fr:35:70
+  clock=nc_neutralballista_clock.bsa/fr:40:80
+  contra=nc_neutralballista_contra.bsa/fr:40:80
+  clock2=nc_neutralballista_clock2.bsa/fr:40:80
+  contra2=nc_neutralballista_contra2.bsa/fr:40:80
+  lturn=nc_neutralballista_lturn.bsa/fr:35:70
+  rturn=nc_neutralballista_rturn.bsa/fr:35:70
+  slew=nc_neutralballista_slew.bsa/fr:30:30
+  idlemain=nc_neutralballista_idle.bsa/fr:30:30
+  rare=nc_neutralballista_idle.bsa/fr:30:30
+  damage=nc_neutralballista_idle.bsa/fr:30:30
+  respawn=nc_neutralballista_idle.bsa/fr:30:30
+  cursor=nc_neutralballista_idle.bsa/fr:30:30
+  teleout=nc_neutralballista_idle.bsa/fr:30:30
+  telein=nc_neutralballista_idle.bsa/fr:30:30
+  happy=nc_neutralballista_idle.bsa/fr:30:30
+  victory=nc_neutralballista_idle.bsa/fr:30:30
+  cast=nc_neutralballista_attack.bsa/fr:30:30
+  takeoff=nc_neutralballista_attack.bsa/fr:30:30
+  flight=nc_neutralballista_attack.bsa/fr:30:30
+  descent=nc_neutralballista_attack.bsa/fr:30:30
+  ldivert=nc_neutralballista_attack.bsa/fr:30:30
+  rdivert=nc_neutralballista_attack.bsa/fr:30:30
+  special=nc_neutralballista_attack.bsa/fr:30:30
+  appear=nc_neutralballista_attack.bsa/fr:30:30
+
+  @attack {
+    33.0?x=
+    0.0=cam
+
+ 33.0?y=
+}
+
+  @cast {
+    33.0?x=
+    0.0=cam
+
+ 33.0?y=
+}
+
+  @takeoff {
+    33.0?x=
+    0.0=cam
+
+ 33.0?y=
+}
+
+  @flight {
+    33.0?x=
+    0.0=cam
+
+ 33.0?y=
+}
+
+  @descent {
+    33.0?x=
+    0.0=cam
+
+ 33.0?y=
+}
+
+  @ldivert {
+    33.0?x=
+    0.0=cam
+
+ 33.0?y=
+}
+
+  @rdivert {
+    33.0?x=
+    0.0=cam
+
+ 33.0?y=
+}
+
+  @special {
+    33.0?x=
+    0.0=cam
+
+ 33.0?y=
+}
+
+  @appear {
+    33.0?x=
+    0.0=cam
+
+ 33.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 30.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 33.0?y=
+}
+
+  cure=nc_neutralballista_attack.bsa/fr:30:30
+  castmagic=nc_neutralballista_attack.bsa/fr:30:30
+  transform=nc_neutralballista_attack.bsa/fr:30:30
+  mark=nc_neutralballista_attack.bsa/fr:30:30
+  power=nc_neutralballista_attack.bsa/fr:30:30
+  rush=nc_neutralballista_attack.bsa/fr:30:30
+  @respawn {
+    30.0?x=
+    30.0?y=
+  }
+  @cursor {
+    30.0?x=
+    30.0?y=
+  }
+  @teleout {
+    30.0?x=
+    30.0?y=
+  }
+  @telein {
+    30.0?x=
+    30.0?y=
+  }
+  @cure {
+    33.0?x=
+    33.0?y=
+  }
+  @castmagic {
+    33.0?x=
+    33.0?y=
+  }
+  @transform {
+    33.0?x=
+    33.0?y=
+  }
+  @mark {
+    33.0?x=
+    33.0?y=
+  }
+  @power {
+    33.0?x=
+    33.0?y=
+  }
+  @rush {
+    33.0?x=
+    33.0?y=
+  }
+
+ throw_attack=nc_neutralballista_attack.bsa/fr:30:30
+ @throw_attack {
+  1.0?x=
+  1.0?y=
+ }
+
+ longattack=nc_neutralballista_attack.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_neutralballista_attack.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_neutralballista_attack.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  angle=30,90,150,210,270,330
+  scale=1
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  0 {
+    particle {
+      trans=0/0/-0.61737061/0/-0/0/2
+      animation=attack
+      frame=5/33
+      file=energo_mana.ptb
+    }
+    particle {
+      trans=0/0/-0.5/0/-0/0/0.40000001
+      animation=attack
+      frame=0/30
+      file=magic_shield_accum.ptb
+    }
+    particle {
+      trans=0/0/-0.86425781/0/-0/0/0.5
+      animation=attack
+      frame=28/31
+      file=therock_lightwave.ptb
+    }
+    particle {
+      trans=0/0/-1.11114502/0/-0/0/0.60000002
+      animation=attack
+      frame=29/32
+      file=therock_lightwave.ptb
+    }
+    particle {
+      trans=0/0/-1.29999995/0/-0/0/0.69999999
+      animation=attack
+      frame=30/33
+      file=therock_lightwave.ptb
+    }
+    particle {
+      trans=0/0/-1.5/0/-0/0/0.89999998
+      animation=attack
+      frame=31/34
+      file=therock_lightwave.ptb
+    }
+    particle {
+      trans=0/0/-1.79999995/0/-0/0/1.20000005
+      animation=attack
+      frame=32/35
+      file=therock_lightwave.ptb
+    }
+    particle {
+      trans=0/0.93083876/0/0.60000002
+      animation=damage
+      frame=1/5
+      file=driller_puff.ptb
+    }
+    particle {
+      trans=0/-0.61737061/0/0/-0/0/0.80000001
+      animation=death
+      frame=25/33
+      file=driller_puff.ptb
+    }
+    particle {
+      animation=death
+      frame=2/48
+      file=therock_lightwave.ptb
+    }
+    particle {
+      trans=0/0/-0.61737061/0/1.24108636/0/1
+      animation=special
+      frame=22/47
+      file=droideka_repair.ptb
+    }
+    slot=2
+  }
+  0 {
+    particle {
+      trans=0/-0.05/0/0.87266439/-0/-1.57079613/0.69999969
+      animation=special
+      frame=10/55
+      file=droideka_twirl.ptb
+    }
+    particle {
+      trans=0/-0.05/0/0.87266439/-0/-1.57079613/0.69999969
+      animation=rdivert
+      file=droideka_twirl.ptb
+    }
+    particle {
+      trans=0/-0.05/0/0.87266439/-0/-1.57079613/0.69999969
+      animation=ldivert
+      frame=0/1111
+      file=droideka_twirl.ptb
+    }
+    particle {
+      trans=0/-0.05/0/0.87266439/-0/-1.57079613/0.69999969
+      animation=flight
+      frame=0/1000
+      file=droideka_twirl.ptb
+    }
+    particle {
+      trans=0/-0.05/0/0.87266439/-0/-1.57079613/0.69999969
+      animation=takeoff
+      frame=8/55
+      file=droideka_twirl.ptb
+    }
+    particle {
+      trans=0/-0.05/0/0.87266439/-0/-1.57079613/0.69999969
+      animation=damage
+      frame=15/28
+      file=droideka_twirl.ptb
+    }
+    particle {
+      trans=0/-0.05/0/0.87266439/-0/-1.57079613/0.69999969
+      animation=appear
+      frame=38/80
+      file=droideka_twirl.ptb
+    }
+    slot=5
+  }
+  1 {
+    particle {
+      trans=0/-0/0/0.60000002
+      animation=special
+      frame=25/27
+      file=droideka_repair_stars.ptb
+    }
+    particle {
+      trans=0/0.5/0/0/-0/0/0.69999999
+      animation=special
+      frame=34/37
+      file=droideka_repair_stars.ptb
+    }
+    particle {
+      trans=0/-0.5/0/0/-0/0/0.89999998
+      animation=special
+      frame=45/49
+      file=droideka_repair_stars.ptb
+    }
+    particle {
+      trans=0/0.30000001/0/0/-0/0/1
+      animation=special
+      frame=40/50
+      file=post_total_beams.ptb
+    }
+    particle {
+      trans=0/0.30000001/0/0/-0/0/1
+      animation=special
+      frame=24/55
+      file=post_repair.ptb
+    }
+    particle {
+      trans=0/0.89999998/0/0/-0/0/0.80000001
+      animation=special
+      frame=15/38
+      file=post_repair_plus.ptb
+    }
+    coord=0/1/-1.79999995/0/-0/0/1
+  }
+  1 {
+    particle {
+      animation=death
+      frame=28/45
+      file=droideka_memi.ptb
+      meshemission=true
+    }
+    particle {
+      animation=death
+      frame=33/45
+      file=droideka_yellow_memi.ptb
+      meshemission=true
+    }
+    particle {
+      animation=death
+      frame=33/45
+      file=droideka_death_memi.ptb
+      meshemission=true
+    }
+    particle {
+      animation=death
+      frame=33/45
+      file=droideka_death_memi.ptb
+      meshemission=true
+    }
+    particle {
+      animation=death
+      frame=33/45
+      file=droideka_death_memi.ptb
+      meshemission=true
+    }
+    particle {
+      trans=-0.3704834/2.59246826/-0.60000002/-2.75378299/-1.43503904/-3.1415925/0.33000001
+      animation=appear
+      frame=40/44
+      file=driller_sparks.ptb
+    }
+    particle {
+      trans=0.61737061/2.59246826/-0.60000002/-0.58176088/-1.43503869/0/0.28
+      animation=appear
+      frame=39/42
+      file=driller_sparks.ptb
+    }
+    particle {
+      trans=-0.3704834/3.33343506/-0.60000002/0.50419992/-0.89200956/0.0388287/0.29999998
+      animation=appear
+      frame=40/43
+      file=driller_sparks.ptb
+    }
+    particle {
+      trans=0/2.59246826/-0.60000002/-3.02520204/-1.08596313/-3.1415925/0.28
+      animation=appear
+      frame=39/44
+      file=driller_sparks.ptb
+    }
+    particle {
+      trans=0.3704834/2.59246826/-0.60000002/2.87007809/-1.08596289/-3.1415925/0.27000001
+      animation=appear
+      frame=41/43
+      file=driller_sparks.ptb
+    }
+    particle {
+      trans=0.41999999/3.33343506/-0.60000002/-0.19395281/-1.20235324/0.00000019/0.32999998
+      animation=appear
+      frame=42/46
+      file=driller_sparks.ptb
+    }
+    particle {
+      trans=0.3704834/2.59246826/-0.60000002/2.63739228/-1.3186487/-3.10276389/0.40000004
+      animation=appear
+      frame=37/41
+      file=driller_sparks.ptb
+    }
+    dummy {
+      tag=throw
+      trans=0.0/1.45/-0.75/0/0/0/1
+    }
+    particle {
+      trans=0/0.75/-0.44/0/-1.47386813/0/0.5
+      animation=cast
+      frame=11/13
+      file=droideka_repair_stars.ptb
+    }
+    particle {
+      trans=0/0.75/-0.44/0/-1.31864846/0/0.5
+      animation=cast
+      frame=11/13
+      file=driller_puff.ptb
+    }
+  }
+  1 {
+    sound {
+      animation=appear
+      frame=0.01/2.00999999
+      file=droideka_appear
+      fadetime=60
+    }
+    sound {
+      animation=attack
+      frame=0.01/2.00999999
+      file=droideka_attack
+      fadetime=60
+    }
+    sound {
+      animation=cast
+      frame=0.01/2.00999999
+      file=droideka_cast
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01/2.00999999
+      file=droideka_clock
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01/2.00999999
+      file=droideka_clock2
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01/2.00999999
+      file=droideka_contra2
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01/2.00999999
+      file=droideka_contra2
+      fadetime=60
+    }
+    sound {
+      animation=cursor
+      frame=0.01/2.00999999
+      file=droideka_cursor
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01/2.00999999
+      file=droideka_damage
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01/2.00999999
+      file=droideka_death
+      fadetime=60
+    }
+    sound {
+      animation=descent
+      frame=0.01/2.00999999
+      file=droideka_descent
+      fadetime=60
+    }
+    sound {
+      animation=flight
+      frame=0.01/2.00999999
+      file=droideka_flight
+      fadetime=60
+    }
+    sound {
+      animation=happy
+      frame=0.01/2.00999999
+      file=droideka_happy
+      fadetime=60
+    }
+    sound {
+      animation=ldivert
+      frame=0.01/2.00999999
+      file=droideka_ldivert
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01/2.00999999
+      file=droideka_lturn
+      fadetime=60
+    }
+    sound {
+      animation=move
+      frame=0.01/2.00999999
+      file=droideka_move
+      fadetime=60
+    }
+    sound {
+      animation=rdivert
+      frame=0.01/2.00999999
+      file=droideka_rdivert
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01/2.00999999
+      file=droideka_rturn
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01/2.00999999
+      file=droideka_slew
+      fadetime=60
+    }
+    sound {
+      animation=special
+      frame=0.01/2.00999999
+      file=droideka_special
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01/2.00999999
+      file=droideka_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01/2.00999999
+      file=droideka_stop
+      fadetime=60
+    }
+    sound {
+      animation=takeoff
+      frame=0.01/2.00999999
+      file=droideka_takeoff
+      fadetime=60
+    }
+    sound {
+      animation=victory
+      file=droideka_victory
+      fadetime=60
+    }
+  }
+}
+
+prefetch {
+  nc_neutralballista_attack.bsa=file
+  nc_neutralballista_clock.bsa=file
+  nc_neutralballista_clock2.bsa=file
+  nc_neutralballista_contra.bsa=file
+  nc_neutralballista_contra2.bsa=file
+  nc_neutralballista_death.bsa=file
+  nc_neutralballista_idle.bsa=file
+  nc_neutralballista_lturn.bsa=file
+  nc_neutralballista_move.bsa=file
+  nc_neutralballista_move_uni.bsa=file
+  nc_neutralballista_rturn.bsa=file
+  nc_neutralballista_slew.bsa=file
+  nc_neutralballista_start.bsa=file
+  nc_neutralballista_stop.bsa=file
+}

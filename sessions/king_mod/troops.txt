@@ -1,0 +1,233 @@
+1 {
+  gorguana=770
+  gorguana2=660
+  chosha=1000
+  tirex=80
+}
+1 {
+  tirex=30
+  highterrant=30
+  gobot=10
+  chosha=10
+  brontor=8
+}
+2 {
+  ent=8
+  dryad=50
+  elf=70
+  satyr=140
+  werewolf=45
+}
+
+2 {
+  druid=20
+  werewolf=30
+  unicorn=10
+  ent=5
+  elf2=30
+}
+
+2 {
+  elf2=30
+  unicorn2=10
+  ent2=5
+  sprite=40
+  sprite_lake=40
+}
+
+3 {
+  ingeneer=10
+  dwarf=25
+  cannoner=15
+  alchemist=15
+  giant=3
+}
+3 {
+  miner=30
+  droideka_guard=25
+  miner2=15
+  droideka=15
+  giant=3
+}
+4 {
+  goblin=400
+  shaman_blood=50
+  catapult=300
+  shaman=150
+  ogre=100
+}
+
+4 {
+  shaman=100
+  ogre_chieftain=20
+  orc=300
+  goblin2=400
+  orc2=300
+}
+4 {
+  goblin_shaman=100
+  ogre_chieftain=20
+  orc=300
+  goblin2=400
+  orc_hunter=300
+}
+4 {
+  ogre_chieftain=10
+  shaman_blood=100
+  goblin_shaman=300
+  orc_hunter=250
+  orc2=400
+}
+
+5 {
+  skeleton=30
+  archer=30
+  zombie=30
+  ghost=20
+  vampire=10
+}
+
+5 {
+  blackknight=20
+  necromant=20
+  bonedragon=5
+  pirat_ghost=20
+  spider_undead=100
+}
+
+5 {
+  vampire2=10
+  zombie2=30
+  ghost2=20
+  blackknight=5
+  vampire=10  
+}
+
+6 {
+  demoness=20
+  imp2=30  
+  demon=15
+  cerberus=15
+  archdemon=3
+}
+6 {
+  demoness=30
+  imp2=200  
+  demon2=10
+  cerberus=50
+  archdemon=2 
+}
+7 {
+  dragonfly_fire=30
+  dragonfly_lake=30
+  snake=15
+	snake_green=15
+	snake_royal=10
+}
+
+7 {
+  barbarian=25
+  barbarian2=20
+  thorn=50
+  thorn_warrior=50
+  kingthorn=1
+ }
+7 {
+  pirat=25
+  pirat2=20
+  devilfish=50
+  thorn_warrior=50
+  cyclop=1
+ }
+7 {
+  spider=25
+  spider_undead=20
+  spider_fire=50
+  spider_venom=50
+  kingthorn=1
+ }
+7 {
+  witch_hunter=25
+  spider_undead=20
+  hyena=50
+  spider_venom=50
+  kingthorn=1
+ }
+8 {
+  knight=10
+  horseman=10
+  footman2=30
+  footman=50
+  bowman=10
+  }
+
+8 {
+  paladin=30
+  priest=20
+  priest2=30  
+  runemage=5
+  archmage=20
+  }
+
+9 {
+  troll=5
+  assassin=10
+  demonologist=20
+  griffin_spirit=20
+    }
+
+9 {
+  greendragon=3
+  blackdragon=1
+  reddragon=2
+  beholder2=20
+  cyclop=3
+  }
+ 9 {
+   bear=10
+   bear2=7
+   bear_white=5
+   graywolf=20
+   wolf=1
+   }
+  9 {
+   griffin=10
+   griffin2=7
+   bear_white=5
+   werewolf=20
+   wolf=1
+   }
+
+// KB_AVAILABILITY_TROOPS_BEGIN
+5 {
+  nc_abomination=10
+  nc_detheroc=3
+  nc_heretic=35
+  nc_herolich=10
+}
+1 {
+  nc_ancienthydra=3
+}
+7 {
+  nc_beastmaster=3
+}
+6 {
+  nc_demonessblue=10
+  nc_infernal=3
+  nc_warlock=3
+}
+2 {
+  nc_herobloodelf=10
+  nc_herowarden=10
+}
+3 {
+  nc_heromountainking=3
+  nc_rifleman=35
+}
+8 {
+  nc_neutralballista=20
+}
+4 {
+  nc_wolfrider=20
+}
+// KB_AVAILABILITY_TROOPS_END

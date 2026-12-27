@@ -1,0 +1,1965 @@
+griffin_egg {
+  category=o
+  image=heroitem_egg_griffin.png
+  hint_config=object_item
+  label=itm_griffin_egg_name
+  hint=itm_griffin_egg_hint
+  information_label=itm_griffin_egg_info
+  maphint=itm_griffin_egg_mhint
+  mapinfo=itm_griffin_egg_minfo
+  atoms {
+    1 {
+      atom=unit_griffin_03
+      lu=template_item_ft
+      label=itm_griffin_egg_taken
+    }
+  }
+  price=350
+  maxcount=0
+  level=1
+  race=neutral
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=griffin
+    troopcount=1
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000080020000000100000001000000020000000E000080455845435554455F53435249505402000000030000000300000005000080666E616D65120000006F626A7573655F737061776E5F74726F6F700300008070617200000000020000000B00008052454D4F56455F4954454D03000000030000000500000003000000030000805441470B0000006772696666696E5F65676703000080434E5400000000030000804F574E05000000246865726F
+  }
+}
+
+snake_egg {
+  category=o
+  image=heroitem_egg_snake.png
+  hint_config=object_item
+  label=itm_snake_egg_name
+  hint=itm_snake_egg_hint
+  information_label=itm_snake_egg_info
+  maphint=itm_snake_egg_mhint
+  mapinfo=itm_snake_egg_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_snake_egg_taken
+    }
+  }
+  price=180
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=snake
+    troopcount=2-3
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D030000000300000005000000030000000300000054414709000000736E616B655F65676703000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+bonedragon_egg {
+  category=o
+  image=heroitem_egg_dragon_bone.png
+  hint_config=object_item
+  label=itm_bonedragon_egg_name
+  hint=itm_bonedragon_egg_hint
+  information_label=itm_bonedragon_egg_info
+  maphint=itm_bonedragon_egg_mhint
+  mapinfo=itm_bonedragon_egg_minfo
+  atoms {
+    1 {
+      atom=bonedragon_egg01
+      lu=template_item_ft
+      label=itm_bonedragon_egg_taken
+    }
+  }
+  price=5700
+  maxcount=0
+  level=4
+  race=undead
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=bonedragon
+    troopcount=1
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470E000000626F6E65647261676F6E5F65676703000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+spider_egg {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_spider_egg_name
+  hint=itm_spider_egg_hint
+  information_label=itm_spider_egg_info
+  maphint=itm_spider_egg_mhint
+  mapinfo=itm_spider_egg_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_spider_egg_taken
+    }
+  }
+  price=85
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=spider
+    troopcount=2-3
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000007370696465725F65676703000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+dragon_egg {
+  category=o
+  image=heroitem_egg_dragon_green.png
+  hint_config=object_item
+  label=itm_dragon_egg_name
+  hint=itm_dragon_egg_hint
+  information_label=itm_dragon_egg_info
+  maphint=itm_dragon_egg_mhint
+  mapinfo=itm_dragon_egg_minfo
+  atoms {
+    1 {
+      atom=dragon_egg01
+      lu=template_item_ft
+      label=itm_dragon_egg_taken
+    }
+  }
+  price=14000
+  maxcount=0
+  level=4
+  race=neutral
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=greendragon
+    troopcount=1
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A000000647261676F6E5F65676703000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+tirex_egg {
+  category=o
+  image=heroitem_egg_sapphir.png
+  hint_config=object_item
+  label=itm_tirex_egg_name
+  hint=itm_tirex_egg_hint
+  information_label=itm_tirex_egg_info
+  maphint=itm_tirex_egg_mhint
+  mapinfo=itm_tirex_egg_minfo
+  atoms {
+    1 {
+      atom=sapphire_egg
+      lu=template_item_ft
+      label=itm_tirex_egg_taken
+    }
+  }
+  price=12000
+  maxcount=0
+  level=4
+  race=lizard
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=tirex
+    troopcount=1
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470900000074697265785F65676703000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+dragon_chicken_egg {
+  category=o
+  image=heroitem_egg_dragon_green.png
+  hint_config=object_item
+  label=itm_dragon_chicken_egg_name
+  hint=itm_dragon_chicken_egg_hint
+  information_label=itm_dragon_chicken_egg_info
+  maphint=itm_dragon_chicken_egg_mhint
+  mapinfo=itm_dragon_chicken_egg_minfo
+  atoms {
+    1 {
+      atom=
+      lu=
+      label=itm_dragon_chicken_egg_taken
+    }
+  }
+  price=2000
+  maxcount=0
+  level=1
+  race=neutral
+  use {}
+  propbits=usable,rare,container
+  params {
+    troop=greendragon
+    troopcount=1
+    random=100
+  }
+  actions {
+    tick=60000000000000000000000
+    onuse=200000000000000010000000100000002000000070000004D425F53484F57050000000200000005000000030000000400000004000000050000006C6162656C1200000067006C006F0062007300740072005F0031003600370039003600350035003900340039000300000066727A03000000030000006C756E050000002473656C66030000006E7965E8030000030000006E6E6FFFFFFFFF
+    custom0=20000000000000003000000010000000100000001000000020000000B00000052454D4F56455F4954454D030000000300000005000000030000000300000054414712000000647261676F6E5F636869636B656E5F65676703000000434E5401000000030000004F574E05000000246865726F020000000C000000464C5553485F454D4252594F020000000500000005000000020000006175502C561A02000000696E0100000002000000070000004D425F53484F57050000000200000005000000030000000400000004000000050000006C6162656C1100000067006C006F0062007300740072005F003300350033003100390035003600380036000300000066727A01000000030000006C756E050000002473656C66030000006E7965FFFFFFFF030000006E6E6FFFFFFFFF
+    @=0
+  }
+}
+red_dragon_egg {
+  category=o
+  image=heroitem_egg_red_dragon.png
+  hint_config=object_item
+  label=itm_red_dragon_egg_name
+  hint=itm_red_dragon_egg_hint
+  information_label=itm_red_dragon_egg_info
+  maphint=itm_red_dragon_egg_mhint
+  mapinfo=itm_red_dragon_egg_minfo
+  atoms {
+    1 {
+      atom=red_dragon_egg01
+      lu=template_item_ft
+      label=itm_red_dragon_egg_taken
+    }
+  }
+  price=16000
+  maxcount=0
+  level=4
+  race=neutral
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=reddragon
+    troopcount=1
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000080020000000100000001000000020000000E000080455845435554455F53435249505402000000030000000300000005000080666E616D65120000006F626A7573655F737061776E5F74726F6F700300008070617200000000020000000B00008052454D4F56455F4954454D03000000030000000500000003000000030000805441470E0000007265645F647261676F6E5F65676703000080434E5400000000030000804F574E05000000246865726F
+  }
+}
+red_chicken_egg {
+  category=o
+  image=heroitem_egg_red_dragon.png
+  hint_config=object_item
+  label=itm_red_chicken_egg_name
+  hint=itm_red_chicken_egg_hint
+  information_label=itm_red_chicken_egg_info
+  maphint=itm_red_chicken_egg_mhint
+  mapinfo=itm_red_chicken_egg_minfo
+  atoms {
+    1 {
+      atom=
+      lu=
+      label=itm_red_chicken_egg_taken
+    }
+  }
+  price=2000
+  maxcount=0
+  level=1
+  race=neutral
+  use {}
+  propbits=usable,rare,container
+  params {
+    troop=reddragon
+    troopcount=1
+    random=100
+  }
+  actions {
+    tick=60000000000000000000000
+    onuse=200000000000000010000000100000002000000070000004D425F53484F57050000000200000005000000030000000400000004000000050000006C6162656C1200000067006C006F0062007300740072005F0031003600370039003600350035003900340039000300000066727A03000000030000006C756E050000002473656C66030000006E7965E8030000030000006E6E6FFFFFFFFF
+    custom0=20000000000000003000000010000000100000001000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470F0000007265645F636869636B656E5F65676703000000434E5401000000030000004F574E05000000246865726F020000000C000000464C5553485F454D4252594F020000000500000005000000020000006175502C561A02000000696E0100000002000000070000004D425F53484F57050000000200000005000000030000000400000004000000050000006C6162656C1100000067006C006F0062007300740072005F003300350033003100390035003600380036000300000066727A01000000030000006C756E050000002473656C66030000006E7965FFFFFFFF030000006E6E6FFFFFFFFF
+    @=0
+  }
+}
+black_dragon_egg {
+  category=o
+  image=heroitem_egg_black_dragon.png
+  hint_config=object_item
+  label=itm_black_dragon_egg_name
+  hint=itm_black_dragon_egg_hint
+  information_label=itm_black_dragon_egg_info
+  maphint=itm_black_dragon_egg_mhint
+  mapinfo=itm_black_dragon_egg_minfo
+  atoms {
+    1 {
+      atom=blackdragon_egg01
+      lu=template_item_ft
+      label=itm_black_dragon_egg_taken
+    }
+  }
+  price=20000
+  maxcount=0
+  level=5
+  race=neutral
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=blackdragon
+    troopcount=1
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000080020000000100000001000000020000000E000080455845435554455F53435249505402000000030000000300000005000080666E616D65120000006F626A7573655F737061776E5F74726F6F700300008070617200000000020000000B00008052454D4F56455F4954454D030000000300000005000000030000000300008054414710000000626C61636B5F647261676F6E5F65676703000080434E5400000000030000804F574E05000000246865726F
+  }
+}
+black_chicken_egg {
+  category=o
+  image=heroitem_egg_black_dragon.png
+  hint_config=object_item
+  label=itm_black_chicken_egg_name
+  hint=itm_black_chicken_egg_hint
+  information_label=itm_black_chicken_egg_info
+  maphint=itm_black_chicken_egg_mhint
+  mapinfo=itm_black_chicken_egg_minfo
+  atoms {
+    1 {
+      atom=
+      lu=
+      label=itm_black_chicken_egg_taken
+    }
+  }
+  price=2000
+  maxcount=0
+  level=1
+  race=neutral
+  use {}
+  propbits=usable,rare,container
+  params {
+    troop=blackdragon
+    troopcount=1
+    random=100
+  }
+  actions {
+    tick=60000000000000000000000
+    onuse=200000000000000010000000100000002000000070000004D425F53484F57050000000200000005000000030000000400000004000000050000006C6162656C1200000067006C006F0062007300740072005F0031003600370039003600350035003900340039000300000066727A03000000030000006C756E050000002473656C66030000006E7965E8030000030000006E6E6FFFFFFFFF
+    custom0=20000000000000003000000010000000100000001000000020000000B00000052454D4F56455F4954454D030000000300000005000000030000000300000054414711000000626C61636B5F636869636B656E5F65676703000000434E5401000000030000004F574E05000000246865726F020000000C000000464C5553485F454D4252594F020000000500000005000000020000006175502C561A02000000696E0100000002000000070000004D425F53484F57050000000200000005000000030000000400000004000000050000006C6162656C1100000067006C006F0062007300740072005F003300350033003100390035003600380036000300000066727A01000000030000006C756E050000002473656C66030000006E7965FFFFFFFF030000006E6E6FFFFFFFFF
+    @=0
+  }
+}
+
+dfly_egg {
+  category=o
+  image=heroitem_egg_dragonfly.png
+  hint_config=object_item
+  label=itm_dfly_egg_name
+  hint=itm_dfly_egg_hint
+  information_label=itm_dfly_egg_info
+  maphint=itm_dfly_egg_mhint
+  mapinfo=itm_dfly_egg_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_dfly_egg_taken
+    }
+  }
+  price=80
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=dragonfly_fire
+    troopcount=2-5
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470800000064666C795F65676703000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+skeleton_grave {
+  category=o
+  image=heroitem_container_grave01.png
+  hint_config=object_item
+  label=itm_skeleton_grave_name
+  hint=itm_skeleton_grave_hint
+  information_label=itm_skeleton_grave_info
+  maphint=itm_skeleton_grave_mhint
+  mapinfo=itm_skeleton_grave_minfo
+  atoms {
+    1 {
+      atom=unit_grave_skeleton
+      lu=template_item_ft
+      label=itm_skeleton_grave_taken
+    }
+  }
+  price=80
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=archer
+    troopcount=3-5
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470E000000736B656C65746F6E5F677261766503000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+vampire_grave {
+  category=o
+  image=heroitem_container_vgrave01.png
+  hint_config=object_item
+  label=itm_vampire_grave_name
+  hint=itm_vampire_grave_hint
+  information_label=itm_vampire_grave_info
+  maphint=itm_vampire_grave_mhint
+  mapinfo=itm_vampire_grave_minfo
+  atoms {
+    1 {
+      atom=unit_grave_vampire
+      lu=template_item_ft
+      label=itm_vampire_grave_taken
+    }
+  }
+  price=600
+  maxcount=0
+  level=3
+  race=undead
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=vampire
+    troopcount=1-3
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470D00000076616D706972655F677261766503000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+thorn_seed {
+  category=o
+  image=heroitem_container_thorn_seed.png
+  hint_config=object_item
+  label=itm_thorn_seed_name
+  hint=itm_thorn_seed_hint
+  information_label=itm_thorn_seed_info
+  maphint=itm_thorn_seed_mhint
+  mapinfo=itm_thorn_seed_minfo
+  atoms {
+    1 {
+      atom=unit_thorn_seed
+      lu=template_item_ft
+      label=itm_thorn_seed_taken
+    }
+  }
+  price=130
+  maxcount=0
+  level=1
+  race=neutral
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=thorn
+    troopcount=5-8
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A00000074686F726E5F7365656403000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+ent_seed {
+  category=o
+  image=heroitem_egg_small_ent.png
+  hint_config=object_item
+  label=itm_ent_seed_name
+  hint=itm_ent_seed_hint
+  information_label=itm_ent_seed_info
+  maphint=itm_ent_seed_mhint
+  mapinfo=itm_ent_seed_minfo
+  atoms {
+    1 {
+      atom=little_ent
+      lu=template_item_ft
+      label=itm_ent_seed_taken
+    }
+  }
+  price=1300
+  maxcount=0
+  level=4
+  race=elf
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=ent
+    troopcount=1
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000080020000000100000001000000020000000E000080455845435554455F53435249505402000000030000000300000005000080666E616D65120000006F626A7573655F737061776E5F74726F6F700300008070617200000000020000000B00008052454D4F56455F4954454D030000000300000005000000030000000300008054414708000000656E745F7365656403000080434E5400000000030000804F574E05000000246865726F
+  }
+}
+
+wcarch_egg {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_wcarch_egg_name
+  hint=itm_wcarch_egg_hint
+  information_label=itm_wcarch_egg_info
+  maphint=itm_wcarch_egg_mhint
+  mapinfo=itm_wcarch_egg_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_wcarch_egg_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=wc3_archer
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000007763617263685F65676703000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+cif8fae5f2 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cif8fae5f2_name
+  hint=itm_cif8fae5f2_hint
+  information_label=itm_cif8fae5f2_info
+  maphint=itm_cif8fae5f2_mhint
+  mapinfo=itm_cif8fae5f2_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cif8fae5f2_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_abomination
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369663866616535663203000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci754c4212 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci754c4212_name
+  hint=itm_ci754c4212_hint
+  information_label=itm_ci754c4212_info
+  maphint=itm_ci754c4212_mhint
+  mapinfo=itm_ci754c4212_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci754c4212_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_ancienthydra
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369373534633432313203000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ciace4d93f {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ciace4d93f_name
+  hint=itm_ciace4d93f_hint
+  information_label=itm_ciace4d93f_info
+  maphint=itm_ciace4d93f_mhint
+  mapinfo=itm_ciace4d93f_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ciace4d93f_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci7ac4370f {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci7ac4370f_name
+  hint=itm_ci7ac4370f_hint
+  information_label=itm_ci7ac4370f_info
+  maphint=itm_ci7ac4370f_mhint
+  mapinfo=itm_ci7ac4370f_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci7ac4370f_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci98bf8059 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci98bf8059_name
+  hint=itm_ci98bf8059_hint
+  information_label=itm_ci98bf8059_info
+  maphint=itm_ci98bf8059_mhint
+  mapinfo=itm_ci98bf8059_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci98bf8059_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci2680dcab {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci2680dcab_name
+  hint=itm_ci2680dcab_hint
+  information_label=itm_ci2680dcab_info
+  maphint=itm_ci2680dcab_mhint
+  mapinfo=itm_ci2680dcab_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci2680dcab_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_beastmaster
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369323638306463616203000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci58daacee {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci58daacee_name
+  hint=itm_ci58daacee_hint
+  information_label=itm_ci58daacee_info
+  maphint=itm_ci58daacee_mhint
+  mapinfo=itm_ci58daacee_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci58daacee_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci12abcc9f {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci12abcc9f_name
+  hint=itm_ci12abcc9f_hint
+  information_label=itm_ci12abcc9f_info
+  maphint=itm_ci12abcc9f_mhint
+  mapinfo=itm_ci12abcc9f_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci12abcc9f_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+cicfcf8e88 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cicfcf8e88_name
+  hint=itm_cicfcf8e88_hint
+  information_label=itm_cicfcf8e88_info
+  maphint=itm_cicfcf8e88_mhint
+  mapinfo=itm_cicfcf8e88_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cicfcf8e88_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci2e49abf1 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci2e49abf1_name
+  hint=itm_ci2e49abf1_hint
+  information_label=itm_ci2e49abf1_info
+  maphint=itm_ci2e49abf1_mhint
+  mapinfo=itm_ci2e49abf1_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci2e49abf1_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+cid8f08dbf {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cid8f08dbf_name
+  hint=itm_cid8f08dbf_hint
+  information_label=itm_cid8f08dbf_info
+  maphint=itm_cid8f08dbf_mhint
+  mapinfo=itm_cid8f08dbf_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cid8f08dbf_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci4dafeeb3 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci4dafeeb3_name
+  hint=itm_ci4dafeeb3_hint
+  information_label=itm_ci4dafeeb3_info
+  maphint=itm_ci4dafeeb3_mhint
+  mapinfo=itm_ci4dafeeb3_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci4dafeeb3_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_demonessblue
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369346461666565623303000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci4e2663f7 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci4e2663f7_name
+  hint=itm_ci4e2663f7_hint
+  information_label=itm_ci4e2663f7_info
+  maphint=itm_ci4e2663f7_mhint
+  mapinfo=itm_ci4e2663f7_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci4e2663f7_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_detheroc
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369346532363633663703000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci2e48dc31 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci2e48dc31_name
+  hint=itm_ci2e48dc31_hint
+  information_label=itm_ci2e48dc31_info
+  maphint=itm_ci2e48dc31_mhint
+  mapinfo=itm_ci2e48dc31_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci2e48dc31_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ciee2e78d1 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ciee2e78d1_name
+  hint=itm_ciee2e78d1_hint
+  information_label=itm_ciee2e78d1_info
+  maphint=itm_ciee2e78d1_mhint
+  mapinfo=itm_ciee2e78d1_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ciee2e78d1_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci2eed6500 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci2eed6500_name
+  hint=itm_ci2eed6500_hint
+  information_label=itm_ci2eed6500_info
+  maphint=itm_ci2eed6500_mhint
+  mapinfo=itm_ci2eed6500_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci2eed6500_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci48b954f5 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci48b954f5_name
+  hint=itm_ci48b954f5_hint
+  information_label=itm_ci48b954f5_info
+  maphint=itm_ci48b954f5_mhint
+  mapinfo=itm_ci48b954f5_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci48b954f5_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci0d8fb966 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci0d8fb966_name
+  hint=itm_ci0d8fb966_hint
+  information_label=itm_ci0d8fb966_info
+  maphint=itm_ci0d8fb966_mhint
+  mapinfo=itm_ci0d8fb966_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci0d8fb966_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+cib30250c3 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cib30250c3_name
+  hint=itm_cib30250c3_hint
+  information_label=itm_cib30250c3_info
+  maphint=itm_cib30250c3_mhint
+  mapinfo=itm_cib30250c3_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cib30250c3_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+cic30d9c74 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cic30d9c74_name
+  hint=itm_cic30d9c74_hint
+  information_label=itm_cic30d9c74_info
+  maphint=itm_cic30d9c74_mhint
+  mapinfo=itm_cic30d9c74_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cic30d9c74_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci52baef18 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci52baef18_name
+  hint=itm_ci52baef18_hint
+  information_label=itm_ci52baef18_info
+  maphint=itm_ci52baef18_mhint
+  mapinfo=itm_ci52baef18_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci52baef18_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ciaa0fab65 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ciaa0fab65_name
+  hint=itm_ciaa0fab65_hint
+  information_label=itm_ciaa0fab65_info
+  maphint=itm_ciaa0fab65_mhint
+  mapinfo=itm_ciaa0fab65_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ciaa0fab65_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci1153b491 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci1153b491_name
+  hint=itm_ci1153b491_hint
+  information_label=itm_ci1153b491_info
+  maphint=itm_ci1153b491_mhint
+  mapinfo=itm_ci1153b491_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci1153b491_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_heretic
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369313135336234393103000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci46d303a8 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci46d303a8_name
+  hint=itm_ci46d303a8_hint
+  information_label=itm_ci46d303a8_info
+  maphint=itm_ci46d303a8_mhint
+  mapinfo=itm_ci46d303a8_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci46d303a8_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_herobloodelf
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369343664333033613803000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci7771c2bf {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci7771c2bf_name
+  hint=itm_ci7771c2bf_hint
+  information_label=itm_ci7771c2bf_info
+  maphint=itm_ci7771c2bf_mhint
+  mapinfo=itm_ci7771c2bf_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci7771c2bf_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci74480893 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci74480893_name
+  hint=itm_ci74480893_hint
+  information_label=itm_ci74480893_info
+  maphint=itm_ci74480893_mhint
+  mapinfo=itm_ci74480893_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci74480893_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci9908da91 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci9908da91_name
+  hint=itm_ci9908da91_hint
+  information_label=itm_ci9908da91_info
+  maphint=itm_ci9908da91_mhint
+  mapinfo=itm_ci9908da91_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci9908da91_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci4781e340 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci4781e340_name
+  hint=itm_ci4781e340_hint
+  information_label=itm_ci4781e340_info
+  maphint=itm_ci4781e340_mhint
+  mapinfo=itm_ci4781e340_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci4781e340_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_herolich
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369343738316533343003000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci0f634362 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci0f634362_name
+  hint=itm_ci0f634362_hint
+  information_label=itm_ci0f634362_info
+  maphint=itm_ci0f634362_mhint
+  mapinfo=itm_ci0f634362_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci0f634362_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_heromountainking
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369306636333433363203000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci76f53b30 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci76f53b30_name
+  hint=itm_ci76f53b30_hint
+  information_label=itm_ci76f53b30_info
+  maphint=itm_ci76f53b30_mhint
+  mapinfo=itm_ci76f53b30_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci76f53b30_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_herowarden
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369373666353362333003000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+cidc428bf3 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cidc428bf3_name
+  hint=itm_cidc428bf3_hint
+  information_label=itm_cidc428bf3_info
+  maphint=itm_cidc428bf3_mhint
+  mapinfo=itm_cidc428bf3_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cidc428bf3_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+cic44f88be {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cic44f88be_name
+  hint=itm_cic44f88be_hint
+  information_label=itm_cic44f88be_info
+  maphint=itm_cic44f88be_mhint
+  mapinfo=itm_cic44f88be_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cic44f88be_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_infernal
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369633434663838626503000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci9aee6455 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci9aee6455_name
+  hint=itm_ci9aee6455_hint
+  information_label=itm_ci9aee6455_info
+  maphint=itm_ci9aee6455_mhint
+  mapinfo=itm_ci9aee6455_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci9aee6455_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+cib6d4c7c0 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cib6d4c7c0_name
+  hint=itm_cib6d4c7c0_hint
+  information_label=itm_cib6d4c7c0_info
+  maphint=itm_cib6d4c7c0_mhint
+  mapinfo=itm_cib6d4c7c0_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cib6d4c7c0_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci0f7c28f8 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci0f7c28f8_name
+  hint=itm_ci0f7c28f8_hint
+  information_label=itm_ci0f7c28f8_info
+  maphint=itm_ci0f7c28f8_mhint
+  mapinfo=itm_ci0f7c28f8_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci0f7c28f8_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ciba1a63dc {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ciba1a63dc_name
+  hint=itm_ciba1a63dc_hint
+  information_label=itm_ciba1a63dc_info
+  maphint=itm_ciba1a63dc_mhint
+  mapinfo=itm_ciba1a63dc_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ciba1a63dc_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci812cebf7 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci812cebf7_name
+  hint=itm_ci812cebf7_hint
+  information_label=itm_ci812cebf7_info
+  maphint=itm_ci812cebf7_mhint
+  mapinfo=itm_ci812cebf7_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci812cebf7_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+cie92d1a80 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cie92d1a80_name
+  hint=itm_cie92d1a80_hint
+  information_label=itm_cie92d1a80_info
+  maphint=itm_cie92d1a80_mhint
+  mapinfo=itm_cie92d1a80_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cie92d1a80_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci6d765e99 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci6d765e99_name
+  hint=itm_ci6d765e99_hint
+  information_label=itm_ci6d765e99_info
+  maphint=itm_ci6d765e99_mhint
+  mapinfo=itm_ci6d765e99_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci6d765e99_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+cie3c3fbdc {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cie3c3fbdc_name
+  hint=itm_cie3c3fbdc_hint
+  information_label=itm_cie3c3fbdc_info
+  maphint=itm_cie3c3fbdc_mhint
+  mapinfo=itm_cie3c3fbdc_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cie3c3fbdc_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+cia51336ee {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cia51336ee_name
+  hint=itm_cia51336ee_hint
+  information_label=itm_cia51336ee_info
+  maphint=itm_cia51336ee_mhint
+  mapinfo=itm_cia51336ee_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cia51336ee_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_neutralballista
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369613531333336656503000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci2431ce24 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci2431ce24_name
+  hint=itm_ci2431ce24_hint
+  information_label=itm_ci2431ce24_info
+  maphint=itm_ci2431ce24_mhint
+  mapinfo=itm_ci2431ce24_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci2431ce24_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_rifleman
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369323433316365323403000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci1f291f62 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci1f291f62_name
+  hint=itm_ci1f291f62_hint
+  information_label=itm_ci1f291f62_info
+  maphint=itm_ci1f291f62_mhint
+  mapinfo=itm_ci1f291f62_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci1f291f62_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+cica4b3fda {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_cica4b3fda_name
+  hint=itm_cica4b3fda_hint
+  information_label=itm_cica4b3fda_info
+  maphint=itm_cica4b3fda_mhint
+  mapinfo=itm_cica4b3fda_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_cica4b3fda_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=
+
+  params {}
+
+  actions {}
+}
+
+
+ci24440824 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci24440824_name
+  hint=itm_ci24440824_hint
+  information_label=itm_ci24440824_info
+  maphint=itm_ci24440824_mhint
+  mapinfo=itm_ci24440824_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci24440824_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_warlock
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369323434343038323403000000434E5400000000030000004F574E05000000246865726F
+  }
+}
+
+
+ci6fdfd2a0 {
+  category=o
+  image=heroitem_egg_spider.png
+  hint_config=object_item
+  label=itm_ci6fdfd2a0_name
+  hint=itm_ci6fdfd2a0_hint
+  information_label=itm_ci6fdfd2a0_info
+  maphint=itm_ci6fdfd2a0_mhint
+  mapinfo=itm_ci6fdfd2a0_minfo
+  atoms {
+    1 {
+      atom=
+      lu=template_item_ft
+      label=itm_ci6fdfd2a0_taken
+    }
+  }
+  price=1
+  maxcount=0
+  level=1
+  race=human
+  use {}
+  propbits=multiuse,usable,container
+  params {
+    troop=nc_wolfrider
+    troopcount=2
+    random=100
+  }
+  actions {
+    onuse=
+    @=0200000000000000020000000100000001000000020000000E000000455845435554455F53435249505402000000030000000300000005000000666E616D65120000006F626A7573655F737061776E5F74726F6F700300000070617200000000020000000B00000052454D4F56455F4954454D03000000030000000500000003000000030000005441470A0000006369366664666432613003000000434E5400000000030000004F574E05000000246865726F
+  }
+}

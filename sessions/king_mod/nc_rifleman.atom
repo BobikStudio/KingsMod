@@ -1,0 +1,420 @@
+// KB_CREATURE_IMPORTER_V1
+
+main {
+  class=chesspiece
+  model=nc_rifleman.bma
+  cullcat=0
+}
+
+arena_params {
+  posthitmaster=nc_roster_dragon_hit
+  features_label=nc_refresh_nc_rifleman_features
+  features_hints=nc_refresh_nc_rifleman_feature_0_head/nc_refresh_nc_rifleman_feature_0_hint
+  race=dwarf
+  cost=90
+  level=2
+  arenaonly=0
+  leadership=45
+  attack=14
+  defense=12
+  defenseup=2
+  initiative=3
+  speed=2
+  hitpoint=35
+  krit=10
+  movetype=0
+  realdeath=0
+  immove=0
+  hitback=1
+  hitbackprotect=0
+  attacks=moveattack,shot,run,dragon
+  features=shot,humanoid,archer
+
+resistances {
+ physical=0
+ poison=0
+ magic=0
+ fire=0
+ ice=0
+ astral=0
+}
+
+  moveattack {
+    group=1,1
+    nonextifenemy=1
+    ad_factor=1
+
+damage {
+ physical=3,5
+}
+    custom_params {
+      burn=0
+      freeze=0
+    }
+  }
+
+shot {
+    group=1,2
+    showdmg=1
+    base_attack=1
+    class=throw
+    distance=6
+    mindist=2
+    penalty=0.5
+    animation=cast/throw/thtarget
+    throw=bowman_arrow
+    framekey=x
+
+damage {
+ physical=3,5
+}
+    custom_params {
+      burn=0
+      freeze=0
+      arrows=1
+      dragon=0
+    }
+  }
+
+run {
+  moves=1
+    class=scripted
+    hinthead=nc_refresh_nc_rifleman_run_head
+    hint=nc_refresh_nc_rifleman_run_hint
+    endmove=0
+    script_attack=special_run
+    script_calccells=
+    picture_small=BA1_Run_small.png
+    picture=BA1_Run_
+    custom_params {
+      ap=2
+    }
+  }
+
+dragon {
+  moves=1
+    dontusenearenemy=1
+    class=throw
+    picture=BA1_Dragon_Arrow_
+    picture_small=BA1_DragonArrow_small.png
+    hinthead=nc_refresh_nc_rifleman_dragon_head
+    hint=nc_refresh_nc_rifleman_dragon_hint
+    showdmg=0
+    ad_factor=1
+    distance=100
+    mindist=2
+    penalty=0.5
+    animation=cast/throw/thtarget
+    throw=arrow_dragon
+    framekey=x
+
+damage {
+ astral=3,5
+}
+    custom_params {
+      burn=0
+      dragon=1
+      arrows=1
+      freeze=0
+    }
+  }
+}
+
+scripts {
+ scenario=default_scenario
+ idle=default_idle
+}
+
+animations {
+  idle=nc_rifleman_idle.bsa/fr:30:30
+  attack=nc_rifleman_attack.bsa/fr:30:30
+  death=nc_rifleman_death.bsa/fr:30:30
+  move=nc_rifleman_move.bsa/fr:35:70
+  move_uni=nc_rifleman_move_uni.bsa/fr:35:70
+  start=nc_rifleman_start.bsa/fr:35:70
+  stop=nc_rifleman_stop.bsa/fr:35:70
+  clock=nc_rifleman_clock.bsa/fr:40:80
+  contra=nc_rifleman_contra.bsa/fr:40:80
+  clock2=nc_rifleman_clock2.bsa/fr:40:80
+  contra2=nc_rifleman_contra2.bsa/fr:40:80
+  lturn=nc_rifleman_lturn.bsa/fr:35:70
+  rturn=nc_rifleman_rturn.bsa/fr:35:70
+  slew=nc_rifleman_slew.bsa/fr:30:30
+  idlemain=nc_rifleman_idle.bsa/fr:30:30
+  rare=nc_rifleman_idle.bsa/fr:30:30
+  damage=nc_rifleman_idle.bsa/fr:30:30
+  respawn=nc_rifleman_idle.bsa/fr:30:30
+  cursor=nc_rifleman_idle.bsa/fr:30:30
+  teleout=nc_rifleman_idle.bsa/fr:30:30
+  telein=nc_rifleman_idle.bsa/fr:30:30
+  happy=nc_rifleman_idle.bsa/fr:30:30
+  victory=nc_rifleman_idle.bsa/fr:30:30
+  cast=nc_rifleman_attack.bsa/fr:30:30
+  perk_cast=nc_rifleman_spell.bsa/fr:30:30
+  rush=nc_rifleman_spell.bsa/fr:30:30
+  dead=nc_rifleman_spell.bsa/fr:30:30
+
+  @attack {
+    14.0?x=
+    0.0=cam
+
+ 14.0?y=
+}
+
+  @cast {
+    14.0?x=
+    0.0=cam
+
+ 14.0?y=
+}
+
+  @perk_cast {
+    14.0?x=
+    0.0=cam
+
+ 14.0?y=
+}
+
+  @rush {
+    14.0?x=
+    0.0=cam
+
+ 14.0?y=
+}
+
+  @dead {
+    14.0?x=
+    0.0=cam
+
+ 14.0?y=
+}
+
+  @damage {
+    2.0?x=
+
+ 14.0?y=
+}
+
+  @death {
+    2.0?x=
+
+ 14.0?y=
+}
+
+  cure=nc_rifleman_spell.bsa/fr:30:30
+  special=nc_rifleman_spell.bsa/fr:30:30
+  castmagic=nc_rifleman_spell.bsa/fr:30:30
+  transform=nc_rifleman_spell.bsa/fr:30:30
+  mark=nc_rifleman_spell.bsa/fr:30:30
+  power=nc_rifleman_spell.bsa/fr:30:30
+  @respawn {
+    14.0?x=
+    14.0?y=
+  }
+  @cursor {
+    14.0?x=
+    14.0?y=
+  }
+  @teleout {
+    14.0?x=
+    14.0?y=
+  }
+  @telein {
+    14.0?x=
+    14.0?y=
+  }
+  @cure {
+    14.0?x=
+    14.0?y=
+  }
+  @special {
+    14.0?x=
+    14.0?y=
+  }
+  @castmagic {
+    14.0?x=
+    14.0?y=
+  }
+  @transform {
+    14.0?x=
+    14.0?y=
+  }
+  @mark {
+    14.0?x=
+    14.0?y=
+  }
+  @power {
+    14.0?x=
+    14.0?y=
+  }
+
+ throw_attack=nc_rifleman_spell.bsa/fr:30:30
+ @throw_attack {
+  1.0?x=
+  1.0?y=
+ }
+
+ longattack=nc_rifleman_spell.bsa/fr:30:30
+ @longattack {
+  1.0?x=
+  1.0?y=
+ }
+
+ firecast=nc_rifleman_spell.bsa/fr:30:30
+ @firecast {
+  1.0?x=
+  1.0?y=
+ }
+
+ icycast=nc_rifleman_spell.bsa/fr:30:30
+ @icycast {
+  1.0?x=
+  1.0?y=
+ }
+}
+editor {
+  align=chessboard
+  scale=1
+  angle=30,90,150,210,270,330
+  animations {
+    default=scn_idle
+    0=scn_walk
+    1=scn_attack,scn_damage
+    2=scn_cast,scn_damage
+    5=scn_rush,scn_damage
+    6=scn_all_fly
+    7=scn_rare
+    4=scn_damage
+    3=scn_all
+  }
+}
+attachments {
+  1 {
+    dummy {
+      tag=throw
+      trans=0.0/1.45/-0.75/0/0/0/1
+    }
+  }
+  1 {
+    sound {
+      animation=rare
+      frame=0.01
+      file=goblin_rare
+      fadetime=60
+    }
+    sound {
+      animation=attack
+      frame=0.01
+      file=goblin_attack
+      fadetime=60
+    }
+    sound {
+      animation=cast
+      frame=0.01
+      file=goblin_cast
+      fadetime=60
+    }
+    sound {
+      animation=rush
+      frame=0.01
+      file=goblin_rush
+      fadetime=60
+    }
+    sound {
+      animation=move
+      frame=0.01
+      file=goblin_move
+      fadetime=60
+    }
+    sound {
+      animation=start
+      frame=0.01
+      file=goblin_start
+      fadetime=60
+    }
+    sound {
+      animation=stop
+      frame=0.01
+      file=goblin_stop
+      fadetime=60
+    }
+    sound {
+      animation=slew
+      frame=0.01
+      file=goblin_slew
+      fadetime=60
+    }
+    sound {
+      animation=clock
+      frame=0.01
+      file=goblin_clocont
+      fadetime=60
+    }
+    sound {
+      animation=contra
+      frame=0.01
+      file=goblin_clocont
+      fadetime=60
+    }
+    sound {
+      animation=clock2
+      frame=0.01
+      file=goblin_clocont
+      fadetime=60
+    }
+    sound {
+      animation=contra2
+      frame=0.01
+      file=goblin_clocont
+      fadetime=60
+    }
+    sound {
+      animation=lturn
+      frame=0.01
+      file=goblin_turn
+      fadetime=60
+    }
+    sound {
+      animation=rturn
+      frame=0.01
+      file=goblin_turn
+      fadetime=60
+    }
+    sound {
+      animation=damage
+      frame=0.01
+      file=goblin_damage
+      fadetime=60
+    }
+    sound {
+      animation=death
+      frame=0.01
+      file=goblin_death
+      fadetime=60
+    }
+    sound {
+      animation=cursor
+      frame=0.01
+      file=goblin_rare
+      fadetime=60
+    }
+  }
+}
+
+prefetch {
+  nc_rifleman_attack.bsa=file
+  nc_rifleman_clock.bsa=file
+  nc_rifleman_clock2.bsa=file
+  nc_rifleman_contra.bsa=file
+  nc_rifleman_contra2.bsa=file
+  nc_rifleman_death.bsa=file
+  nc_rifleman_idle.bsa=file
+  nc_rifleman_lturn.bsa=file
+  nc_rifleman_move.bsa=file
+  nc_rifleman_move_uni.bsa=file
+  nc_rifleman_rturn.bsa=file
+  nc_rifleman_slew.bsa=file
+  nc_rifleman_spell.bsa=file
+  nc_rifleman_start.bsa=file
+  nc_rifleman_stop.bsa=file
+}

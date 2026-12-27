@@ -1,0 +1,208 @@
+special_spider_boss_web {
+  category=s
+  hide=1
+  // поправить
+  icon=s_overtime_web.png
+  attack=scripted
+  school=1
+  hint_config=object_spell
+  hint=special_spider_boss_web_small
+  hint_header=special_spider_boss_web_head
+  onremove=spider_boss_web_onremove
+  
+  scripted {
+    script_attack=
+    script_calccells=
+    attack_cursor=magicstick
+    nfeatures=
+    ad_factor=0  // use attack/defense
+  }
+  params {
+    duration=2
+    type=penalty
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=1,0
+    2=2,1
+    3=3,2
+  }
+}
+
+boss_poison {
+  category=s
+  hide=1
+  image=book_effect_poison.png   // не нужно для эффекта
+  icon=s_overtime_toxication.png
+  label=EN_boss_poison
+  attack=scripted
+  hint_config=object_spell
+  school=3
+  hint=boss_poison_hint
+  hint_header=boss_poison_header
+  icon=book_boss_poison.png       // не нужно для эффекта
+  
+  each_turn_attack=scripted
+  
+  scripted {
+    script_attack=effect_spider_poison_attack
+    ad_factor=0  // use attack/defense
+    nfeatures=poison_immunitet
+  }
+  params {
+    power=20		// на сколько процентов падает атака
+    damage=10-20
+    duration=3
+    type=penalty
+    typedmg=poison
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=1,0
+    2=2,1
+    3=3,2
+  }
+}
+
+boss_slow {
+  category=s
+  hide=1
+  image=book_spell_slow.png
+  icon=s_overtime_slow.png
+  label=SN_slow
+  attack=scripted
+  school=2
+  hint=spell_slow_hint
+  hint_header=spell_slow_header
+  icon=book_spell_slow.png
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=boss_slow_attack
+    script_calccells=
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+  }
+  params {
+    duration=2
+    penalty=1
+    type=penalty
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=1,0
+    2=2,1
+    3=3,2
+  }
+}
+
+boss_quake {
+  category=s
+  hide=1
+  image=book_spell_slow.png
+  icon=s_overtime_slow.png
+  label=SN_slow
+  attack=scripted
+  school=2
+  hint=spell_slow_hint
+  hint_header=spell_slow_header
+  icon=book_spell_slow.png
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=boss_quake_attack
+    script_calccells=
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+  }
+  params {
+    damage=40-80
+    typedmg=physical
+    effect=20
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=1,0
+    2=2,1
+    3=3,2
+  }
+}
+
+boss_push {
+  category=s
+  hide=1
+  school=2
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=boss_push_attack
+    script_calccells=
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+  }
+  params {
+    damage=60-100
+    typedmg=physical
+  }
+}
+
+arena_councillor_start {
+  category=s
+  hide=1
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=arena_councillor_start
+  }
+}
+
+arena_councillor_turn {
+  category=s
+  hide=1
+  
+  attack=scripted
+  
+  scripted {
+    script_attack=arena_councillor_turn
+    ad_factor=0  // use attack/defense
+  }
+  params {
+    damage=15-30
+    typedmg=magic
+    count=100
+  }
+}
+
+boss_stone {
+  category=s
+  hide=1
+  // поправить
+  icon=s_overtime_stone_skin.png
+  attack=scripted
+  school=2
+  hint_config=object_spell
+  hint=special_spider_web_small
+  hint_header=special_spider_web_head
+  onremove=boss_stone_onremove
+  
+  scripted {
+    script_attack=
+    script_calccells=
+    attack_cursor=magicstick
+    ad_factor=0  // use attack/defense
+  }
+  params {
+    duration=2
+    type=penalty
+  }
+  levels {
+    // level = mana_cost, crystals_cost to upgrade from previous level
+    1=1,0
+    2=2,1
+    3=3,2
+  }
+}
