@@ -1,62 +1,72 @@
-# Installed game files stay on disk; only the working campaign is versioned.
-/Kings Bounty Crossworlds/*
-!/Kings Bounty Crossworlds/sessions/
-/Kings Bounty Crossworlds/sessions/*
-!/Kings Bounty Crossworlds/sessions/king_mod/
+/bridge-mailbox/*
+!/bridge-mailbox/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/editor/*
+!/editor/.gitkeep
+/Template mod/*
+!/Template mod/.gitkeep
+/KingsMod/Logs/*
+!/KingsMod/Logs/.gitkeep
+/KingsMod/Runtime/*
+!/KingsMod/Runtime/.gitkeep
+/sessions/champion/*
+!/sessions/champion/.gitkeep
+/sessions/orcs/*
+!/sessions/orcs/.gitkeep
+/sessions/defender/*
+!/sessions/defender/.gitkeep
 
-# Local build products, backups, logs and transport state.
-*Workspace/
-/Workspace/bridge-lab/overlay-stage/
-/Workspace/bridge-lab/tests-output/
-/Workspace/bridge-lab/backups/
-/Workspace/bridge-lab/*deployment*.json
-/Workspace/bridge-lab/overlay-review.json
-/Workspace/bridge-lab/mailbox-runtime.json
-/Workspace/bridge-lab/runtime-result.json
-/Workspace/bridge-lab/probe-output.txt
-/Workspace/bridge-lab/probe-v1-*.txt
-/Workspace/logs/
-/Workspace/relocation/
-/Workspace/codex_write_access_test.txt
-/codex_write_access_test.txt
-*.log
-*.obj
-*.pdb
-*.tmp
+/KingsMod/Unity/Kings Mod_BurstDebugInformation_DoNotShip/
 
-# Local catalog research and test fixtures
-/Workspace/catalog-tool/research/
-/Workspace/catalog-tool/output-tests/
+/data/music/a_ancient_crypt.ogg
+/data/music/a_army_of_the_dawn.ogg
+/data/music/a_balrog.ogg
+/data/music/a_dark_cave.ogg
+/data/music/a_dead_island.ogg
+/data/music/a_demons_lair.ogg
+/data/music/a_dreamland.ogg
+/data/music/a_lizardman_lands.ogg
+/data/music/a_sacred_campaign.ogg
+/data/music/a_the_cross_combination.ogg
+/data/music/a_to_the_dreamland_flyaway.ogg
+/data/music/a_twilight_bridge.ogg
+/data/music/battle_of_minds.ogg
+/data/music/campaign.ogg
+/data/music/dark_eclipse.ogg
+/data/music/dead_land.ogg
+/data/music/defeat.ogg
+/data/music/dragon_pass.ogg
+/data/music/duel_of_the_winds.ogg
+/data/music/dungeon.ogg
+/data/music/fear.ogg
+/data/music/feat_of_arms.ogg
+/data/music/glory_ride.ogg
+/data/music/gnome_mines.ogg
+/data/music/golem_attack.ogg
+/data/music/grounds_of_the_darkness.ogg
+/data/music/hammer_of_the_chaos.ogg
+/data/music/home_lands.ogg
+/data/music/in_the_heart_of_battle.ogg
+/data/music/journey.ogg
+/data/music/knight.ogg
+/data/music/level_up.ogg
+/data/music/mountain_of_the_dwarf_king.ogg
+/data/music/mushroom_cave.ogg
+/data/music/sacred_quest.ogg
+/data/music/siege.ogg
+/data/music/spider_cave.ogg
+/data/music/temple_of_eternity.ogg
+/data/music/the_deep.ogg
+/data/music/the_legend.ogg
+/data/music/to_the_horizon.ogg
+/data/music/turtle_bog.ogg
+/data/music/turtle.ogg
+/data/music/under_the_shadow_of_the_oak.ogg
+/data/music/valley_of_a_thousand_rivers.ogg
+/data/music/victory.ogg
+/data/music/warlord_horn.ogg
+/data/music/way_to_the_dark_castle.ogg
 
-
-/Workspace/skill-tree/output-tests/
-
-
-# Kings Mod local state (repository root is the game directory)
-/$save/
-/save/
-/saves/
-/bridge-mailbox/
-/logs/
-/screenshots/
-/crashes/
+*.stream
 /KingsMod/Backups/
-/KingsMod/Logs/
-/KingsMod/Runtime/
-/KingsMod/installed.json
-/data/game.ini
-/kb-settings.ini
-/KingsModLauncher.exe
-/editor/
-/editor.exe
-/manual/
-/Soundtrack/
-/Template mod/
-/*.pdf
-/King's Bounty - Workshop Uploader GUI.exe
-*.lnk
-*.dmp
-*.sav
-*.bak
-*.lock
-*_DoNotShip/

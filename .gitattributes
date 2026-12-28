@@ -1,6 +1,1 @@
-* -text
-*.[kK][fF][sS] filter=kings-archive -diff -merge -text
-*.[sS][tT][rR][eE][aA][mM] filter=kings-archive -diff -merge -text
-*.[bB][iI][kK] filter=kings-archive -diff -merge -text
-*.[rR][eE][sS][sS] filter=kings-archive -diff -merge -text
-.kingsmod/index.json -merge
+* -text -filter
