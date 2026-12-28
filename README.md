@@ -71,7 +71,8 @@
 
 ## Авторы
 
-**Kings Mod** — [BobikStudio](https://github.com/BobikStudio).
+**Kings Mod** — Pivokys https://www.youtube.com/@Pivokys
+ t.me/Pivokys777
 
 **King’s Bounty: Crossworlds** — Katauri Interactive.
 
