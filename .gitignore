@@ -70,3 +70,36 @@
 
 *.stream
 /KingsMod/Backups/
+
+# Original game resources supplied by the local installation
+/data/animation.kfs
+/data/interface/video/defeat1024x512.bik
+/data/interface/video/kb-startlogo-add.bik
+/data/interface/video/kb-startlogo_alpha.bik
+/data/interface/video/lvlup_frame_add.bik
+/data/interface/video/lvlup_runes_alpha.bik
+/data/interface/video/slot_border_alpha.bik
+/data/interface/video/ui_ability_alpha.bik
+/data/interface/video/ui_log_add.bik
+/data/interface/video/victory1024x512.bik
+/data/interface_textures.kfs
+/data/loc_data.kfs
+/data/models.kfs
+/data/sky.kfs
+/data/sounds.kfs
+/data/textures.kfs
+/data/video/defeat1024x512.bik
+/data/video/kb-startlogo-add.bik
+/data/video/lvlup_frame_add.bik
+/data/video/lvlup_runes_alpha.bik
+/data/video/slot_border_alpha.bik
+/data/video/ui_ability_alpha.bik
+/data/video/ui_log_add.bik
+/data/video/victory1024x512.bik
+/sessions/addon/loc_ses.kfs
+
+# Local runs and installer state
+/*.log
+/data/game.ini
+/KingsMod/installed.json
+/Kings Mod.lnk

@@ -1,0 +1,1664 @@
+[
+  {
+    "path": "data/animation.kfs",
+    "source": "data/animation.kfs",
+    "size": 161215721,
+    "sha256": "e988c80c8c098a8b4cf3960a43a9669565c765247cdcff3403622bccff7cffc2"
+  },
+  {
+    "path": "data/interface/video/defeat1024x512.bik",
+    "source": "data/interface/video/defeat1024x512.bik",
+    "size": 71726292,
+    "sha256": "d3944b31cb8862f7c44dbb42b8ebc669cde93529440eea956e556a46a4f4a7a5"
+  },
+  {
+    "path": "data/interface/video/kb-startlogo-add.bik",
+    "source": "data/interface/video/kb-startlogo-add.bik",
+    "size": 5538568,
+    "sha256": "b783d19ba18daae33b534313f6f072df49a87c89d0cef425ed29f90defe3c4d3"
+  },
+  {
+    "path": "data/interface/video/kb-startlogo_alpha.bik",
+    "source": "data/interface/video/kb-startlogo_alpha.bik",
+    "size": 10004616,
+    "sha256": "e2b1d26a45881a2601a349b691fbb86b691126fc07706d8f80ffad6641b69361"
+  },
+  {
+    "path": "data/interface/video/lvlup_frame_add.bik",
+    "source": "data/interface/video/lvlup_frame_add.bik",
+    "size": 277328,
+    "sha256": "fd6576b9c07932e0be398752cae0e5026027cb58ee965f27496493581116901a"
+  },
+  {
+    "path": "data/interface/video/lvlup_runes_alpha.bik",
+    "source": "data/interface/video/lvlup_runes_alpha.bik",
+    "size": 469168,
+    "sha256": "d147bccaf4d831c36c6cb335b254dd1602f7b3c99f8c714926782a2e7f763fcf"
+  },
+  {
+    "path": "data/interface/video/slot_border_alpha.bik",
+    "source": "data/interface/video/slot_border_alpha.bik",
+    "size": 33460,
+    "sha256": "4fcea47a5488879e28ab646ea4d6ba5a963fa31ac32cfaa5b5dad1a4f2ad7cce"
+  },
+  {
+    "path": "data/interface/video/ui_ability_alpha.bik",
+    "source": "data/interface/video/ui_ability_alpha.bik",
+    "size": 21652,
+    "sha256": "3ee9aa28cd2c1fadb1e05ec41fe6e42eae19a3a462c19c1645c42e738e8db306"
+  },
+  {
+    "path": "data/interface/video/ui_log_add.bik",
+    "source": "data/interface/video/ui_log_add.bik",
+    "size": 165596,
+    "sha256": "49fca4a1b2bc66d0ad1957e5369a085905b5752cb26de51e3cd35e16509eafb5"
+  },
+  {
+    "path": "data/interface/video/victory1024x512.bik",
+    "source": "data/interface/video/victory1024x512.bik",
+    "size": 61270724,
+    "sha256": "2bec13b2ab3bfdaec60685badd52df2d9153b48be5c6885aadeea1242c9d8006"
+  },
+  {
+    "path": "data/interface_textures.kfs",
+    "source": "data/interface_textures.kfs",
+    "size": 211373031,
+    "sha256": "2f041b5b929565af60ea5caad1e35c79d9ae26e8852cd45f57a805d1c989ad65"
+  },
+  {
+    "path": "data/loc_data.kfs",
+    "source": "data/loc_data.kfs",
+    "size": 1863135,
+    "sha256": "4a83c53924396ce251dee8c8cdfe25e494511e7138d15a71f0f473a29b980570"
+  },
+  {
+    "path": "data/models.kfs",
+    "source": "data/models.kfs",
+    "size": 68943263,
+    "sha256": "b365e1bfe67c709a1a583bc1a20611ec35132f249d6bc508e54bb01d957dc455"
+  },
+  {
+    "path": "data/music/a_ancient_crypt.ogg",
+    "source": "data/music/a_ancient_crypt.ogg",
+    "size": 2046739,
+    "sha256": "a6e0804c960053b75d6df3a3cc20616f888dad05aa1ccd38374e18988db4d74c"
+  },
+  {
+    "path": "data/music/a_army_of_the_dawn.ogg",
+    "source": "data/music/a_army_of_the_dawn.ogg",
+    "size": 4307499,
+    "sha256": "7ef4c513de825123bd30553f8cb48b0b384423273a13639763bdad8f68a8e22d"
+  },
+  {
+    "path": "data/music/a_balrog.ogg",
+    "source": "data/music/a_balrog.ogg",
+    "size": 3119892,
+    "sha256": "12fc68cf63abae5a1d96da10dedc573d14168f87a24e94a44c596b3c6b7fa8c6"
+  },
+  {
+    "path": "data/music/a_dark_cave.ogg",
+    "source": "data/music/a_dark_cave.ogg",
+    "size": 3407472,
+    "sha256": "ae12050bb7712d6e5345a33ee15372774bc9ad7055fb013e77e68c8fede232c7"
+  },
+  {
+    "path": "data/music/a_dead_island.ogg",
+    "source": "data/music/a_dead_island.ogg",
+    "size": 5052848,
+    "sha256": "6a1578d798760ebf994e8c88c5dd2934c7ca08d35b7d56273d9ceb56a718dd20"
+  },
+  {
+    "path": "data/music/a_demons_lair.ogg",
+    "source": "data/music/a_demons_lair.ogg",
+    "size": 3894633,
+    "sha256": "d3636bb2895dcc7117a73762108e0a75474b2fe85587586163690738988dad02"
+  },
+  {
+    "path": "data/music/a_dreamland.ogg",
+    "source": "data/music/a_dreamland.ogg",
+    "size": 5847585,
+    "sha256": "9ff00553a5122a7887e56508ca3649d1f374c9f5acd3f5510b7eb8c8ae6a6bd7"
+  },
+  {
+    "path": "data/music/a_lizardman_lands.ogg",
+    "source": "data/music/a_lizardman_lands.ogg",
+    "size": 3197731,
+    "sha256": "4c3edaa05f74b01372b1b55d7133bfe5c34f090aee8d2741895fce57b607fb9c"
+  },
+  {
+    "path": "data/music/a_sacred_campaign.ogg",
+    "source": "data/music/a_sacred_campaign.ogg",
+    "size": 3393266,
+    "sha256": "f81237036d43931901c91ae052b5da7eb411aea65668a80d03dd845399a6af4c"
+  },
+  {
+    "path": "data/music/a_the_cross_combination.ogg",
+    "source": "data/music/a_the_cross_combination.ogg",
+    "size": 3166895,
+    "sha256": "85659060aaed7119e8131cc90785b918aaf70511d34054dca0c855f72071f789"
+  },
+  {
+    "path": "data/music/a_to_the_dreamland_flyaway.ogg",
+    "source": "data/music/a_to_the_dreamland_flyaway.ogg",
+    "size": 6439076,
+    "sha256": "57f22a3d3fe6ddc3ab6c488c8dc2cb05ebf847d35f3ce580df27e223c1e2823b"
+  },
+  {
+    "path": "data/music/a_twilight_bridge.ogg",
+    "source": "data/music/a_twilight_bridge.ogg",
+    "size": 3427023,
+    "sha256": "47e65eb43ff088bfb6b0e9186e534807a214d2be974dddeee265da363fa82a22"
+  },
+  {
+    "path": "data/music/battle_of_minds.ogg",
+    "source": "data/music/battle_of_minds.ogg",
+    "size": 1475353,
+    "sha256": "2b5132e8b76cf81d5dd4eedc13c683e140a9b962dd2ec1df3bd2920f3132a250"
+  },
+  {
+    "path": "data/music/campaign.ogg",
+    "source": "data/music/campaign.ogg",
+    "size": 3267719,
+    "sha256": "04e04bdd9d3b155cf0a1fdb0b68c2320fbfd6872d140d1ab577dbcd40b8a0d93"
+  },
+  {
+    "path": "data/music/dark_eclipse.ogg",
+    "source": "data/music/dark_eclipse.ogg",
+    "size": 2291743,
+    "sha256": "123e807daf0de30c82b2c74b9be8f422946c83c0c4cffa080b4336098f93b2e6"
+  },
+  {
+    "path": "data/music/dead_land.ogg",
+    "source": "data/music/dead_land.ogg",
+    "size": 2304479,
+    "sha256": "55cee11d3344f527499f9e02f6effdf873ec9f44fb1f0d22e8519f353bb83c05"
+  },
+  {
+    "path": "data/music/defeat.ogg",
+    "source": "data/music/defeat.ogg",
+    "size": 383225,
+    "sha256": "03cc7d9a9b088ff4da2f731e3ebefeb95978ca8c2e3cfcc2fb72daf959712fa3"
+  },
+  {
+    "path": "data/music/dragon_pass.ogg",
+    "source": "data/music/dragon_pass.ogg",
+    "size": 2610001,
+    "sha256": "43c48e36cd66e812cc98e213ad97c2d9a3656e65a516a7dc16760e81a31a64a9"
+  },
+  {
+    "path": "data/music/duel_of_the_winds.ogg",
+    "source": "data/music/duel_of_the_winds.ogg",
+    "size": 3011504,
+    "sha256": "8eb4f06f9e63b2198ec2d46edd6b9691cc2ca2fd7d2a27fe47948293540413e8"
+  },
+  {
+    "path": "data/music/dungeon.ogg",
+    "source": "data/music/dungeon.ogg",
+    "size": 2449639,
+    "sha256": "be9469f38c39f3c08692fbd20f4e324123b5157a21d7fb64e57c35db755d181d"
+  },
+  {
+    "path": "data/music/fear.ogg",
+    "source": "data/music/fear.ogg",
+    "size": 2581784,
+    "sha256": "ea9bfd4ccb7e77bce5c5757db9ff6aba2ab2cc2377825a30fa524c0d7e5fa047"
+  },
+  {
+    "path": "data/music/feat_of_arms.ogg",
+    "source": "data/music/feat_of_arms.ogg",
+    "size": 2572818,
+    "sha256": "97f3bfe05c0d59bd36e8acddd3ebe6b54b6df600ecaa3408571806b19e48b2e3"
+  },
+  {
+    "path": "data/music/glory_ride.ogg",
+    "source": "data/music/glory_ride.ogg",
+    "size": 2306772,
+    "sha256": "bec157a3a32ebc80529bb3dce95bf59fadcfea314afdaca6b3e5474824603810"
+  },
+  {
+    "path": "data/music/gnome_mines.ogg",
+    "source": "data/music/gnome_mines.ogg",
+    "size": 2391167,
+    "sha256": "e159f98112d56147fa805c4b03a099a45bb2fb62cdf8676375fdf86e39ff9c2b"
+  },
+  {
+    "path": "data/music/golem_attack.ogg",
+    "source": "data/music/golem_attack.ogg",
+    "size": 2191968,
+    "sha256": "6904e00377c17ab9ca31c6692dbaf4a5c169da7f6ee22d15f5f5a1ed55e5066c"
+  },
+  {
+    "path": "data/music/grounds_of_the_darkness.ogg",
+    "source": "data/music/grounds_of_the_darkness.ogg",
+    "size": 2602895,
+    "sha256": "d0b52b06fa06321a4f835418b9c8bb2d1a1a0f200bdcc48849ff7db696b3ad33"
+  },
+  {
+    "path": "data/music/hammer_of_the_chaos.ogg",
+    "source": "data/music/hammer_of_the_chaos.ogg",
+    "size": 3684216,
+    "sha256": "facc5ecfc01679e4c526fb37d2df090957bf618795b8476fb05abecefa68be37"
+  },
+  {
+    "path": "data/music/home_lands.ogg",
+    "source": "data/music/home_lands.ogg",
+    "size": 3039406,
+    "sha256": "5dd2a8be0cd18e567c2f4ab884359224ba047c586bbcb2d72f039dbbd3826478"
+  },
+  {
+    "path": "data/music/in_the_heart_of_battle.ogg",
+    "source": "data/music/in_the_heart_of_battle.ogg",
+    "size": 2499264,
+    "sha256": "aae16cf1e26193a357ad1dd6adabb93cf1bf4ac33ae40a1f1212bc5a62404cb1"
+  },
+  {
+    "path": "data/music/journey.ogg",
+    "source": "data/music/journey.ogg",
+    "size": 3589561,
+    "sha256": "372c7e4dfafba258832edcb2f37eda88dc037a54524eb8b1feb94a0f6af8bd80"
+  },
+  {
+    "path": "data/music/knight.ogg",
+    "source": "data/music/knight.ogg",
+    "size": 3189745,
+    "sha256": "5bd36100be2793cc3953b1d34b39263dcebaef26216928eedc5c67f6330fc313"
+  },
+  {
+    "path": "data/music/level_up.ogg",
+    "source": "data/music/level_up.ogg",
+    "size": 125173,
+    "sha256": "9df8124cb368c07398ff4f797acc623bac500bdf84c6b6b54224cce5c861c54c"
+  },
+  {
+    "path": "data/music/mountain_of_the_dwarf_king.ogg",
+    "source": "data/music/mountain_of_the_dwarf_king.ogg",
+    "size": 3200364,
+    "sha256": "4fc9f8fbbf4c55434b465ed9efb0a1a412e41bfcbdcc90da588172086a59b256"
+  },
+  {
+    "path": "data/music/mushroom_cave.ogg",
+    "source": "data/music/mushroom_cave.ogg",
+    "size": 2329455,
+    "sha256": "0b6ff60f14bd03f03eb0c61efd866ffca88ed5f245d7434a5f25c4f921291cf1"
+  },
+  {
+    "path": "data/music/sacred_quest.ogg",
+    "source": "data/music/sacred_quest.ogg",
+    "size": 3824441,
+    "sha256": "89779e1cfdde988840c4f1dfb7416b2d94d0eeafbe1bc4e6b5e8b7c1e08d2c3b"
+  },
+  {
+    "path": "data/music/siege.ogg",
+    "source": "data/music/siege.ogg",
+    "size": 2715868,
+    "sha256": "c47752ac017380cda7878300f4bbfdf417908f89b6f0f5ef9ce2643a5241c930"
+  },
+  {
+    "path": "data/music/spider_cave.ogg",
+    "source": "data/music/spider_cave.ogg",
+    "size": 2094098,
+    "sha256": "c720fe0246e773417db0d13b08d401e7d57d28a9667f1bb3813d91691b15866f"
+  },
+  {
+    "path": "data/music/temple_of_eternity.ogg",
+    "source": "data/music/temple_of_eternity.ogg",
+    "size": 2087880,
+    "sha256": "9e59d2941211a7a79b2cb8aa1be1f3316cd064d8fe9e902d1c3cb27c4e85276e"
+  },
+  {
+    "path": "data/music/the_deep.ogg",
+    "source": "data/music/the_deep.ogg",
+    "size": 1423441,
+    "sha256": "b6193e0abf907224fc8b7f8f7ba1e3441184125720357741f79edc3a24e32e6c"
+  },
+  {
+    "path": "data/music/the_legend.ogg",
+    "source": "data/music/the_legend.ogg",
+    "size": 3651878,
+    "sha256": "4427c19a995a2f24d398fcc6c8baf14778750eec87804cef6a2900900064bfb2"
+  },
+  {
+    "path": "data/music/to_the_horizon.ogg",
+    "source": "data/music/to_the_horizon.ogg",
+    "size": 2440589,
+    "sha256": "f909353982f3bd71ef5e002bc8c5da821ef95332be2ce01e4902bf4ac1ca6ff0"
+  },
+  {
+    "path": "data/music/turtle.ogg",
+    "source": "data/music/turtle.ogg",
+    "size": 154961,
+    "sha256": "11797bc5003d4be3c272d6dd44bd1d274b77729bfcfdbf207466204d5430d835"
+  },
+  {
+    "path": "data/music/turtle_bog.ogg",
+    "source": "data/music/turtle_bog.ogg",
+    "size": 3012908,
+    "sha256": "0d44be34127c7477d5082169c9ac9408e875ad5fe005cce3828c4293ef6e1fa7"
+  },
+  {
+    "path": "data/music/under_the_shadow_of_the_oak.ogg",
+    "source": "data/music/under_the_shadow_of_the_oak.ogg",
+    "size": 3472326,
+    "sha256": "853a9df4492ae986362edd3e756d1f3591a33560a0b6d0b705e451e90514d092"
+  },
+  {
+    "path": "data/music/valley_of_a_thousand_rivers.ogg",
+    "source": "data/music/valley_of_a_thousand_rivers.ogg",
+    "size": 3898589,
+    "sha256": "7aecb128814b25a08796b3a261077c395c52d106281971c7f98f5472d4964bee"
+  },
+  {
+    "path": "data/music/victory.ogg",
+    "source": "data/music/victory.ogg",
+    "size": 371234,
+    "sha256": "192482870e841572ef74af5bbe23b0471601f8d0f7b697f9ad6bead441de6c67"
+  },
+  {
+    "path": "data/music/warlord_horn.ogg",
+    "source": "data/music/warlord_horn.ogg",
+    "size": 3593589,
+    "sha256": "efbe13b5bec5bed152779fe8db9b2040818b5ef9086ee9699f58c3d3068ae152"
+  },
+  {
+    "path": "data/music/way_to_the_dark_castle.ogg",
+    "source": "data/music/way_to_the_dark_castle.ogg",
+    "size": 2569639,
+    "sha256": "ab45582b00a0ed7e0f45879865890ac953dff1f70f7dd3ba8e28b9039834c682"
+  },
+  {
+    "path": "data/sky.kfs",
+    "source": "data/sky.kfs",
+    "size": 51920165,
+    "sha256": "ff7538db005e49d37ed87e33eb3e3aa15331fce2cde7fd0a16856dbf66b18c3e"
+  },
+  {
+    "path": "data/sounds.kfs",
+    "source": "data/sounds.kfs",
+    "size": 262643168,
+    "sha256": "2a6333d7495668a9730d2573a1551aaa3b5ce11f706c7fde3a8dfa6504aee9de"
+  },
+  {
+    "path": "data/textures.kfs",
+    "source": "data/textures.kfs",
+    "size": 361524198,
+    "sha256": "67e32c1c5598fee18764a6629b106ea6ea5c99e52dfe75db5ae5ad98534ca541"
+  },
+  {
+    "path": "data/video/defeat1024x512.bik",
+    "source": "data/video/defeat1024x512.bik",
+    "size": 71726292,
+    "sha256": "d3944b31cb8862f7c44dbb42b8ebc669cde93529440eea956e556a46a4f4a7a5"
+  },
+  {
+    "path": "data/video/kb-startlogo-add.bik",
+    "source": "data/video/kb-startlogo-add.bik",
+    "size": 5538568,
+    "sha256": "b783d19ba18daae33b534313f6f072df49a87c89d0cef425ed29f90defe3c4d3"
+  },
+  {
+    "path": "data/video/lvlup_frame_add.bik",
+    "source": "data/video/lvlup_frame_add.bik",
+    "size": 277328,
+    "sha256": "fd6576b9c07932e0be398752cae0e5026027cb58ee965f27496493581116901a"
+  },
+  {
+    "path": "data/video/lvlup_runes_alpha.bik",
+    "source": "data/video/lvlup_runes_alpha.bik",
+    "size": 469168,
+    "sha256": "d147bccaf4d831c36c6cb335b254dd1602f7b3c99f8c714926782a2e7f763fcf"
+  },
+  {
+    "path": "data/video/slot_border_alpha.bik",
+    "source": "data/video/slot_border_alpha.bik",
+    "size": 33460,
+    "sha256": "4fcea47a5488879e28ab646ea4d6ba5a963fa31ac32cfaa5b5dad1a4f2ad7cce"
+  },
+  {
+    "path": "data/video/ui_ability_alpha.bik",
+    "source": "data/video/ui_ability_alpha.bik",
+    "size": 21652,
+    "sha256": "3ee9aa28cd2c1fadb1e05ec41fe6e42eae19a3a462c19c1645c42e738e8db306"
+  },
+  {
+    "path": "data/video/ui_log_add.bik",
+    "source": "data/video/ui_log_add.bik",
+    "size": 165596,
+    "sha256": "49fca4a1b2bc66d0ad1957e5369a085905b5752cb26de51e3cd35e16509eafb5"
+  },
+  {
+    "path": "data/video/victory1024x512.bik",
+    "source": "data/video/victory1024x512.bik",
+    "size": 61270724,
+    "sha256": "2bec13b2ab3bfdaec60685badd52df2d9153b48be5c6885aadeea1242c9d8006"
+  },
+  {
+    "path": "sessions/addon/loc_ses.kfs",
+    "source": "sessions/addon/loc_ses.kfs",
+    "size": 743964,
+    "sha256": "d4548ff22a8df8f3ae4510fee6e803bc96b00bc0095d5dbc26f15bd86ef6162a"
+  },
+  {
+    "path": "sessions/addon/locations/tex_abolo_01.stream",
+    "source": "sessions/addon/locations/tex_abolo_01.stream",
+    "size": 11796480,
+    "sha256": "d274e315fd0d47137e39162fffee14312e165b10accd0b65b082c4364741f5e3"
+  },
+  {
+    "path": "sessions/addon/locations/tex_abolo_02.stream",
+    "source": "sessions/addon/locations/tex_abolo_02.stream",
+    "size": 11796480,
+    "sha256": "36cc8dca36cdc013363d801a73feb4dd685590002f99a860f526ec0a4f409292"
+  },
+  {
+    "path": "sessions/addon/locations/tex_abolo_03.stream",
+    "source": "sessions/addon/locations/tex_abolo_03.stream",
+    "size": 11796480,
+    "sha256": "7e80fe1eac6915ea6a832d4b4e3f69db090e9bb9a77aef7b2147abc3e1c723aa"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aboss_diablo.stream",
+    "source": "sessions/addon/locations/tex_aboss_diablo.stream",
+    "size": 105644032,
+    "sha256": "3add1c343a81899b2a139360951592bda3d4c62cae918edb8d494c51947198b4"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aboss_driller.stream",
+    "source": "sessions/addon/locations/tex_aboss_driller.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aboss_gremlin.stream",
+    "source": "sessions/addon/locations/tex_aboss_gremlin.stream",
+    "size": 11796480,
+    "sha256": "be8b91a23ac9e9b09a0a432a4d05e45a9d1ff27a2c1657d8c8b1cb1ae2605cda"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aboss_lizzard.stream",
+    "source": "sessions/addon/locations/tex_aboss_lizzard.stream",
+    "size": 26460160,
+    "sha256": "896f0e9d4dbdc3f675424f0a4482d9a268678255bc33b34fb44105a379544e21"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aboss_spider.stream",
+    "source": "sessions/addon/locations/tex_aboss_spider.stream",
+    "size": 11796480,
+    "sha256": "4d59debaf27700cbfdb139ce8e22e478e4683d78b8faa76842d123b6cb3ae9e2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aboss_toad.stream",
+    "source": "sessions/addon/locations/tex_aboss_toad.stream",
+    "size": 11796480,
+    "sha256": "9f4fa8547faa141b460d0c601e0d1c89ee38b9ca28e3b1ad657e2a10fc366c06"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aboss_toad_2.stream",
+    "source": "sessions/addon/locations/tex_aboss_toad_2.stream",
+    "size": 11796480,
+    "sha256": "ee39614669bedd0a9917beffcd0b4bccb997299f3ecf119749f5bf99aef42dc4"
+  },
+  {
+    "path": "sessions/addon/locations/tex_abridge_endless.stream",
+    "source": "sessions/addon/locations/tex_abridge_endless.stream",
+    "size": 23527424,
+    "sha256": "dba2781d0b78b1d6eb29f0bc80b9c430181671247701b29ad263e25cfff5cd0c"
+  },
+  {
+    "path": "sessions/addon/locations/tex_acastl_dwarf_winter.stream",
+    "source": "sessions/addon/locations/tex_acastl_dwarf_winter.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_acastle_fogot.stream",
+    "source": "sessions/addon/locations/tex_acastle_fogot.stream",
+    "size": 11796480,
+    "sha256": "60c881ea073b7bfbbc3168cc583f68bb4eaba4239438e197a76c5138ab0c0efb"
+  },
+  {
+    "path": "sessions/addon/locations/tex_acastle_karador.stream",
+    "source": "sessions/addon/locations/tex_acastle_karador.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_acastle_olum.stream",
+    "source": "sessions/addon/locations/tex_acastle_olum.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_acastle_ruins01.stream",
+    "source": "sessions/addon/locations/tex_acastle_ruins01.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion4_magictower.stream",
+    "source": "sessions/addon/locations/tex_adarion4_magictower.stream",
+    "size": 11796480,
+    "sha256": "96515cc1939a167ff5ce7f84623cd01626454fe5d6fb1ba4f0fb56097b111ece"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_coast_1.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_coast_1.stream",
+    "size": 11796480,
+    "sha256": "45c6aae7470a378a6730bb6ba0e05829304cc791d00c52bccc93c72e7e6dd6c6"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_coast_2.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_coast_2.stream",
+    "size": 11796480,
+    "sha256": "ce95ad5b223632315d83452c29d225019d11828bf5b8de0efa1f2c0b2d261914"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_dungeon_1.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_dungeon_1.stream",
+    "size": 11796480,
+    "sha256": "138dc5dc892774fe6112c81511fc17670efb460f10c34115775c8512271cbb4a"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_dungeon_3.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_dungeon_3.stream",
+    "size": 11796480,
+    "sha256": "e5138b5cd31d17cdfa6bba0d57cefa87e4b48e75291c006d7e216798832da4f3"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_forest_2.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_forest_2.stream",
+    "size": 11796480,
+    "sha256": "4a43a2b6e862956c3117ba6a40a04e8b8f0d9aed59f0618e819ded07b654c830"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_forest_3.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_forest_3.stream",
+    "size": 11796480,
+    "sha256": "8b2946b62f0527f73c67446e44c86f1ed3124fc3cc4a4c5b1fefd2a1673479a6"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_forest_4.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_forest_4.stream",
+    "size": 11796480,
+    "sha256": "b7f13540db7436b2ff8ee949f45c08f13cbeac1e68b5d93ba3e03200e7b648b7"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_forest_5.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_forest_5.stream",
+    "size": 11796480,
+    "sha256": "3566d52c4aa2d55cc7fb84a5c449c3a459dcfcbbf79f2e938e796ba4fe3cbf7e"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_forest_6.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_forest_6.stream",
+    "size": 11796480,
+    "sha256": "581369663cfd2b348d91fe5048af96b106a5017a2274d6eaee8a1fa83ef3e462"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_forest_7.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_forest_7.stream",
+    "size": 11796480,
+    "sha256": "1a10355b37be8d689fce9504cba37611393f201693d491efbec78b6ce92a6326"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_lake_1.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_lake_1.stream",
+    "size": 11796480,
+    "sha256": "28546a6615918406b6ffc160703d341dbb3ca8fbaa3913e8df5ca63f9a01855f"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_lake_2.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_lake_2.stream",
+    "size": 11796480,
+    "sha256": "959b5b0823c761c003b2df6e025bcf2e8fb7147767055d006bcbceade7dc3df9"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_1_lake_3.stream",
+    "source": "sessions/addon/locations/tex_adarion_1_lake_3.stream",
+    "size": 11796480,
+    "sha256": "7e0d9356fbdf21ac613fd11965cb2ea554697b4f70dadc851ead81f6288cd183"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_2_kingtomb.stream",
+    "source": "sessions/addon/locations/tex_adarion_2_kingtomb.stream",
+    "size": 11796480,
+    "sha256": "2fb2bf27619a71bea5976b4f1f287a9f7dffa46f6e1cdd06fcedd1e9f163f422"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_2_road_1.stream",
+    "source": "sessions/addon/locations/tex_adarion_2_road_1.stream",
+    "size": 11796480,
+    "sha256": "b43595144203a24afc70b96c7008e6f91bcb4abd5277cfb64e78e906f155a025"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_2_road_2.stream",
+    "source": "sessions/addon/locations/tex_adarion_2_road_2.stream",
+    "size": 11796480,
+    "sha256": "30023717ce882ef81948e729793b3bd7b9ebbed07d70188d00f030b23607a36c"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_3_bog_1.stream",
+    "source": "sessions/addon/locations/tex_adarion_3_bog_1.stream",
+    "size": 11796480,
+    "sha256": "da380aeddb4d174b3e793b39d7f4290add0416a81b8f454bb73147845f1ebdc6"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_3_bog_2.stream",
+    "source": "sessions/addon/locations/tex_adarion_3_bog_2.stream",
+    "size": 11796480,
+    "sha256": "76fd3c0b51608c5e6380038ed0d766dcb672a7f11c309c75b0b44a3f4311f094"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_3_bog_3.stream",
+    "source": "sessions/addon/locations/tex_adarion_3_bog_3.stream",
+    "size": 11796480,
+    "sha256": "3b02c892074b0f91bb197f201cfd597f46ceee67dd8cf4c83c2bbb4ed84c3262"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_3_bog_4.stream",
+    "source": "sessions/addon/locations/tex_adarion_3_bog_4.stream",
+    "size": 11796480,
+    "sha256": "b9964b8807280b77fab0958fde1a00c12f526b3504456dd12b390636d62d1399"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_3_crypt_1.stream",
+    "source": "sessions/addon/locations/tex_adarion_3_crypt_1.stream",
+    "size": 11796480,
+    "sha256": "3eb27e7a632a554dbe30950ee3c05c7a9d1364b359a813327c16ed6689ba078a"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_3_crypt_2.stream",
+    "source": "sessions/addon/locations/tex_adarion_3_crypt_2.stream",
+    "size": 11796480,
+    "sha256": "20d26d792002a6eabc94c4fabfea49c9b440d48f50048f5f64f1611e16ced993"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_3_crypt_3.stream",
+    "source": "sessions/addon/locations/tex_adarion_3_crypt_3.stream",
+    "size": 11796480,
+    "sha256": "b0d2c120c4b7dbf2c23b5cbc6ad17bff36682f343abf963f7b0d693388ab334a"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_3_deadland_1.stream",
+    "source": "sessions/addon/locations/tex_adarion_3_deadland_1.stream",
+    "size": 11796480,
+    "sha256": "e96854a1caf46bdd6f9cdfc9b568c1b7f5a85a1d98e5ee0da68de875c447795f"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_3_dungeon_1.stream",
+    "source": "sessions/addon/locations/tex_adarion_3_dungeon_1.stream",
+    "size": 11796480,
+    "sha256": "b783dac096d1d66cec3e0d5e753a9319bd86dfe624618f56b9ec6c6705d5034f"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_4_road_1.stream",
+    "source": "sessions/addon/locations/tex_adarion_4_road_1.stream",
+    "size": 11796480,
+    "sha256": "07c65a3add68fb931b0e4f70facacd0cd15d9103cecd0d2f2e5d2af2004b8a59"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_4_road_2.stream",
+    "source": "sessions/addon/locations/tex_adarion_4_road_2.stream",
+    "size": 11796480,
+    "sha256": "39ba3f024ce7a20b22fd069dde5500f796a914ffb5cae828e68956b1c1e02cbd"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adarion_gnomroad_1.stream",
+    "source": "sessions/addon/locations/tex_adarion_gnomroad_1.stream",
+    "size": 11796480,
+    "sha256": "72a07a8b4a1c2fca315b6ec86c92decc298ae97e899ab3d7cec5a7f7bea532a1"
+  },
+  {
+    "path": "sessions/addon/locations/tex_addon_arena.stream",
+    "source": "sessions/addon/locations/tex_addon_arena.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adeath_test.stream",
+    "source": "sessions/addon/locations/tex_adeath_test.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_adebir_square.stream",
+    "source": "sessions/addon/locations/tex_adebir_square.stream",
+    "size": 14729216,
+    "sha256": "90886edca8bb8b8f76c824736314db0cee0c8e0c51b4b0ab1d4af20e497f51c6"
+  },
+  {
+    "path": "sessions/addon/locations/tex_ademon_1.stream",
+    "source": "sessions/addon/locations/tex_ademon_1.stream",
+    "size": 11796480,
+    "sha256": "4f77c8fb9b4ac70741d8f22cb0e07b86219ac1481d880051ee317c243d73cf98"
+  },
+  {
+    "path": "sessions/addon/locations/tex_ademon_2.stream",
+    "source": "sessions/addon/locations/tex_ademon_2.stream",
+    "size": 11796480,
+    "sha256": "d042a3a4513475d50c4943b4416f48e40cdb5b8a1a8f5678b326694b114feceb"
+  },
+  {
+    "path": "sessions/addon/locations/tex_ademon_island.stream",
+    "source": "sessions/addon/locations/tex_ademon_island.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_ademon_ultrax_1.stream",
+    "source": "sessions/addon/locations/tex_ademon_ultrax_1.stream",
+    "size": 11796480,
+    "sha256": "6effc204839219ccf3c030d5eb76dae93c59d9445a4e449ad456a2742148b761"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aelinia_1_road_1.stream",
+    "source": "sessions/addon/locations/tex_aelinia_1_road_1.stream",
+    "size": 11796480,
+    "sha256": "0e766f160d4b57a66979f03661060fc946e10b8f246f4cb4b9d5e424e9323e70"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aellinia_1_coast_1.stream",
+    "source": "sessions/addon/locations/tex_aellinia_1_coast_1.stream",
+    "size": 11796480,
+    "sha256": "8767b345fb181f17b2334265d8ec40fc88b1ca71f01cd2e6a1590e2e62025114"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aellinia_1_dungeon_1.stream",
+    "source": "sessions/addon/locations/tex_aellinia_1_dungeon_1.stream",
+    "size": 11796480,
+    "sha256": "3870d3119b508ea15f394b4df65f61d3ebfbf2bbe92d7780581efdb2a02dd9c8"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aellinia_1_forest_1.stream",
+    "source": "sessions/addon/locations/tex_aellinia_1_forest_1.stream",
+    "size": 11796480,
+    "sha256": "9b029e70faa19eb643b577d92262a9485c567851ff9f4c443ccb4c1be1337b7c"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aellinia_1_forest_2.stream",
+    "source": "sessions/addon/locations/tex_aellinia_1_forest_2.stream",
+    "size": 11796480,
+    "sha256": "47030e736dfe781463f98162f1f8397d52d874199ae1b1a0ea3676ebff0d0505"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aellinia_1_forest_3.stream",
+    "source": "sessions/addon/locations/tex_aellinia_1_forest_3.stream",
+    "size": 11796480,
+    "sha256": "c737ebcc8aae815d2ae61ec8e6463f6eb1699bff9c65571c6cb4d373fb8e05b8"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aellinia_2_castle_01.stream",
+    "source": "sessions/addon/locations/tex_aellinia_2_castle_01.stream",
+    "size": 11796480,
+    "sha256": "98c5d8d9cb82df7fc82a0a6c3e646c2a32ec4e01c40b3b4feebd9b540f13bec6"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aellinia_3_mountain_1.stream",
+    "source": "sessions/addon/locations/tex_aellinia_3_mountain_1.stream",
+    "size": 17661952,
+    "sha256": "97d72be95e1b86160047a6f7bdc8c55bd4db02bc7a2778a0d34817575ae31b76"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aellinia_dungeon_treelife_1.stream",
+    "source": "sessions/addon/locations/tex_aellinia_dungeon_treelife_1.stream",
+    "size": 11796480,
+    "sha256": "c055aca27e90e375a0c08219e56a9279dd26deb0388f44aa5239a16daadfccab"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aelona_castle_02.stream",
+    "source": "sessions/addon/locations/tex_aelona_castle_02.stream",
+    "size": 35991552,
+    "sha256": "a97a1cbdee6409d0cfd4848a2cebe66e39f39da39edca696edcbef6940284bfe"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aghostship.stream",
+    "source": "sessions/addon/locations/tex_aghostship.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_agremlincastle_grey_3.stream",
+    "source": "sessions/addon/locations/tex_agremlincastle_grey_3.stream",
+    "size": 11796480,
+    "sha256": "f2621a804a81edeeb5efe5decdf4c54605d7f737d96d008bd8ac3f669b1e7745"
+  },
+  {
+    "path": "sessions/addon/locations/tex_agremlincastle_light.stream",
+    "source": "sessions/addon/locations/tex_agremlincastle_light.stream",
+    "size": 11796480,
+    "sha256": "e532aa9d60d5711643ebc331c77f6bee55a73c27b0f7b1230bc069923e06c8cf"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aisland_1_castle_1.stream",
+    "source": "sessions/addon/locations/tex_aisland_1_castle_1.stream",
+    "size": 11796480,
+    "sha256": "958a0c3582e8ac2baa600dfd962b8e496ad85e606927dd009fdaa833653bd2c7"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aisland_1_dundeon_1.stream",
+    "source": "sessions/addon/locations/tex_aisland_1_dundeon_1.stream",
+    "size": 11796480,
+    "sha256": "82a75b6a6ca007ecbc6c2320697c95d358827cc7fa1b409d2e17d0fde94115f6"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aisland_1_dungeon_4.stream",
+    "source": "sessions/addon/locations/tex_aisland_1_dungeon_4.stream",
+    "size": 11796480,
+    "sha256": "432e940c5e2c9b99a2a25d99bdbf67dfb2cf6696b30ff0dfb5a0e5e75e664612"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aisland_2_coast_1.stream",
+    "source": "sessions/addon/locations/tex_aisland_2_coast_1.stream",
+    "size": 11796480,
+    "sha256": "f9ee33451eb74583e4eedcdaa4e47596261f0bde41b84814a86f47665c9a89de"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_demon01.stream",
+    "source": "sessions/addon/locations/tex_aitem_demon01.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_demon02.stream",
+    "source": "sessions/addon/locations/tex_aitem_demon02.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_dwarf_01.stream",
+    "source": "sessions/addon/locations/tex_aitem_dwarf_01.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_dwarf_02.stream",
+    "source": "sessions/addon/locations/tex_aitem_dwarf_02.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_elf_01.stream",
+    "source": "sessions/addon/locations/tex_aitem_elf_01.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_elf_02.stream",
+    "source": "sessions/addon/locations/tex_aitem_elf_02.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_human_02.stream",
+    "source": "sessions/addon/locations/tex_aitem_human_02.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_human_03.stream",
+    "source": "sessions/addon/locations/tex_aitem_human_03.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_orc_01.stream",
+    "source": "sessions/addon/locations/tex_aitem_orc_01.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_rehau_01.stream",
+    "source": "sessions/addon/locations/tex_aitem_rehau_01.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_undead_01.stream",
+    "source": "sessions/addon/locations/tex_aitem_undead_01.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aitem_undead_02.stream",
+    "source": "sessions/addon/locations/tex_aitem_undead_02.stream",
+    "size": 2998272,
+    "sha256": "76e96debfb6367ef7672aacd75cac445dd8fa1482d1c7fc9706b382702ef95d2"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_1_dwarfdangeon_1.stream",
+    "source": "sessions/addon/locations/tex_akordar_1_dwarfdangeon_1.stream",
+    "size": 11796480,
+    "sha256": "ee28835a4696d1a1101ae227aca6e9ca8c58172037c479075f0a6a263a535861"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_1_lake_1.stream",
+    "source": "sessions/addon/locations/tex_akordar_1_lake_1.stream",
+    "size": 11796480,
+    "sha256": "16632fed5660cf5cd3ee8735a2cabd6e6c5c8e4a17b1055628765a7056275257"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_1_road_1.stream",
+    "source": "sessions/addon/locations/tex_akordar_1_road_1.stream",
+    "size": 11796480,
+    "sha256": "6bec4e7a9be075019071aa58fff5adcb71a9f070477e3e99cce0a0985b899d6a"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_1_road_2.stream",
+    "source": "sessions/addon/locations/tex_akordar_1_road_2.stream",
+    "size": 11796480,
+    "sha256": "66e2e946ded715a5778bdbaa578080538d8690d19cf4cf78696715382b194066"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_1_road_3.stream",
+    "source": "sessions/addon/locations/tex_akordar_1_road_3.stream",
+    "size": 11796480,
+    "sha256": "88d6e1e57a8a7758f35c3cd46f373b12ac14acc26343147eab37b678963b38ba"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_2_road_1.stream",
+    "source": "sessions/addon/locations/tex_akordar_2_road_1.stream",
+    "size": 11796480,
+    "sha256": "5d702f353d17a70a5188abc6a0fabce3ff8d0960fe64c2d4028f2d11ba5d1319"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_2_road_2.stream",
+    "source": "sessions/addon/locations/tex_akordar_2_road_2.stream",
+    "size": 11796480,
+    "sha256": "a04b35857434e954b4eb7a2d26f3b6a04afe3858967a31e5419696b2cb9a6615"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_dungeon_2.stream",
+    "source": "sessions/addon/locations/tex_akordar_dungeon_2.stream",
+    "size": 11796480,
+    "sha256": "22d3532168200c7a5f75df723aa267b810ef06942ab50fcf89af3351c6e1e4e4"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_dungeon_road_2.stream",
+    "source": "sessions/addon/locations/tex_akordar_dungeon_road_2.stream",
+    "size": 11796480,
+    "sha256": "e58df61c6f2a0ea1b86f80630b1ad2595f978d95d305607f2dedef03ec36198a"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_dungeon_road_3.stream",
+    "source": "sessions/addon/locations/tex_akordar_dungeon_road_3.stream",
+    "size": 11796480,
+    "sha256": "d136d83ab162fdd36f915e9b4dbc2cb8d31f5519cfd7ea0e0b11c73c6b4b6555"
+  },
+  {
+    "path": "sessions/addon/locations/tex_akordar_dungeon_road_4.stream",
+    "source": "sessions/addon/locations/tex_akordar_dungeon_road_4.stream",
+    "size": 11796480,
+    "sha256": "9e3411c55f003cae7a80997d86c4946a0eedf1e7269054c8edf798d4ded6935b"
+  },
+  {
+    "path": "sessions/addon/locations/tex_ared_wind_01.stream",
+    "source": "sessions/addon/locations/tex_ared_wind_01.stream",
+    "size": 11796480,
+    "sha256": "146cb66c477fc817b030981db0c563324fd27e71fa8b8051ecc814e818b81ae9"
+  },
+  {
+    "path": "sessions/addon/locations/tex_ared_wind_02.stream",
+    "source": "sessions/addon/locations/tex_ared_wind_02.stream",
+    "size": 11796480,
+    "sha256": "88f80db7616a5ed4153af2a423497b90e0d6480e9886dc168760ba7b88c823bb"
+  },
+  {
+    "path": "sessions/addon/locations/tex_arehau_01.stream",
+    "source": "sessions/addon/locations/tex_arehau_01.stream",
+    "size": 11796480,
+    "sha256": "e19527ad0627cb5574c4337f4a46b0d7b135ed4560de56dcceb41bdc9f7e36f7"
+  },
+  {
+    "path": "sessions/addon/locations/tex_arehau_02.stream",
+    "source": "sessions/addon/locations/tex_arehau_02.stream",
+    "size": 11796480,
+    "sha256": "5f245aada3b9a0152768aea8b1d6b19c4bd57e139dab6badfa057dc0372176ee"
+  },
+  {
+    "path": "sessions/addon/locations/tex_arehau_arena.stream",
+    "source": "sessions/addon/locations/tex_arehau_arena.stream",
+    "size": 11796480,
+    "sha256": "1d37e196c581a21e34f75e4b98b47edec19d322545d2796564acb4d93fcc80ff"
+  },
+  {
+    "path": "sessions/addon/locations/tex_arehau_dugeon_02.stream",
+    "source": "sessions/addon/locations/tex_arehau_dugeon_02.stream",
+    "size": 11796480,
+    "sha256": "c77f9b96beabbeab9dfaac9b7543a6bac8a68eccf589bbf270356f931c7e8b4c"
+  },
+  {
+    "path": "sessions/addon/locations/tex_arena_tournament.stream",
+    "source": "sessions/addon/locations/tex_arena_tournament.stream",
+    "size": 26460160,
+    "sha256": "d34f8a96de66cfce067eae2f39191020939e45f4940b48c227faedcbd292dd20"
+  },
+  {
+    "path": "sessions/addon/locations/tex_arusty_anchor_ship_01.stream",
+    "source": "sessions/addon/locations/tex_arusty_anchor_ship_01.stream",
+    "size": 11796480,
+    "sha256": "2eb7688971f1c7759ec12ad0e79802c5ecabca072cce9bd352061e82c920bd1c"
+  },
+  {
+    "path": "sessions/addon/locations/tex_ashettera_dungeon_01.stream",
+    "source": "sessions/addon/locations/tex_ashettera_dungeon_01.stream",
+    "size": 11796480,
+    "sha256": "80559861ee1511922cd4a44006e8bd8bbec3de8b186baa4b30d0dee17b16d80e"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aship.stream",
+    "source": "sessions/addon/locations/tex_aship.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_atekron_abyss_01.stream",
+    "source": "sessions/addon/locations/tex_atekron_abyss_01.stream",
+    "size": 22061056,
+    "sha256": "f2bc9d093352bb09a2bbacb5577c08950610b428273033f1e10843aa1c9a1630"
+  },
+  {
+    "path": "sessions/addon/locations/tex_atekron_dungeon_02.stream",
+    "source": "sessions/addon/locations/tex_atekron_dungeon_02.stream",
+    "size": 11796480,
+    "sha256": "b7e3cb29c6bb5f20a02e6fb0cfbd67739b8c89237c8ad22d6705f64cf10d12d0"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aundead_blackmountains.stream",
+    "source": "sessions/addon/locations/tex_aundead_blackmountains.stream",
+    "size": 11796480,
+    "sha256": "1e24bfb7e65038f36305e66279083dd4fe57b6317c43ce7b05cc0643c4534ba9"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aundead_coast.stream",
+    "source": "sessions/addon/locations/tex_aundead_coast.stream",
+    "size": 11796480,
+    "sha256": "318fb7235ab4a3999174725a4c28b0543824db244aa66aeac3f6bf52cd822fbc"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aundead_dragondungeon2.stream",
+    "source": "sessions/addon/locations/tex_aundead_dragondungeon2.stream",
+    "size": 11796480,
+    "sha256": "754de1d88a04a19d95b678e68955ad0d69a265410bc7bac8f8123fdb4d280f73"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aundead_graveyard2.stream",
+    "source": "sessions/addon/locations/tex_aundead_graveyard2.stream",
+    "size": 11796480,
+    "sha256": "222e396b06782aa08ece91c83f6be136f3bed0b99778df0dd9a590d7740d89cc"
+  },
+  {
+    "path": "sessions/addon/locations/tex_aundead_village.stream",
+    "source": "sessions/addon/locations/tex_aundead_village.stream",
+    "size": 11796480,
+    "sha256": "11e4910c54bcb98fe23a328b239cf1b1cad5da238d85325913e122ff4012841d"
+  },
+  {
+    "path": "sessions/addon/locations/tex_auzala_01.stream",
+    "source": "sessions/addon/locations/tex_auzala_01.stream",
+    "size": 11796480,
+    "sha256": "2073c96d4ea1173983ec6d310c508fcd61d5b0b18292d9cf1f98197a9e573016"
+  },
+  {
+    "path": "sessions/addon/locations/tex_averona_square_01.stream",
+    "source": "sessions/addon/locations/tex_averona_square_01.stream",
+    "size": 70451200,
+    "sha256": "a75056ce86cd7b62e50d9e6b028fd9ffad53fe7b5d4eefde7d16bd85dfec66d3"
+  },
+  {
+    "path": "sessions/addon/locations/tex_averona_square_02.stream",
+    "source": "sessions/addon/locations/tex_averona_square_02.stream",
+    "size": 11796480,
+    "sha256": "2fb542dd6d70dce5e0c32b47372896dbf3a847fc5c887931b03aa5171ff0f07d"
+  },
+  {
+    "path": "sessions/addon/locations/tex_bolo.stream",
+    "source": "sessions/addon/locations/tex_bolo.stream",
+    "size": 52854784,
+    "sha256": "fa8825a8c7561901ea96a2f55760f5a42f1753a376453df51aae288c8c68f134"
+  },
+  {
+    "path": "sessions/addon/locations/tex_bolo_dungeon_1.stream",
+    "source": "sessions/addon/locations/tex_bolo_dungeon_1.stream",
+    "size": 11796480,
+    "sha256": "2c396278db867b6671f2222ba06a29bafea42877e662a3de9dc50e151ba6b6a5"
+  },
+  {
+    "path": "sessions/addon/locations/tex_castle_01.stream",
+    "source": "sessions/addon/locations/tex_castle_01.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_castledemon_01.stream",
+    "source": "sessions/addon/locations/tex_castledemon_01.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/addon/locations/tex_darion_1.stream",
+    "source": "sessions/addon/locations/tex_darion_1.stream",
+    "size": 73383936,
+    "sha256": "558103dfac145bd783ad151565c482fd8a49571d0ec0df62b6e3c17af269fcde"
+  },
+  {
+    "path": "sessions/addon/locations/tex_darion_1_demon.stream",
+    "source": "sessions/addon/locations/tex_darion_1_demon.stream",
+    "size": 73383936,
+    "sha256": "e1269072734fd56dd2dabd009b15b3e955d40fd65906bbca022c291fd6ef054c"
+  },
+  {
+    "path": "sessions/addon/locations/tex_darion_3_crypt_1.stream",
+    "source": "sessions/addon/locations/tex_darion_3_crypt_1.stream",
+    "size": 11796480,
+    "sha256": "928c3be5c7098b3b0a72539168a8e799cc2eb07eadd66194d3df300eea12b168"
+  },
+  {
+    "path": "sessions/addon/locations/tex_darion_3_crypt_3.stream",
+    "source": "sessions/addon/locations/tex_darion_3_crypt_3.stream",
+    "size": 11796480,
+    "sha256": "e2f1a663287552447ce8e4ddd1453290a4b4587572aab14e7fa8cffbc3713211"
+  },
+  {
+    "path": "sessions/addon/locations/tex_darion_3_crypt_4.stream",
+    "source": "sessions/addon/locations/tex_darion_3_crypt_4.stream",
+    "size": 14729216,
+    "sha256": "d283768add4a01b25d3c595cb23ebe6e9b486bc617fd48b83499b67e255b2ce6"
+  },
+  {
+    "path": "sessions/addon/locations/tex_darion_green.stream",
+    "source": "sessions/addon/locations/tex_darion_green.stream",
+    "size": 73383936,
+    "sha256": "66983fefdb4ada2d5c19f0bdd834e1d10c1f942e7a55649a179af65e9ef43b98"
+  },
+  {
+    "path": "sessions/addon/locations/tex_deadland_01_arena.stream",
+    "source": "sessions/addon/locations/tex_deadland_01_arena.stream",
+    "size": 11796480,
+    "sha256": "78fd62fb9d4ed7719fa38cc4bde53bc3f204382acd84bbc70c88f57c4cfbf1db"
+  },
+  {
+    "path": "sessions/addon/locations/tex_deadland_03_arena.stream",
+    "source": "sessions/addon/locations/tex_deadland_03_arena.stream",
+    "size": 14729216,
+    "sha256": "e590d0226dbc4a378b3c40ccac95d57b609d509d491158b46293ae7bdde01849"
+  },
+  {
+    "path": "sessions/addon/locations/tex_debir.stream",
+    "source": "sessions/addon/locations/tex_debir.stream",
+    "size": 80715776,
+    "sha256": "bd7666bd60585389ba3419ae82090fc4a121cb2ec95061f3628b096488fa5ca3"
+  },
+  {
+    "path": "sessions/addon/locations/tex_debir_dungeon_1.stream",
+    "source": "sessions/addon/locations/tex_debir_dungeon_1.stream",
+    "size": 11796480,
+    "sha256": "8019bc4eb69073721195e101bd5e160a52a87869a870e4a9f0f6cc6e3bf56330"
+  },
+  {
+    "path": "sessions/addon/locations/tex_debir_dungeon_2.stream",
+    "source": "sessions/addon/locations/tex_debir_dungeon_2.stream",
+    "size": 11796480,
+    "sha256": "82a9e5afe2233b3a329a59475ed24a27a792eb94387517f6766b0426a648a666"
+  },
+  {
+    "path": "sessions/addon/locations/tex_debir_training.stream",
+    "source": "sessions/addon/locations/tex_debir_training.stream",
+    "size": 22794240,
+    "sha256": "b2a35b9e523dccfba17b1e7e0f73c33e7b288a4b79b34fb9500dd19dd3402049"
+  },
+  {
+    "path": "sessions/addon/locations/tex_demon_ultrax.stream",
+    "source": "sessions/addon/locations/tex_demon_ultrax.stream",
+    "size": 46989312,
+    "sha256": "bfe36dffc9eb887b3fbc5b018850b91250af210489188b09acdd2c007bec5aef"
+  },
+  {
+    "path": "sessions/addon/locations/tex_dersu.stream",
+    "source": "sessions/addon/locations/tex_dersu.stream",
+    "size": 30859264,
+    "sha256": "5acf901b44cf9eb2f56af7dbfdac1279de7eb6365feb7d32de8d5cb3696de1d3"
+  },
+  {
+    "path": "sessions/addon/locations/tex_dersu_dungeon_01.stream",
+    "source": "sessions/addon/locations/tex_dersu_dungeon_01.stream",
+    "size": 11796480,
+    "sha256": "ba33bb13b1747e916ed0e8867facb8012759b807d9073e4039d73296d8807f6b"
+  },
+  {
+    "path": "sessions/addon/locations/tex_elona.stream",
+    "source": "sessions/addon/locations/tex_elona.stream",
+    "size": 105644032,
+    "sha256": "9757825d2b2942e2ef8426a8c62681ab572b8e49c7a2aea5059843c74828b08f"
+  },
+  {
+    "path": "sessions/addon/locations/tex_elona_dungeon_1.stream",
+    "source": "sessions/addon/locations/tex_elona_dungeon_1.stream",
+    "size": 58720256,
+    "sha256": "13f642353802f41769a4b4bf0bd8e64ce0b1757c0544f3e00bf55e18e289a9be"
+  },
+  {
+    "path": "sessions/addon/locations/tex_elona_dungeon_2.stream",
+    "source": "sessions/addon/locations/tex_elona_dungeon_2.stream",
+    "size": 35258368,
+    "sha256": "0f8e8422e7f8bbe7060a0a31e598e5d76e4734b850d04eb4cf416193f763ba0e"
+  },
+  {
+    "path": "sessions/addon/locations/tex_flat.stream",
+    "source": "sessions/addon/locations/tex_flat.stream",
+    "size": 46989312,
+    "sha256": "5683e712f316f83dea738650e169eed7c94a4bf0710ad19f6e71e28e00791b5d"
+  },
+  {
+    "path": "sessions/addon/locations/tex_forest_01.stream",
+    "source": "sessions/addon/locations/tex_forest_01.stream",
+    "size": 11796480,
+    "sha256": "113b7660c09bc8d74229b67912f8623feed8c4598d4e1b8d0261c6e88d10cc00"
+  },
+  {
+    "path": "sessions/addon/locations/tex_forest_04.stream",
+    "source": "sessions/addon/locations/tex_forest_04.stream",
+    "size": 11796480,
+    "sha256": "7cfa328cf7e10e2ff44e6d5f8f02729bce0895dd7bb508608bbcdbef7eac04b1"
+  },
+  {
+    "path": "sessions/addon/locations/tex_montero.stream",
+    "source": "sessions/addon/locations/tex_montero.stream",
+    "size": 114442240,
+    "sha256": "43a14d8a0b8b1bf70038187ce19dd7e24b433741a234b4b5763b31a222ccc27c"
+  },
+  {
+    "path": "sessions/addon/locations/tex_montero_dungeon_01.stream",
+    "source": "sessions/addon/locations/tex_montero_dungeon_01.stream",
+    "size": 72650752,
+    "sha256": "a7d92f6ebee99ea867d1dc185fb51b069ca6bd995a202a548b31426c2ad4459c"
+  },
+  {
+    "path": "sessions/addon/locations/tex_montero_dungeon_old.stream",
+    "source": "sessions/addon/locations/tex_montero_dungeon_old.stream",
+    "size": 80715776,
+    "sha256": "b6237030e2a6f508724e806466d73a21974b8a7ebf21bea2e22aecd1506b7ad6"
+  },
+  {
+    "path": "sessions/addon/locations/tex_nameless.stream",
+    "source": "sessions/addon/locations/tex_nameless.stream",
+    "size": 52854784,
+    "sha256": "dac65dba0406d1f28fc40583d5f2c564e30d8eb98fd05fc716c22b105ca3df25"
+  },
+  {
+    "path": "sessions/addon/locations/tex_red_wind.stream",
+    "source": "sessions/addon/locations/tex_red_wind.stream",
+    "size": 46989312,
+    "sha256": "5f231c4169c132042004fc45e9e1a913f4e79295018c13fad295846144993bd6"
+  },
+  {
+    "path": "sessions/addon/locations/tex_red_wind_dungeon_01.stream",
+    "source": "sessions/addon/locations/tex_red_wind_dungeon_01.stream",
+    "size": 11796480,
+    "sha256": "6603f4b45e40a5ab481c0143ae47e026ad8767b75996ff396c418ecab8958721"
+  },
+  {
+    "path": "sessions/addon/locations/tex_rehau.stream",
+    "source": "sessions/addon/locations/tex_rehau.stream",
+    "size": 59453440,
+    "sha256": "0013552b3c70a637d1694cb2010f751a94de08519c8ad8633f11e660c4b6fd91"
+  },
+  {
+    "path": "sessions/addon/locations/tex_rehau_dungeon_1.stream",
+    "source": "sessions/addon/locations/tex_rehau_dungeon_1.stream",
+    "size": 105644032,
+    "sha256": "fcf644cd757d4a1648dea5c38e4aa7dd9400588526268cec7a2f28b8b5a7615e"
+  },
+  {
+    "path": "sessions/addon/locations/tex_rehau_dungeon_2.stream",
+    "source": "sessions/addon/locations/tex_rehau_dungeon_2.stream",
+    "size": 46989312,
+    "sha256": "1bd33a5b5286d4195658f4648419f87e6391493a0b0a3e21607bc42e41882221"
+  },
+  {
+    "path": "sessions/addon/locations/tex_rusty_anchor.stream",
+    "source": "sessions/addon/locations/tex_rusty_anchor.stream",
+    "size": 26460160,
+    "sha256": "8f4df131fb92c5393ce70e52f5e10f9ab75722c5fb3c894bb3d1ae07e9c7789b"
+  },
+  {
+    "path": "sessions/addon/locations/tex_rusty_anchor_dungeon_01.stream",
+    "source": "sessions/addon/locations/tex_rusty_anchor_dungeon_01.stream",
+    "size": 14729216,
+    "sha256": "2d4d5c249d2a09198b22973ff41cbbaa59245fa1977645dd5e2cecac0c4e5c6b"
+  },
+  {
+    "path": "sessions/addon/locations/tex_rusty_anchor_dungeon_02.stream",
+    "source": "sessions/addon/locations/tex_rusty_anchor_dungeon_02.stream",
+    "size": 11796480,
+    "sha256": "8b87dc8eee8ec4d10b78820ccd98012b0293b641704f76cc67ec0f73559cfd4d"
+  },
+  {
+    "path": "sessions/addon/locations/tex_shettera.stream",
+    "source": "sessions/addon/locations/tex_shettera.stream",
+    "size": 46989312,
+    "sha256": "251493fa3bc8fde5e0cb8d8cb2448f41cbd73c92a497bee85dfc32e2711eece9"
+  },
+  {
+    "path": "sessions/addon/locations/tex_shettera_dungeon_2.stream",
+    "source": "sessions/addon/locations/tex_shettera_dungeon_2.stream",
+    "size": 11796480,
+    "sha256": "aa37983f82b155bf743b329486cd5efb904cab081b9371e1a1bed21f9f4eb91a"
+  },
+  {
+    "path": "sessions/addon/locations/tex_shettera_sammail_01.stream",
+    "source": "sessions/addon/locations/tex_shettera_sammail_01.stream",
+    "size": 143769600,
+    "sha256": "5e0d7bf3faeee37ef361c07f243e998580780a81f1687b3e6c4c96f637a184fc"
+  },
+  {
+    "path": "sessions/addon/locations/tex_shettera_sammail_02.stream",
+    "source": "sessions/addon/locations/tex_shettera_sammail_02.stream",
+    "size": 143769600,
+    "sha256": "c07f61670063b7fb60556bda05469dd1391123eb852fd0263a6c036261091748"
+  },
+  {
+    "path": "sessions/addon/locations/tex_tekron.stream",
+    "source": "sessions/addon/locations/tex_tekron.stream",
+    "size": 35991552,
+    "sha256": "23099e76b4c52f60b7dc3c7b861e0c60604e0d98ecd5411c8e702b6b7b85906d"
+  },
+  {
+    "path": "sessions/addon/locations/tex_tekron_dungeon_02.stream",
+    "source": "sessions/addon/locations/tex_tekron_dungeon_02.stream",
+    "size": 26460160,
+    "sha256": "40c6d1194a7ac8f09ef879d6f0fa6243624acf8a79df2d76e64a9b7253c19012"
+  },
+  {
+    "path": "sessions/addon/locations/tex_tekron_dungeon_03.stream",
+    "source": "sessions/addon/locations/tex_tekron_dungeon_03.stream",
+    "size": 26460160,
+    "sha256": "4e5842a86307c816bc1680b395bd121ffd9073e555023194c538914799459d46"
+  },
+  {
+    "path": "sessions/addon/locations/tex_tekron_dungeon_1.stream",
+    "source": "sessions/addon/locations/tex_tekron_dungeon_1.stream",
+    "size": 66052096,
+    "sha256": "5661e22e4f07fdd19bde2f9e2bb7fa5391bfa314d5a5e1e475e83b2822c19c4a"
+  },
+  {
+    "path": "sessions/addon/locations/tex_tekron_jewel_dundeon_01.stream",
+    "source": "sessions/addon/locations/tex_tekron_jewel_dundeon_01.stream",
+    "size": 16195584,
+    "sha256": "5a6bc515c96683ba143b7e4d9e9a7554745f5147befb7abd0716ae6b4d33bc63"
+  },
+  {
+    "path": "sessions/addon/locations/tex_temple_love.stream",
+    "source": "sessions/addon/locations/tex_temple_love.stream",
+    "size": 35258368,
+    "sha256": "ea03c18f9a201fa8a6f453a3e5e4fb158591a993c3b9eb68a6252b05aa4aa8cf"
+  },
+  {
+    "path": "sessions/addon/locations/tex_turtle_head.stream",
+    "source": "sessions/addon/locations/tex_turtle_head.stream",
+    "size": 76316672,
+    "sha256": "bd608526e0d1fe657fc58fb9565c31abe08f33bfc6793e20bf8ab6c52193eed6"
+  },
+  {
+    "path": "sessions/addon/locations/tex_umkas.stream",
+    "source": "sessions/addon/locations/tex_umkas.stream",
+    "size": 29392896,
+    "sha256": "20a27c18f1c2ae37c1f84d65cc010c0dd8392c67415fccabc7031f537f46d44f"
+  },
+  {
+    "path": "sessions/addon/locations/tex_usala_dungeon_02.stream",
+    "source": "sessions/addon/locations/tex_usala_dungeon_02.stream",
+    "size": 11796480,
+    "sha256": "146a5b780a795cb66b4d6bf12ce6218d6b131367dbded0fba5fa47688daae19e"
+  },
+  {
+    "path": "sessions/addon/locations/tex_uzala.stream",
+    "source": "sessions/addon/locations/tex_uzala.stream",
+    "size": 41123840,
+    "sha256": "45bb586e3a34af0c2fbb8b64b8e1724506138a96db1cbaf0a4c5b2ca1311bb7e"
+  },
+  {
+    "path": "sessions/addon/locations/tex_uzala_dungeon_01.stream",
+    "source": "sessions/addon/locations/tex_uzala_dungeon_01.stream",
+    "size": 26460160,
+    "sha256": "9b2de784213d1e8176f9baa4b62c1099e9ac903ada805c424af8122f444c6c4d"
+  },
+  {
+    "path": "sessions/addon/locations/tex_verona.stream",
+    "source": "sessions/addon/locations/tex_verona.stream",
+    "size": 133505024,
+    "sha256": "9e1a6f8314e3fb11e0314d2c8a8383ee6c6d613fc63a405f4a63d06219e22e92"
+  },
+  {
+    "path": "sessions/champion/champion.kfs",
+    "source": "sessions/champion/champion.kfs",
+    "size": 5905516,
+    "sha256": "9775f50bd095c0e83f99e86db48a400ff6952a0373b63ce64e924760e487bfe8"
+  },
+  {
+    "path": "sessions/champion/locations/tex_aboss_demon.stream",
+    "source": "sessions/champion/locations/tex_aboss_demon.stream",
+    "size": 105644032,
+    "sha256": "727661963cba492a3e0a32bf3c988409f7ae3fea7316619233215b80d9e5a140"
+  },
+  {
+    "path": "sessions/champion/locations/tex_aboss_kraken.stream",
+    "source": "sessions/champion/locations/tex_aboss_kraken.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/champion/locations/tex_aisland_turtle.stream",
+    "source": "sessions/champion/locations/tex_aisland_turtle.stream",
+    "size": 11796480,
+    "sha256": "96c60d8ccd3b99ca5e41e159fcf548b4c3940f7012ed84aad06591125fc927fd"
+  },
+  {
+    "path": "sessions/champion/locations/tex_demon_town.stream",
+    "source": "sessions/champion/locations/tex_demon_town.stream",
+    "size": 11796480,
+    "sha256": "9a31fee015b2806b87c09ef657d24db3d0b5f55c9ab1f4aed70253fd14bd0ebd"
+  },
+  {
+    "path": "sessions/champion/locations/tex_dwarf_town.stream",
+    "source": "sessions/champion/locations/tex_dwarf_town.stream",
+    "size": 11796480,
+    "sha256": "fddc5376e3a7241f167376521ce684d8839b002b47ffe553955814b74e8f0a8e"
+  },
+  {
+    "path": "sessions/champion/locations/tex_elf_town.stream",
+    "source": "sessions/champion/locations/tex_elf_town.stream",
+    "size": 17661952,
+    "sha256": "bc17cf6eafff8e74b1cb16eaf0d359962ae1c1023d4f5aada01861d9b61a4639"
+  },
+  {
+    "path": "sessions/champion/locations/tex_human_town.stream",
+    "source": "sessions/champion/locations/tex_human_town.stream",
+    "size": 11796480,
+    "sha256": "9aae4968e30df9c5c3c6c241c0093c45266427847b3991e0591a5897eda2e2e2"
+  },
+  {
+    "path": "sessions/champion/locations/tex_intro_map.stream",
+    "source": "sessions/champion/locations/tex_intro_map.stream",
+    "size": 17661952,
+    "sha256": "2e5f6de812da096935c536553c5fe4b99bc3b755f50e0b08cba725dbbaae2d7f"
+  },
+  {
+    "path": "sessions/champion/locations/tex_lizard_town.stream",
+    "source": "sessions/champion/locations/tex_lizard_town.stream",
+    "size": 11796480,
+    "sha256": "5b67fe9e6837dca14cce28b1cc5ebd084eebb3e670cab5b6f5e5495f0d62d88a"
+  },
+  {
+    "path": "sessions/champion/locations/tex_main_arena.stream",
+    "source": "sessions/champion/locations/tex_main_arena.stream",
+    "size": 105644032,
+    "sha256": "7f7ae9a582fecb68c7c8406996a5a6fa126faa622ed53dc72f7ced02fb4662d7"
+  },
+  {
+    "path": "sessions/champion/locations/tex_orc_town.stream",
+    "source": "sessions/champion/locations/tex_orc_town.stream",
+    "size": 11796480,
+    "sha256": "1a5d67f4d67758192ebdc3876609fd9f58ff200718625c70ba4176af6331d32d"
+  },
+  {
+    "path": "sessions/champion/locations/tex_undead_town.stream",
+    "source": "sessions/champion/locations/tex_undead_town.stream",
+    "size": 11796480,
+    "sha256": "f9510120c4d7b28fe7473d25488c836efc6ca96e39e6d08afdb4ead6f8608b48"
+  },
+  {
+    "path": "sessions/defender/defender.kfs",
+    "source": "sessions/defender/defender.kfs",
+    "size": 1697410,
+    "sha256": "53c2f28426760bc5f9fd5a07cbdf28dd1563ee9f76d025cb5899268bbd32dbda"
+  },
+  {
+    "path": "sessions/defender/locations/tex_adarion_1_bridge_1.stream",
+    "source": "sessions/defender/locations/tex_adarion_1_bridge_1.stream",
+    "size": 22061056,
+    "sha256": "39dddd278e07f927149122cf6891da4646b8b63b07c151d656fd85a8cfda5590"
+  },
+  {
+    "path": "sessions/defender/locations/tex_aisland_1_castle_1.stream",
+    "source": "sessions/defender/locations/tex_aisland_1_castle_1.stream",
+    "size": 11796480,
+    "sha256": "958a0c3582e8ac2baa600dfd962b8e496ad85e606927dd009fdaa833653bd2c7"
+  },
+  {
+    "path": "sessions/defender/locations/tex_arena_elf_square.stream",
+    "source": "sessions/defender/locations/tex_arena_elf_square.stream",
+    "size": 11796480,
+    "sha256": "f8e30625c4e7252f982d2bfaac88b4830deba96137030caa77b4d4e72503822c"
+  },
+  {
+    "path": "sessions/defender/locations/tex_arena_elf_square_0.stream",
+    "source": "sessions/defender/locations/tex_arena_elf_square_0.stream",
+    "size": 11796480,
+    "sha256": "a5a7808f0b950cddd41fdf727cc11611b49b0678ee419326d290218ebe3514cf"
+  },
+  {
+    "path": "sessions/defender/locations/tex_castle_defense_1.stream",
+    "source": "sessions/defender/locations/tex_castle_defense_1.stream",
+    "size": 26460160,
+    "sha256": "48ae04dc53a7ef60d805a365c02211e137175dfeb32e0775995cffcb8d531c2b"
+  },
+  {
+    "path": "sessions/defender/locations/tex_castle_defense_2.stream",
+    "source": "sessions/defender/locations/tex_castle_defense_2.stream",
+    "size": 30859264,
+    "sha256": "e01505a980bd21382d1aa45d08c42988ebffac40986ecd6685f7b1a6e6c956c1"
+  },
+  {
+    "path": "sessions/king_mod/locations/tex_aboss_kraken.stream",
+    "source": "sessions/orcs/locations/tex_aboss_kraken.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/king_mod/locations/tex_tower_aboss_gremlin.stream",
+    "source": "sessions/orcs/locations/tex_tower_aboss_gremlin.stream",
+    "size": 11796480,
+    "sha256": "030a039e9dcf6b82b0a6ad719bc0550280ce89afaf0aa69bff35349c9421b119"
+  },
+  {
+    "path": "sessions/king_mod/locations/tex_tower_adarion4_magictower.stream",
+    "source": "sessions/orcs/locations/tex_tower_adarion4_magictower.stream",
+    "size": 26460160,
+    "sha256": "afa98d5d5937b8bc168da4aaff0961e0209e39a9d7a23e9f3d20f7139109e807"
+  },
+  {
+    "path": "sessions/king_mod/locations/tex_tower_adarion_3_crypt_1.stream",
+    "source": "sessions/orcs/locations/tex_tower_adarion_3_crypt_1.stream",
+    "size": 11796480,
+    "sha256": "3eb27e7a632a554dbe30950ee3c05c7a9d1364b359a813327c16ed6689ba078a"
+  },
+  {
+    "path": "sessions/king_mod/locations/tex_tower_ademon_2.stream",
+    "source": "sessions/orcs/locations/tex_tower_ademon_2.stream",
+    "size": 11796480,
+    "sha256": "d3bfa89b21d1b8065ce0f636fe8e103931fc5507602cb8b0eba5fafcbd1f131e"
+  },
+  {
+    "path": "sessions/king_mod/locations/tex_tower_agremlincastle_light.stream",
+    "source": "sessions/orcs/locations/tex_tower_agremlincastle_light.stream",
+    "size": 11796480,
+    "sha256": "e532aa9d60d5711643ebc331c77f6bee55a73c27b0f7b1230bc069923e06c8cf"
+  },
+  {
+    "path": "sessions/king_mod/locations/tex_tower_aisland_1_dungeon_1.stream",
+    "source": "sessions/orcs/locations/tex_tower_aisland_1_dungeon_1.stream",
+    "size": 11796480,
+    "sha256": "82a75b6a6ca007ecbc6c2320697c95d358827cc7fa1b409d2e17d0fde94115f6"
+  },
+  {
+    "path": "sessions/king_mod/locations/tex_tower_arena_tournament.stream",
+    "source": "sessions/orcs/locations/tex_tower_arena_tournament.stream",
+    "size": 26460160,
+    "sha256": "d34f8a96de66cfce067eae2f39191020939e45f4940b48c227faedcbd292dd20"
+  },
+  {
+    "path": "sessions/king_mod/locations/tex_wizard_tower.stream",
+    "source": "sessions/orcs/locations/tex_wizard_tower.stream",
+    "size": 80715776,
+    "sha256": "178b0b212e940866356c47d0d7d319eb87cbbe16eca1427a8c864e144ac2f675"
+  },
+  {
+    "path": "sessions/orcs/locations/tex_aboss_kraken.stream",
+    "source": "sessions/orcs/locations/tex_aboss_kraken.stream",
+    "size": 11796480,
+    "sha256": "ed41bbb519357f0ad3f300f84d6b428f9fbf18849c907b800f19607ba81f7128"
+  },
+  {
+    "path": "sessions/orcs/locations/tex_tower_aboss_gremlin.stream",
+    "source": "sessions/orcs/locations/tex_tower_aboss_gremlin.stream",
+    "size": 11796480,
+    "sha256": "030a039e9dcf6b82b0a6ad719bc0550280ce89afaf0aa69bff35349c9421b119"
+  },
+  {
+    "path": "sessions/orcs/locations/tex_tower_adarion4_magictower.stream",
+    "source": "sessions/orcs/locations/tex_tower_adarion4_magictower.stream",
+    "size": 26460160,
+    "sha256": "afa98d5d5937b8bc168da4aaff0961e0209e39a9d7a23e9f3d20f7139109e807"
+  },
+  {
+    "path": "sessions/orcs/locations/tex_tower_adarion_3_crypt_1.stream",
+    "source": "sessions/orcs/locations/tex_tower_adarion_3_crypt_1.stream",
+    "size": 11796480,
+    "sha256": "3eb27e7a632a554dbe30950ee3c05c7a9d1364b359a813327c16ed6689ba078a"
+  },
+  {
+    "path": "sessions/orcs/locations/tex_tower_ademon_2.stream",
+    "source": "sessions/orcs/locations/tex_tower_ademon_2.stream",
+    "size": 11796480,
+    "sha256": "d3bfa89b21d1b8065ce0f636fe8e103931fc5507602cb8b0eba5fafcbd1f131e"
+  },
+  {
+    "path": "sessions/orcs/locations/tex_tower_agremlincastle_light.stream",
+    "source": "sessions/orcs/locations/tex_tower_agremlincastle_light.stream",
+    "size": 11796480,
+    "sha256": "e532aa9d60d5711643ebc331c77f6bee55a73c27b0f7b1230bc069923e06c8cf"
+  },
+  {
+    "path": "sessions/orcs/locations/tex_tower_aisland_1_dungeon_1.stream",
+    "source": "sessions/orcs/locations/tex_tower_aisland_1_dungeon_1.stream",
+    "size": 11796480,
+    "sha256": "82a75b6a6ca007ecbc6c2320697c95d358827cc7fa1b409d2e17d0fde94115f6"
+  },
+  {
+    "path": "sessions/orcs/locations/tex_tower_arena_tournament.stream",
+    "source": "sessions/orcs/locations/tex_tower_arena_tournament.stream",
+    "size": 26460160,
+    "sha256": "d34f8a96de66cfce067eae2f39191020939e45f4940b48c227faedcbd292dd20"
+  },
+  {
+    "path": "sessions/orcs/locations/tex_wizard_tower.stream",
+    "source": "sessions/orcs/locations/tex_wizard_tower.stream",
+    "size": 80715776,
+    "sha256": "178b0b212e940866356c47d0d7d319eb87cbbe16eca1427a8c864e144ac2f675"
+  },
+  {
+    "path": "sessions/orcs/orcs.kfs",
+    "source": "sessions/orcs/orcs.kfs",
+    "size": 22113933,
+    "sha256": "ddf90706f3eb34a1dc0e7dc2666e8d62545583a59fcb61c55309fb4b1ca10cef"
+  }
+]
